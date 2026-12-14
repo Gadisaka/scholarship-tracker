@@ -1,130 +1,660 @@
 {
   "updated": "2026-12-14",
-  "deadlines": [
-    {
-      "id": "cybersure",
-      "name": "CYBERSURE Erasmus Mundus",
-      "country": "EU (several countries)",
-      "what": "Erasmus Mundus joint master's application (cybersecurity)",
-      "due": "2027-01-04",
-      "note": "Stretch option: likely needs IELTS or TOEFL and very high grades.",
-      "url": "https://cybersure-master.eu/"
-    },
+  "_howToUpdate": "Edit this file on the main branch. The page reads it live. Option status: open, upcoming, closed or tbc. Step status: todo, doing or done. Add a log entry for each day's work at the top of 'log'. Never put personal details here: the repo is public.",
+  "options": [
     {
       "id": "hungary",
+      "rank": 1,
+      "picked": true,
+      "status": "open",
       "name": "Stipendium Hungaricum",
       "country": "Hungary",
-      "what": "Scholarship application (up to 2 programmes)",
-      "due": "2027-01-15T14:00:00+01:00",
-      "dueLabel": "15 Jan 2027, 2 p.m. CET",
-      "note": "Also apply through Ethiopia's nominating (sending) office, which may set an earlier date. Check which host universities accept an English-taught degree.",
+      "funding": "Full tuition, about €120 a month, free dorm or about €110 a month, insurance",
+      "deadlines": [
+        {
+          "label": "Application (up to 2 programmes)",
+          "date": "2027-01-15T14:00:00+01:00",
+          "text": "15 Jan 2027, 2 p.m. CET"
+        }
+      ],
+      "note": "Your picks: ELTE (1st), Debrecen (2nd). Also goes through Ethiopia's nominating office, which may set an earlier date.",
       "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
     },
     {
-      "id": "sweden-uni",
-      "name": "Sweden: master's applications",
+      "id": "sweden",
+      "rank": 2,
+      "picked": true,
+      "status": "open",
+      "name": "Sweden + SI Scholarship for Global Professionals",
       "country": "Sweden",
-      "what": "Apply to programmes on University Admissions",
-      "due": "2027-01-15",
-      "note": "Needed before the SI scholarship. Pick programmes on SI's eligible list.",
-      "url": "https://universityadmissions.se/en/entry-requirements/english-language-requirements/"
-    },
-    {
-      "id": "kent-assistantship",
-      "name": "Kent State assistantship form",
-      "country": "United States",
-      "what": "Graduate assistantship form for Fall 2027",
-      "due": "2027-01-31",
-      "note": "You must already be admitted, so apply for admission first (December or early January).",
-      "url": "https://www.kent.edu/cs/financial-aid-support-and-graduate-assistantships"
-    },
-    {
-      "id": "sweden-si",
-      "name": "SI Scholarship for Global Professionals",
-      "country": "Sweden",
-      "what": "SI scholarship portal (open 9 to 25 Feb 2027)",
-      "due": "2027-02-25",
-      "dueLabel": "9 to 25 Feb 2027",
-      "note": "Results expected 23 April 2027.",
+      "funding": "Full tuition, SEK 12,000 a month, SEK 15,000 travel",
+      "deadlines": [
+        {
+          "label": "University Admissions application",
+          "date": "2027-01-15"
+        },
+        {
+          "label": "SI scholarship portal (opens 9 Feb)",
+          "date": "2027-02-25",
+          "text": "9 to 25 Feb 2027"
+        }
+      ],
+      "note": "Your picks: KTH Distributed Systems, Chalmers, Linnaeus, Blekinge. Check they're on SI's 2027 list. SI results 23 April 2027.",
       "url": "https://kau.se/en/si-scholarship-global-professionals"
     },
     {
       "id": "padova",
-      "name": "University of Padova, Call Two",
+      "rank": 3,
+      "picked": true,
+      "status": "open",
+      "name": "University of Padova + Veneto regional grant",
       "country": "Italy",
-      "what": "Master's application (Call Two, open 1 Dec 2026 to 1 Mar 2027)",
-      "due": "2027-03-01",
-      "note": "€60 application fee. The Veneto regional grant has its own later call and needs family income papers.",
+      "funding": "Regional grant: tuition waiver plus cash, based on family income",
+      "deadlines": [
+        {
+          "label": "Call Two application (€60 fee)",
+          "date": "2027-03-01"
+        }
+      ],
+      "note": "The Veneto regional grant has its own later call.",
       "url": "https://www.unipd.it/en/study-english-how-apply"
     },
     {
-      "id": "tartu",
-      "name": "University of Tartu MSc Computer Science",
-      "country": "Estonia",
-      "what": "Application window 2 Jan to 15 Mar 2027",
-      "due": "2027-03-15",
-      "note": "€7,200 a year. Needs IELTS or TOEFL (no Duolingo).",
-      "url": "https://ut.ee/en/node/71431"
-    },
-    {
-      "id": "turkiye",
-      "name": "Türkiye Bursları 2027",
-      "country": "Türkiye",
-      "what": "Scholarship application",
-      "due": null,
-      "dueLabel": "Expected Jan to Feb 2027 (not announced yet)",
-      "note": "Check the official site for the 2027 dates.",
-      "url": "https://turkiyeburslari.gov.tr/duyurular/akademik-basariniza-turkiye-burslari-destegi-126"
-    },
-    {
       "id": "iyt",
+      "rank": 4,
+      "picked": false,
+      "status": "upcoming",
       "name": "Invest Your Talent in Italy",
       "country": "Italy",
-      "what": "Scholarship call",
-      "due": null,
-      "dueLabel": "Expected around April to May 2027",
-      "note": "€10,800 a year with an internship in an Italian company.",
+      "funding": "€10,800 a year, internship in an Italian company",
+      "deadlines": [
+        {
+          "label": "2027 call",
+          "date": null,
+          "text": "Not announced yet (last one ran 20 Apr to 11 May 2026)"
+        }
+      ],
+      "note": "An English-taught degree certificate can count as C1.",
       "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call"
     },
     {
-      "id": "kent-admission",
-      "name": "Kent State MS Computer Science admission",
+      "id": "kent",
+      "rank": 5,
+      "picked": true,
+      "status": "open",
+      "name": "Kent State University MS Computer Science",
       "country": "United States",
-      "what": "Admission application for Fall 2027",
-      "due": "2027-06-15",
-      "note": "Apply much earlier than this if you want the assistantship (form due 31 Jan).",
-      "url": "https://catalog.kent.edu/colleges/as/cs/computer-science-ms"
+      "funding": "Assistantship: $16,400 stipend plus tuition waiver (if awarded)",
+      "deadlines": [
+        {
+          "label": "Assistantship form (must be admitted first)",
+          "date": "2027-01-31"
+        },
+        {
+          "label": "Admission for Fall 2027",
+          "date": "2027-06-15"
+        }
+      ],
+      "note": "Duolingo 100 accepted. Apply for admission early so the assistantship form can go in by 31 Jan.",
+      "url": "https://www.kent.edu/cs/financial-aid-support-and-graduate-assistantships"
+    },
+    {
+      "id": "cybersure",
+      "rank": 6,
+      "picked": false,
+      "status": "open",
+      "name": "CYBERSURE Erasmus Mundus",
+      "country": "EU (several countries)",
+      "funding": "Tuition plus €1,400 a month",
+      "deadlines": [
+        {
+          "label": "Application",
+          "date": "2027-01-04"
+        }
+      ],
+      "note": "Stretch: likely needs IELTS or TOEFL and very high grades.",
+      "url": "https://cybersure-master.eu/"
+    },
+    {
+      "id": "germany",
+      "rank": 7,
+      "picked": false,
+      "status": "open",
+      "name": "Germany, tuition-free public universities (e.g. Saarland)",
+      "country": "Germany",
+      "funding": "No tuition, small semester fee; you must show living money",
+      "deadlines": [
+        {
+          "label": "Saarland Informatics",
+          "date": "2027-05-15"
+        }
+      ],
+      "note": "Saarland wants C1 English and doesn't accept an MOI letter.",
+      "url": "https://uni-saarland.de/en/study/programmes/master/informatics.html"
+    },
+    {
+      "id": "turkiye",
+      "rank": 8,
+      "picked": true,
+      "status": "upcoming",
+      "name": "Türkiye Bursları",
+      "country": "Türkiye",
+      "funding": "Full tuition, stipend, housing",
+      "deadlines": [
+        {
+          "label": "2027 call",
+          "date": null,
+          "text": "Not published yet (expected Jan to Feb 2027)"
+        }
+      ],
+      "note": "",
+      "url": "https://turkiyeburslari.gov.tr/duyurular/akademik-basariniza-turkiye-burslari-destegi-126"
+    },
+    {
+      "id": "regina",
+      "rank": 9,
+      "picked": false,
+      "status": "open",
+      "name": "University of Regina MSc Computer Science (thesis)",
+      "country": "Canada",
+      "funding": "Only if a professor funds you; university awards not guaranteed",
+      "deadlines": [
+        {
+          "label": "Fall 2027 application",
+          "date": "2027-02-15"
+        }
+      ],
+      "note": "Transcripts must be verified by WES first. Email professors before applying.",
+      "url": "https://www.uregina.ca/science/computer-science/graduate-programs/application-process.html"
+    },
+    {
+      "id": "tartu",
+      "rank": 10,
+      "picked": false,
+      "status": "open",
+      "name": "University of Tartu MSc Computer Science",
+      "country": "Estonia",
+      "funding": "€7,200 a year tuition, limited 50% cuts after semester one",
+      "deadlines": [
+        {
+          "label": "Application window (opens 2 Jan)",
+          "date": "2027-03-15",
+          "text": "2 Jan to 15 Mar 2027"
+        }
+      ],
+      "note": "Needs IELTS 6.0 or TOEFL. No Duolingo.",
+      "url": "https://ut.ee/en/node/71431"
+    },
+    {
+      "id": "slu",
+      "rank": 11,
+      "picked": false,
+      "status": "open",
+      "name": "Saint Louis University MS CS",
+      "country": "United States",
+      "funding": "Merit scholarships and assistantships, amounts not stated",
+      "deadlines": [
+        {
+          "label": "Fall application",
+          "date": "2027-06-01"
+        }
+      ],
+      "note": "Program cost about $42,000.",
+      "url": "https://www.slu.edu/science-and-engineering/academics/graduate-programs/computer-science-ms.php"
+    },
+    {
+      "id": "illinois",
+      "rank": 12,
+      "picked": false,
+      "status": "open",
+      "name": "Illinois State MS CS",
+      "country": "United States",
+      "funding": "Assistantship with 100% tuition waiver",
+      "deadlines": [
+        {
+          "label": "Application",
+          "date": "2027-05-01"
+        }
+      ],
+      "note": "GPA bar 3.25, Duolingo 115.",
+      "url": "https://illinoisstate.edu/academics/computer-science-masters/"
+    },
+    {
+      "id": "austria",
+      "rank": 13,
+      "picked": false,
+      "status": "tbc",
+      "name": "Austria public universities (TU Wien, Vienna)",
+      "country": "Austria",
+      "funding": "€726.72 a semester for non-EU students; waiver not confirmed",
+      "deadlines": [
+        {
+          "label": "Not checked",
+          "date": null,
+          "text": "Not checked"
+        }
+      ],
+      "note": "",
+      "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen/universitaet/Seite.160104"
+    },
+    {
+      "id": "ediss",
+      "rank": 90,
+      "picked": false,
+      "status": "closed",
+      "name": "EDISS Erasmus Mundus",
+      "country": "EU (several countries)",
+      "funding": "Tuition plus €1,400 a month",
+      "deadlines": [
+        {
+          "label": "Closed for 2027",
+          "date": null,
+          "text": "2027 rounds ran 23 Sep to 1 Nov 2026"
+        }
+      ],
+      "note": "Also takes only IELTS or TOEFL.",
+      "url": "https://www.master-ediss.eu/"
+    },
+    {
+      "id": "deai",
+      "rank": 91,
+      "picked": false,
+      "status": "closed",
+      "name": "DEAI Erasmus Mundus (data engineering and AI)",
+      "country": "EU (several countries)",
+      "funding": "Tuition plus €1,400 a month",
+      "deadlines": [
+        {
+          "label": "Closed",
+          "date": null,
+          "text": "Pre-enrolment shows as closed"
+        }
+      ],
+      "note": "",
+      "url": ""
+    },
+    {
+      "id": "memorial",
+      "rank": 92,
+      "picked": false,
+      "status": "closed",
+      "name": "Memorial University MSc Computer Science",
+      "country": "Canada",
+      "funding": "Thesis funding package (amount not confirmed)",
+      "deadlines": [
+        {
+          "label": "Closed for Fall 2027",
+          "date": null,
+          "text": "Fall deadline was 1 Dec 2026"
+        }
+      ],
+      "note": "",
+      "url": "https://www.mun.ca/become/graduate/apply-to-memorial/application-deadlines/"
     },
     {
       "id": "miu",
+      "rank": 93,
+      "picked": false,
+      "status": "closed",
       "name": "MIU ComPro",
       "country": "United States",
-      "what": "MS Computer Science (rolling entries)",
-      "due": null,
-      "dueLabel": "Rolling, several entries a year",
-      "note": "No scholarship: tuition financed by a loan repaid from the practicum salary.",
-      "url": "https://admin.cs.miu.edu/agreement"
+      "funding": "No scholarship (loan repaid from practicum salary)",
+      "deadlines": [
+        {
+          "label": "Paused",
+          "date": null,
+          "text": "Admissions stopped in May 2026, until further notice"
+        }
+      ],
+      "note": "",
+      "url": "https://www.miu.edu/ms-in-computer-science"
+    },
+    {
+      "id": "mastercard",
+      "rank": 94,
+      "picked": false,
+      "status": "closed",
+      "name": "Mastercard Foundation Scholars (UBC, McGill, U of T)",
+      "country": "Canada",
+      "funding": "Full",
+      "deadlines": [
+        {
+          "label": "Closed for 2027",
+          "date": null,
+          "text": "U of T recruits for 2028–29 from May 2027"
+        }
+      ],
+      "note": "",
+      "url": "https://internationalexperience.utoronto.ca/global-experiences/global-scholarships/mastercard-foundation-scholars"
+    },
+    {
+      "id": "eiffel",
+      "rank": 95,
+      "picked": false,
+      "status": "closed",
+      "name": "France: Eiffel scholarship",
+      "country": "France",
+      "funding": "About full living support",
+      "deadlines": [
+        {
+          "label": "Closed for 2027",
+          "date": null,
+          "text": "School deadlines passed (e.g. Sorbonne 23 Nov 2026)"
+        }
+      ],
+      "note": "",
+      "url": "https://www.sorbonne-universite.fr/en/news/france-excellence-eiffel-scholarship-programme-2027/2028-0"
+    }
+  ],
+  "applications": {
+    "hungary": [
+      {
+        "id": "programmes",
+        "text": "Programmes chosen: 1st ELTE MSc Computer Science (Software and Service Architectures), 2nd Debrecen MSc Computer Science (Artificial Intelligence)",
+        "status": "done"
+      },
+      {
+        "id": "docs",
+        "text": "Upload documents (degree, transcript, passport, language proof)",
+        "status": "todo"
+      },
+      {
+        "id": "letter-draft",
+        "text": "Motivation letter drafted",
+        "status": "done"
+      },
+      {
+        "id": "letter-examples",
+        "text": "Fill in your own examples in the motivation letter",
+        "status": "doing",
+        "where": "Open the letter (needs your Claude sign-in)",
+        "whereUrl": "https://claude.ai/artifact/WfFA9Y1GyHcDtowXJq2n29"
+      },
+      {
+        "id": "letter-review",
+        "text": "Motivation letter reviewed by you",
+        "status": "todo"
+      },
+      {
+        "id": "submit",
+        "text": "Application submitted on the portal",
+        "status": "todo",
+        "due": "2027-01-15T14:00:00+01:00"
+      },
+      {
+        "id": "nomination",
+        "text": "Ethiopian nominating office step done",
+        "status": "todo"
+      },
+      {
+        "id": "result",
+        "text": "Result received",
+        "status": "todo"
+      }
+    ],
+    "sweden": [
+      {
+        "id": "programmes",
+        "text": "Programmes chosen: KTH Distributed Systems, Chalmers, Linnaeus, Blekinge (from the 2025/26 SI list)",
+        "status": "done"
+      },
+      {
+        "id": "si-list-check",
+        "text": "Check all four programmes are on the 2027 SI eligible list",
+        "status": "todo",
+        "due": "2027-01-15"
+      },
+      {
+        "id": "ua-submit",
+        "text": "University Admissions application submitted",
+        "status": "todo",
+        "due": "2027-01-15"
+      },
+      {
+        "id": "docs",
+        "text": "Documents uploaded (degree, transcript, MOI letter, passport)",
+        "status": "todo"
+      },
+      {
+        "id": "letter-draft",
+        "text": "SI motivation letter drafted",
+        "status": "done"
+      },
+      {
+        "id": "letter-examples",
+        "text": "Fill in your own examples in the SI letter",
+        "status": "doing",
+        "where": "Open the letter (needs your Claude sign-in)",
+        "whereUrl": "https://claude.ai/artifact/WfFA9Y1GyHcDtowXJq2n29"
+      },
+      {
+        "id": "letter-review",
+        "text": "SI motivation letter reviewed by you",
+        "status": "todo"
+      },
+      {
+        "id": "si-submit",
+        "text": "SI scholarship application submitted (9 to 25 Feb)",
+        "status": "todo",
+        "due": "2027-02-25"
+      },
+      {
+        "id": "result",
+        "text": "SI result received (23 Apr)",
+        "status": "todo"
+      }
+    ],
+    "padova": [
+      {
+        "id": "programme",
+        "text": "Choose programme",
+        "status": "todo"
+      },
+      {
+        "id": "docs",
+        "text": "Degree and transcript in English ready",
+        "status": "todo"
+      },
+      {
+        "id": "letter-draft",
+        "text": "Motivation letter drafted",
+        "status": "todo"
+      },
+      {
+        "id": "letter-review",
+        "text": "Motivation letter reviewed by you",
+        "status": "todo"
+      },
+      {
+        "id": "submit",
+        "text": "Application submitted and €60 fee paid",
+        "status": "todo",
+        "due": "2027-03-01"
+      },
+      {
+        "id": "grant",
+        "text": "Veneto regional grant application (later call)",
+        "status": "todo"
+      }
+    ],
+    "kent": [
+      {
+        "id": "duolingo",
+        "text": "Duolingo result (100+) ready",
+        "status": "todo"
+      },
+      {
+        "id": "admission",
+        "text": "Admission application submitted",
+        "status": "todo"
+      },
+      {
+        "id": "admitted",
+        "text": "Admission decision received",
+        "status": "todo"
+      },
+      {
+        "id": "assistantship",
+        "text": "Assistantship form submitted",
+        "status": "todo",
+        "due": "2027-01-31"
+      }
+    ],
+    "turkiye": [
+      {
+        "id": "call",
+        "text": "2027 call published",
+        "status": "todo"
+      },
+      {
+        "id": "docs",
+        "text": "Documents ready (passport, photo, diploma, transcript)",
+        "status": "todo"
+      },
+      {
+        "id": "letter-draft",
+        "text": "Motivation letter drafted",
+        "status": "todo"
+      },
+      {
+        "id": "submit",
+        "text": "Application submitted",
+        "status": "todo"
+      }
+    ]
+  },
+  "defaultSteps": [
+    {
+      "id": "requirements",
+      "text": "Requirements checked",
+      "status": "todo"
+    },
+    {
+      "id": "docs",
+      "text": "Documents ready",
+      "status": "todo"
+    },
+    {
+      "id": "letter-draft",
+      "text": "Motivation letter drafted",
+      "status": "todo"
+    },
+    {
+      "id": "letter-review",
+      "text": "Motivation letter reviewed by you",
+      "status": "todo"
+    },
+    {
+      "id": "submit",
+      "text": "Application submitted",
+      "status": "todo"
+    },
+    {
+      "id": "result",
+      "text": "Result received",
+      "status": "todo"
     }
   ],
   "checklist": [
-    { "id": "moi", "text": "MOI (medium of instruction) letter from ASTU" },
-    { "id": "transcripts", "text": "Official transcripts" },
-    { "id": "degree", "text": "Degree certificate" },
-    { "id": "passport", "text": "Passport (valid for the whole study period)" },
-    { "id": "duolingo", "text": "Duolingo English Test result" },
-    { "id": "cv", "text": "CV (updated)" },
-    { "id": "motivation-hu", "text": "Motivation letter: Stipendium Hungaricum" },
-    { "id": "motivation-se", "text": "Motivation letter: Sweden / SI" },
-    { "id": "motivation-it", "text": "Motivation letter: Padova" },
-    { "id": "rec1", "text": "Recommendation letter 1" },
-    { "id": "rec2", "text": "Recommendation letter 2" },
-    { "id": "padova-income", "text": "Family income papers for the Veneto regional grant" }
+    {
+      "id": "moi",
+      "text": "MOI (medium of instruction) letter from ASTU"
+    },
+    {
+      "id": "transcripts",
+      "text": "Official transcripts"
+    },
+    {
+      "id": "degree",
+      "text": "Degree certificate"
+    },
+    {
+      "id": "passport",
+      "text": "Passport (valid for the whole study period)"
+    },
+    {
+      "id": "duolingo",
+      "text": "Duolingo English Test result"
+    },
+    {
+      "id": "cv",
+      "text": "CV (updated)"
+    },
+    {
+      "id": "motivation-hu",
+      "text": "Motivation letter: Stipendium Hungaricum"
+    },
+    {
+      "id": "motivation-se",
+      "text": "Motivation letter: Sweden / SI"
+    },
+    {
+      "id": "motivation-it",
+      "text": "Motivation letter: Padova"
+    },
+    {
+      "id": "rec1",
+      "text": "Recommendation letter 1"
+    },
+    {
+      "id": "rec2",
+      "text": "Recommendation letter 2"
+    },
+    {
+      "id": "padova-income",
+      "text": "Family income papers for the Veneto regional grant"
+    },
+    {
+      "id": "wes",
+      "text": "WES transcript check (only if applying to Regina)"
+    }
   ],
   "toConfirm": [
-    { "id": "c-hu", "text": "Which Hungarian host universities accept an English-taught degree, and the Ethiopian nominating office's own deadline" },
-    { "id": "c-pd", "text": "Whether Padova accepts an MOI letter or Duolingo" },
-    { "id": "c-si", "text": "Swedish programmes on SI's 2027 eligible list, and the work-experience hours SI asks for" },
-    { "id": "c-tr", "text": "Türkiye Bursları 2027 dates and requirements for master's" },
-    { "id": "c-kent", "text": "Kent State admission timing so the assistantship form can go in by 31 Jan" }
+    {
+      "id": "c-hu",
+      "text": "Which Hungarian host universities accept an English-taught degree, and the Ethiopian nominating office's own deadline"
+    },
+    {
+      "id": "c-pd",
+      "text": "Whether Padova accepts an MOI letter or Duolingo"
+    },
+    {
+      "id": "c-tr",
+      "text": "Türkiye Bursları 2027 dates and requirements for master's"
+    },
+    {
+      "id": "c-rg",
+      "text": "Whether Ethiopia is on Regina's English-medium country list"
+    },
+    {
+      "id": "c-at",
+      "text": "Whether Austria waives tuition for Ethiopian citizens"
+    },
+    {
+      "id": "c-si2",
+      "text": "Check KTH Distributed Systems, Chalmers, Linnaeus and Blekinge are on SI's 2027 eligible list (before 15 Jan)"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-14",
+      "items": [
+        "Re-checked every option on its official page.",
+        "Marked closed or paused: MIU ComPro, EDISS, DEAI, Memorial, Mastercard Foundation, Eiffel.",
+        "Added University of Regina (deadline 15 Feb 2027, WES check first).",
+        "Picked Hungary programmes: ELTE first, Debrecen second.",
+        "Picked Swedish programmes: KTH Distributed Systems, Chalmers, Linnaeus, Blekinge.",
+        "Drafted motivation letters for Stipendium Hungaricum and Sweden / SI; your own examples still need filling in.",
+        "Built this tracker and published it on GitHub Pages, with progress synced through the repo."
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "items": [
+        "First scholarship search done.",
+        "Picked Stipendium Hungaricum, Türkiye Bursları and Padova; dropped Korea.",
+        "Made the document checklist."
+      ]
+    }
   ]
 }
