@@ -10,36 +10,83 @@
   <header>
     <h1>Master's scholarship tracker 2027</h1>
     <p id="today" class="muted"></p>
+    <p id="syncStatus" class="sync">Loading…</p>
+    <nav>
+      <a href="#overview">Overview</a>
+      <a href="#applications">Applications</a>
+      <a href="#deadlines">Deadlines</a>
+      <a href="#options">All options</a>
+      <a href="#documents">Documents</a>
+      <a href="#log">Daily log</a>
+      <a href="#sync">Sync</a>
+    </nav>
   </header>
 
   <main>
-    <section>
-      <h2>Next up</h2>
+    <section id="overview">
+      <h2>Overview</h2>
       <div id="next" class="next"></div>
+      <div id="stats" class="stats"></div>
     </section>
 
-    <section>
-      <h2>Deadlines</h2>
-      <p class="muted">Tick an application once it's submitted. Ticks are saved in this browser only.</p>
-      <div id="deadlines"></div>
+    <section id="applications">
+      <h2>My applications</h2>
+      <p class="muted">The programmes you picked, with each step. Tick a step when it's done. Star or unstar programmes under All options.</p>
+      <div id="apps"></div>
     </section>
 
-    <section>
-      <h2>Documents and steps</h2>
+    <section id="deadlines">
+      <h2>Upcoming deadlines</h2>
+      <div id="deadlineList"></div>
+    </section>
+
+    <section id="options">
+      <h2>All options</h2>
+      <div class="filters" id="filters"></div>
+      <div id="optionList"></div>
+    </section>
+
+    <section id="documents">
+      <h2>Documents</h2>
       <div class="progress"><div id="bar"></div></div>
       <p id="progressText" class="muted"></p>
       <ul id="checklist" class="checks"></ul>
+      <h3>Still to confirm</h3>
+      <ul id="confirm" class="checks"></ul>
     </section>
 
-    <section>
-      <h2>Still to confirm</h2>
-      <ul id="confirm" class="checks"></ul>
+    <section id="log">
+      <h2>Daily log</h2>
+      <div class="noteform">
+        <input id="noteText" type="text" maxlength="300" placeholder="Add a note for today (this page is public, so no personal details)">
+        <button id="addNote" type="button">Add</button>
+      </div>
+      <div id="logList"></div>
+    </section>
+
+    <section id="sync">
+      <details>
+        <summary>Sync across devices</summary>
+        <p class="muted">Ticks, stars and notes are saved to <code>progress.json</code> in this GitHub repo, so your phone and computer show the same progress. Each device needs a GitHub token once. The token stays in that browser only and is never put in the repo.</p>
+        <ol class="muted">
+          <li>On GitHub, open Settings, then Developer settings, then Personal access tokens, then Fine-grained tokens, and choose Generate new token.</li>
+          <li>Under Repository access, pick Only select repositories and choose <code>scholarship-tracker</code>.</li>
+          <li>Under Repository permissions, set Contents to Read and write. Leave everything else as it is.</li>
+          <li>Copy the token, paste it here and press Save. Do the same on your other device.</li>
+        </ol>
+        <div class="tokenrow">
+          <input id="token" type="password" autocomplete="off" placeholder="Paste GitHub token">
+          <button id="saveToken" type="button">Save</button>
+          <button id="removeToken" type="button">Remove</button>
+        </div>
+        <p id="tokenState" class="muted"></p>
+      </details>
     </section>
   </main>
 
   <footer class="muted">
-    <p>Dates were read on official pages on <span id="updated"></span>. Always check the official page before you apply.</p>
-    <button id="reset" type="button">Clear my ticks</button>
+    <p>Dates were read on official pages; last data update <span id="updated"></span>. Always check the official page before you apply.</p>
+    <button id="reset" type="button">Clear all my ticks</button>
   </footer>
 
   <script src="app.js"></script>

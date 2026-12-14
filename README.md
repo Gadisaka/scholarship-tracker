@@ -1,9 +1,24 @@
 # Master's scholarship tracker 2027
 
-A small static page that lists master's scholarship deadlines with days left, plus a checklist of documents and steps.
+One page to oversee the whole master's scholarship search: every option with open or closed status, the programmes picked, each application's steps, upcoming deadlines with days left, the document checklist, and a dated log of the work.
 
-- `data.json` holds the deadlines and checklist. Edit it to add or change items.
-- Ticks are saved in the browser's localStorage, so they stay on the device you used.
-- Published with GitHub Pages from the `main` branch.
+Live page: https://gadisaka.github.io/scholarship-tracker/
+
+## How it's built
+
+- `data.json` (branch `main`) holds the options, application steps, checklist and the daily log. The page reads it live from `main`, so editing it updates the page within a few minutes with no redeploy.
+- `progress.json` (branch `main`) holds what you tick on the page: steps, documents, stars (picks) and your own notes. The page writes it through the GitHub API.
+- The page code (`index.html`, `app.js`, `style.css`) is served from the `gh-pages` branch. Keep `main` and `gh-pages` code the same.
+
+## Updating data.json
+
+- Option `status`: `open`, `upcoming`, `closed` or `tbc`.
+- Step `status`: `todo`, `doing` or `done`. A tick on the page overrides it.
+- Add each day's work as a new entry at the top of `log`, with the date as `YYYY-MM-DD`.
+- The repo is public: never add personal details (grades, passport, income, letter text).
+
+## Sync across devices
+
+Each device needs a fine-grained GitHub token (this repo only, Contents: Read and write), pasted into the Sync box on the page. The token is kept in that browser's localStorage only and is never committed. Without a token the page still shows synced progress but keeps new changes on that device only.
 
 Always confirm dates on the official pages before applying.
