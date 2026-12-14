@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-14",
-  "_howToUpdate": "Edit this file on the main branch. The page reads it live. Option status: open, upcoming, closed or tbc. Step status: todo, doing or done. Add a log entry for each day's work at the top of 'log'. Never put personal details here: the repo is public.",
+  "_howToUpdate": "Edit this file on the main branch. The page reads it live. Option status: open, upcoming, closed or tbc. Step status: todo, doing or done. Letter status: not-started, drafted, reviewed, final or sent. Add a log entry for each day's work at the top of 'log'. Never put personal details here: the repo is public.",
   "options": [
     {
       "id": "hungary",
@@ -229,9 +229,9 @@
       "funding": "€726.72 a semester for non-EU students; waiver not confirmed",
       "deadlines": [
         {
-          "label": "Not checked",
+          "label": "Deadline",
           "date": null,
-          "text": "Not checked"
+          "text": "Not checked yet"
         }
       ],
       "note": "",
@@ -655,6 +655,40 @@
         "Picked Stipendium Hungaricum, Türkiye Bursları and Padova; dropped Korea.",
         "Made the document checklist."
       ]
+    }
+  ],
+  "letters": [
+    {
+      "id": "hungary",
+      "app": "hungary",
+      "title": "Stipendium Hungaricum motivation letter",
+      "status": "drafted",
+      "statusText": "Drafted. Your own examples still need filling in.",
+      "where": "Open the draft (needs your Claude sign-in)",
+      "whereUrl": "https://claude.ai/artifact/WfFA9Y1GyHcDtowXJq2n29"
+    },
+    {
+      "id": "sweden",
+      "app": "sweden",
+      "title": "Sweden / SI motivation letter",
+      "status": "drafted",
+      "statusText": "Drafted. Your own examples still need filling in.",
+      "where": "Open the draft (needs your Claude sign-in)",
+      "whereUrl": "https://claude.ai/artifact/WfFA9Y1GyHcDtowXJq2n29"
+    },
+    {
+      "id": "padova",
+      "app": "padova",
+      "title": "Padova motivation letter",
+      "status": "not-started",
+      "statusText": "Not started yet."
+    },
+    {
+      "id": "turkiye",
+      "app": "turkiye",
+      "title": "Türkiye Bursları motivation letter",
+      "status": "not-started",
+      "statusText": "Not started. Wait for the 2027 call to see what it asks."
     }
   ]
 }
