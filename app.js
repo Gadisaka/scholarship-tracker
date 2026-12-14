@@ -102,7 +102,7 @@
         schedulePush(0);
         return;
       }
-      setSync(token() ? "Synced with GitHub." : "Showing synced progress. Sync is off on this device, so new changes stay here until you add a token (see Settings).", token() ? "ok" : "warn");
+      setSync(token() ? "Synced with GitHub." : "Showing synced progress. Sync is off on this device, so new ticks stay here until you add a GitHub token.", token() ? "ok" : "warn");
     } catch (e) {
       setSync("Couldn't reach GitHub just now. Showing what's saved on this device.", "warn");
     }
