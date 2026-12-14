@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Master's Scholarship Tracker 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Master's scholarship tracker 2027</h1>
+    <p id="today" class="muted"></p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Next up</h2>
+      <div id="next" class="next"></div>
+    </section>
+
+    <section>
+      <h2>Deadlines</h2>
+      <p class="muted">Tick an application once it's submitted. Ticks are saved in this browser only.</p>
+      <div id="deadlines"></div>
+    </section>
+
+    <section>
+      <h2>Documents and steps</h2>
+      <div class="progress"><div id="bar"></div></div>
+      <p id="progressText" class="muted"></p>
+      <ul id="checklist" class="checks"></ul>
+    </section>
+
+    <section>
+      <h2>Still to confirm</h2>
+      <ul id="confirm" class="checks"></ul>
+    </section>
+  </main>
+
+  <footer class="muted">
+    <p>Dates were read on official pages on <span id="updated"></span>. Always check the official page before you apply.</p>
+    <button id="reset" type="button">Clear my ticks</button>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

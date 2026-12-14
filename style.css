@@ -1,0 +1,36 @@
+:root {
+  --bg: #f7f7f5; --card: #fff; --text: #1d1d1f; --muted: #6b6b70;
+  --border: #e3e3e0; --accent: #2457d6; --red: #c62828; --amber: #b26a00; --green: #2e7d32;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #151517; --card: #1f1f22; --text: #f1f1f3; --muted: #a0a0a8; --border: #33333a; --accent: #7aa2ff; --red: #ff6b6b; --amber: #ffb74d; --green: #81c784; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.45; }
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+header { padding-top: 28px; }
+h1 { font-size: 1.6rem; margin: 0 0 4px; }
+h2 { font-size: 1.15rem; margin: 28px 0 10px; }
+.muted { color: var(--muted); font-size: 0.9rem; }
+a { color: var(--accent); }
+.next { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.next .big { font-size: 2.2rem; font-weight: 700; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; display: flex; gap: 12px; align-items: flex-start; }
+.card.done { opacity: 0.55; }
+.card.done .title { text-decoration: line-through; }
+.card .body { flex: 1; }
+.card .title { font-weight: 600; }
+.card .meta { font-size: 0.88rem; color: var(--muted); }
+.card .note { font-size: 0.88rem; margin-top: 4px; }
+.days { min-width: 86px; text-align: right; font-weight: 700; }
+.days small { display: block; font-weight: 400; color: var(--muted); font-size: 0.75rem; }
+.urgent { color: var(--red); } .soon { color: var(--amber); } .ok { color: var(--green); } .past { color: var(--muted); }
+input[type=checkbox] { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex-shrink: 0; }
+.checks { list-style: none; padding: 0; margin: 0; }
+.checks li { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+.checks label { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; }
+.checks li.done span { text-decoration: line-through; color: var(--muted); }
+.progress { height: 10px; background: var(--border); border-radius: 6px; overflow: hidden; }
+#bar { height: 100%; width: 0; background: var(--accent); transition: width .3s; }
+footer { padding-bottom: 40px; margin-top: 30px; }
+button { background: none; border: 1px solid var(--border); color: var(--muted); border-radius: 8px; padding: 6px 12px; cursor: pointer; }

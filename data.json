@@ -1,0 +1,130 @@
+{
+  "updated": "2026-12-14",
+  "deadlines": [
+    {
+      "id": "cybersure",
+      "name": "CYBERSURE Erasmus Mundus",
+      "country": "EU (several countries)",
+      "what": "Erasmus Mundus joint master's application (cybersecurity)",
+      "due": "2027-01-04",
+      "note": "Stretch option: likely needs IELTS or TOEFL and very high grades.",
+      "url": "https://cybersure-master.eu/"
+    },
+    {
+      "id": "hungary",
+      "name": "Stipendium Hungaricum",
+      "country": "Hungary",
+      "what": "Scholarship application (up to 2 programmes)",
+      "due": "2027-01-15T14:00:00+01:00",
+      "dueLabel": "15 Jan 2027, 2 p.m. CET",
+      "note": "Also apply through Ethiopia's nominating (sending) office, which may set an earlier date. Check which host universities accept an English-taught degree.",
+      "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
+    },
+    {
+      "id": "sweden-uni",
+      "name": "Sweden: master's applications",
+      "country": "Sweden",
+      "what": "Apply to programmes on University Admissions",
+      "due": "2027-01-15",
+      "note": "Needed before the SI scholarship. Pick programmes on SI's eligible list.",
+      "url": "https://universityadmissions.se/en/entry-requirements/english-language-requirements/"
+    },
+    {
+      "id": "kent-assistantship",
+      "name": "Kent State assistantship form",
+      "country": "United States",
+      "what": "Graduate assistantship form for Fall 2027",
+      "due": "2027-01-31",
+      "note": "You must already be admitted, so apply for admission first (December or early January).",
+      "url": "https://www.kent.edu/cs/financial-aid-support-and-graduate-assistantships"
+    },
+    {
+      "id": "sweden-si",
+      "name": "SI Scholarship for Global Professionals",
+      "country": "Sweden",
+      "what": "SI scholarship portal (open 9 to 25 Feb 2027)",
+      "due": "2027-02-25",
+      "dueLabel": "9 to 25 Feb 2027",
+      "note": "Results expected 23 April 2027.",
+      "url": "https://kau.se/en/si-scholarship-global-professionals"
+    },
+    {
+      "id": "padova",
+      "name": "University of Padova, Call Two",
+      "country": "Italy",
+      "what": "Master's application (Call Two, open 1 Dec 2026 to 1 Mar 2027)",
+      "due": "2027-03-01",
+      "note": "€60 application fee. The Veneto regional grant has its own later call and needs family income papers.",
+      "url": "https://www.unipd.it/en/study-english-how-apply"
+    },
+    {
+      "id": "tartu",
+      "name": "University of Tartu MSc Computer Science",
+      "country": "Estonia",
+      "what": "Application window 2 Jan to 15 Mar 2027",
+      "due": "2027-03-15",
+      "note": "€7,200 a year. Needs IELTS or TOEFL (no Duolingo).",
+      "url": "https://ut.ee/en/node/71431"
+    },
+    {
+      "id": "turkiye",
+      "name": "Türkiye Bursları 2027",
+      "country": "Türkiye",
+      "what": "Scholarship application",
+      "due": null,
+      "dueLabel": "Expected Jan to Feb 2027 (not announced yet)",
+      "note": "Check the official site for the 2027 dates.",
+      "url": "https://turkiyeburslari.gov.tr/duyurular/akademik-basariniza-turkiye-burslari-destegi-126"
+    },
+    {
+      "id": "iyt",
+      "name": "Invest Your Talent in Italy",
+      "country": "Italy",
+      "what": "Scholarship call",
+      "due": null,
+      "dueLabel": "Expected around April to May 2027",
+      "note": "€10,800 a year with an internship in an Italian company.",
+      "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call"
+    },
+    {
+      "id": "kent-admission",
+      "name": "Kent State MS Computer Science admission",
+      "country": "United States",
+      "what": "Admission application for Fall 2027",
+      "due": "2027-06-15",
+      "note": "Apply much earlier than this if you want the assistantship (form due 31 Jan).",
+      "url": "https://catalog.kent.edu/colleges/as/cs/computer-science-ms"
+    },
+    {
+      "id": "miu",
+      "name": "MIU ComPro",
+      "country": "United States",
+      "what": "MS Computer Science (rolling entries)",
+      "due": null,
+      "dueLabel": "Rolling, several entries a year",
+      "note": "No scholarship: tuition financed by a loan repaid from the practicum salary.",
+      "url": "https://admin.cs.miu.edu/agreement"
+    }
+  ],
+  "checklist": [
+    { "id": "moi", "text": "MOI (medium of instruction) letter from ASTU" },
+    { "id": "transcripts", "text": "Official transcripts" },
+    { "id": "degree", "text": "Degree certificate" },
+    { "id": "passport", "text": "Passport (valid for the whole study period)" },
+    { "id": "duolingo", "text": "Duolingo English Test result" },
+    { "id": "cv", "text": "CV (updated)" },
+    { "id": "motivation-hu", "text": "Motivation letter: Stipendium Hungaricum" },
+    { "id": "motivation-se", "text": "Motivation letter: Sweden / SI" },
+    { "id": "motivation-it", "text": "Motivation letter: Padova" },
+    { "id": "rec1", "text": "Recommendation letter 1" },
+    { "id": "rec2", "text": "Recommendation letter 2" },
+    { "id": "padova-income", "text": "Family income papers for the Veneto regional grant" }
+  ],
+  "toConfirm": [
+    { "id": "c-hu", "text": "Which Hungarian host universities accept an English-taught degree, and the Ethiopian nominating office's own deadline" },
+    { "id": "c-pd", "text": "Whether Padova accepts an MOI letter or Duolingo" },
+    { "id": "c-si", "text": "Swedish programmes on SI's 2027 eligible list, and the work-experience hours SI asks for" },
+    { "id": "c-tr", "text": "Türkiye Bursları 2027 dates and requirements for master's" },
+    { "id": "c-kent", "text": "Kent State admission timing so the assistantship form can go in by 31 Jan" }
+  ]
+}
