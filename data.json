@@ -560,6 +560,258 @@
       ],
       "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
       "url": "https://semo.edu/academics/programs/business-computing/graduate/ms-applied-cs"
+    },
+    {
+      "id": "ca-unbc",
+      "rank": 40,
+      "picked": false,
+      "status": "tbc",
+      "name": "University of Northern British Columbia MSc Computer Science",
+      "country": "Canada (Prince George, British Columbia)",
+      "funding": "Department lists awards; amounts not stated",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://www.unbc.ca/computer-science/graduate-program"
+    },
+    {
+      "id": "ca-bishops",
+      "rank": 41,
+      "picked": false,
+      "status": "tbc",
+      "name": "Bishop's University MSc Computer Science",
+      "country": "Canada (Sherbrooke, Quebec)",
+      "funding": "Not stated on the program page; the email asks",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available. Thesis option needs a supervisor.",
+      "url": "https://www.ubishops.ca/academics/faculties-and-schools/faculty-of-natural-sciences-and-mathematics/computer-science/masters-degree-program/"
+    },
+    {
+      "id": "ca-stfx",
+      "rank": 42,
+      "picked": false,
+      "status": "tbc",
+      "name": "St. Francis Xavier University MSc Computer Science",
+      "country": "Canada (Antigonish, Nova Scotia, Catholic roots)",
+      "funding": "Most accepted MSc students get a package covering tuition and part of living costs",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available. Apply by 15 Feb for scholarship consideration. Needs a supervisor before applying.",
+      "url": "https://www.stfx.ca/programs-courses/programs/master-science-computer-science"
+    },
+    {
+      "id": "ca-acadia",
+      "rank": 43,
+      "picked": false,
+      "status": "tbc",
+      "name": "Acadia University MSc Computer Science",
+      "country": "Canada (Wolfville, Nova Scotia)",
+      "funding": "Graduate scholarship or teaching assistantship possible with a 3.0 GPA",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available. Visa students: full application by 1 Feb.",
+      "url": "https://www2.acadiau.ca/academics/graduate/computer-science.html"
+    },
+    {
+      "id": "ca-laurentian",
+      "rank": 44,
+      "picked": false,
+      "status": "tbc",
+      "name": "Laurentian University MSc Computational Sciences",
+      "country": "Canada (Sudbury, Ontario)",
+      "funding": "Teaching assistantships at 75%+; entrance scholarships $1,500 to $3,000",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://laurentian.ca/academics/program/computational-sciences-msc"
+    },
+    {
+      "id": "ca-smu",
+      "rank": 45,
+      "picked": false,
+      "status": "tbc",
+      "name": "Saint Mary's University MSc Computing and Data Analytics",
+      "country": "Canada (Halifax, Nova Scotia, Catholic roots)",
+      "funding": "About $42,000; includes an 8-month paid work term",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available. Application deadline 1 May 2027 for Sept 2027.",
+      "url": "https://www.smu.ca/academics/msc-in-computing-and-data-analytics.html"
+    },
+    {
+      "id": "ca-uwinnipeg",
+      "rank": 46,
+      "picked": false,
+      "status": "tbc",
+      "name": "University of Winnipeg MSc Applied Computer Science and Society",
+      "country": "Canada (Winnipeg, Manitoba)",
+      "funding": "Not stated on the program page; the email asks",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available. Deadline 1 Feb for September, 1 Jul for January.",
+      "url": "https://www.uwinnipeg.ca/programs/msc-acs.html"
+    },
+    {
+      "id": "ca-cue",
+      "rank": 47,
+      "picked": false,
+      "status": "tbc",
+      "name": "Concordia University of Edmonton MSc Information Technology",
+      "country": "Canada (Edmonton, Alberta, Lutheran roots)",
+      "funding": "Not stated; the email asks",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://concordia.ab.ca/graduate-studies/contacts/"
+    },
+    {
+      "id": "ca-tru",
+      "rank": 48,
+      "picked": false,
+      "status": "tbc",
+      "name": "Thompson Rivers University MSc Data Science",
+      "country": "Canada (Kamloops, British Columbia)",
+      "funding": "Scholarships listed as available",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available. January intake only; international deadline 15 Jan.",
+      "url": "https://www.tru.ca/science/programs/mscds.html"
+    },
+    {
+      "id": "ca-unb",
+      "rank": 49,
+      "picked": false,
+      "status": "tbc",
+      "name": "University of New Brunswick Master of Computer Science",
+      "country": "Canada (Fredericton, New Brunswick)",
+      "funding": "Not stated on the program page; the email asks",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available. Deadline 28 Feb for Fall.",
+      "url": "https://www.unb.ca/gradstudies/programs/computer-science.html"
+    },
+    {
+      "id": "ca-lethbridge",
+      "rank": 50,
+      "picked": false,
+      "status": "tbc",
+      "name": "University of Lethbridge MSc Computer Science",
+      "country": "Canada (Lethbridge, Alberta)",
+      "funding": "Competitive funding packages incl. teaching assistantships",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available. Thesis based; needs a supervisor before applying.",
+      "url": "https://www.ulethbridge.ca/future-student/graduate-studies/master-science/computer-science"
+    },
+    {
+      "id": "ca-brock",
+      "rank": 51,
+      "picked": false,
+      "status": "tbc",
+      "name": "Brock University MSc Computer Science",
+      "country": "Canada (St. Catharines, Ontario)",
+      "funding": "Full-time thesis students get a graduate assistantship",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://brocku.ca/mathematics-science/computer-science/programs/msc-program/msc-financial/"
+    },
+    {
+      "id": "ca-upei",
+      "rank": 52,
+      "picked": false,
+      "status": "tbc",
+      "name": "University of Prince Edward Island MSc Mathematical and Computational Sciences",
+      "country": "Canada (Charlottetown, Prince Edward Island)",
+      "funding": "University scholarships and awards; lower tuition",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available. Rolling admission; needs a supervisor.",
+      "url": "https://www.upei.ca/programs/master-science-mathematical-and-computational-sciences"
+    },
+    {
+      "id": "ca-trent",
+      "rank": 53,
+      "picked": false,
+      "status": "tbc",
+      "name": "Trent University MSc Computer Science",
+      "country": "Canada (Peterborough, Ontario)",
+      "funding": "Funding package of at least $18,000 a year (stated for domestic students)",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available. Deadline 1 Feb for Fall; needs a supervisor.",
+      "url": "https://www.trentu.ca/futurestudents/program/computer-science-msc"
     }
   ],
   "applications": {
@@ -857,7 +1109,10 @@
       "items": [
         "Added 12 smaller US colleges (6 Catholic) with computing master's degrees.",
         "Sent an enquiry email to each, asking about any scholarship, partial funding or opening and what's needed to apply.",
-        "Known funding so far: Dakota State assistantships, Marist and Southeast Missouri merit scholarships."
+        "Known funding so far: Dakota State assistantships, Marist and Southeast Missouri merit scholarships.",
+        "Added 14 smaller Canadian universities with computing master's degrees.",
+        "Drafted an enquiry email to each, asking about any scholarship, partial funding or opening and what's needed to apply.",
+        "Known funding so far: StFX, Brock, Trent, Lethbridge and Laurentian offer assistantships or funding packages to most accepted students."
       ]
     },
     {
