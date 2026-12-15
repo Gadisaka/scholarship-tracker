@@ -304,6 +304,11 @@
           "label": "Paused",
           "date": null,
           "text": "Admissions stopped in May 2026, until further notice"
+        },
+        {
+          "label": "Confirmation email",
+          "date": null,
+          "text": "Sent 15 Dec 2026 to confirm the M.S. in Computer Science is still paused"
         }
       ],
       "note": "",
@@ -491,7 +496,7 @@
     },
     {
       "id": "us-weber",
-      "rank": 28,
+      "rank": 88,
       "picked": false,
       "status": "tbc",
       "name": "Weber State University MS Computer Science",
@@ -499,12 +504,12 @@
       "funding": "Not stated on its site; the email asks",
       "deadlines": [
         {
-          "label": "Funding enquiry email",
+          "label": "Reply received",
           "date": null,
-          "text": "Sent 15 Dec 2026, waiting for a reply"
+          "text": "15 Dec 2026: requires the GRE, so a poor fit"
         }
       ],
-      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "note": "Moved down the list because it requires the GRE.",
       "url": "https://weber.edu/mscs"
     },
     {
@@ -583,18 +588,28 @@
       "id": "ca-bishops",
       "rank": 41,
       "picked": false,
-      "status": "tbc",
+      "status": "open",
       "name": "Bishop's University MSc Computer Science",
       "country": "Canada (Sherbrooke, Quebec)",
       "funding": "Not stated on the program page; the email asks",
       "deadlines": [
+        {
+          "label": "Pre-application",
+          "date": null,
+          "text": "Saved 15 Dec 2026, not submitted yet"
+        },
+        {
+          "label": "Supervision emails",
+          "date": null,
+          "text": "Sent with CV to 6 computer science professors on 15 Dec 2026"
+        },
         {
           "label": "Funding enquiry email",
           "date": null,
           "text": "Sent 15 Dec 2026, waiting for a reply"
         }
       ],
-      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available. Thesis option needs a supervisor.",
+      "note": "Pre-application saved. Still needed before submitting: 2 references, proof of English-medium instruction, a funding choice and the official transcript. Thesis option needs a supervisor.",
       "url": "https://www.ubishops.ca/academics/faculties-and-schools/faculty-of-natural-sciences-and-mathematics/computer-science/masters-degree-program/"
     },
     {
@@ -640,12 +655,17 @@
       "status": "tbc",
       "name": "Laurentian University MSc Computational Sciences",
       "country": "Canada (Sudbury, Ontario)",
-      "funding": "Teaching assistantships at 75%+; entrance scholarships $1,500 to $3,000",
+      "funding": "Teaching assistant jobs for master's students; entrance scholarships $1,500 to $3,000",
       "deadlines": [
         {
           "label": "Funding enquiry email",
           "date": null,
           "text": "Sent 15 Dec 2026, waiting for a reply"
+        },
+        {
+          "label": "Professor emails",
+          "date": null,
+          "text": "Being drafted (15 Dec 2026)"
         }
       ],
       "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
@@ -748,12 +768,17 @@
       "status": "tbc",
       "name": "University of Lethbridge MSc Computer Science",
       "country": "Canada (Lethbridge, Alberta)",
-      "funding": "Competitive funding packages incl. teaching assistantships",
+      "funding": "Every applicant is assessed for funding at admission; packages incl. teaching assistantships",
       "deadlines": [
         {
           "label": "Funding enquiry email",
           "date": null,
           "text": "Sent 15 Dec 2026, waiting for a reply"
+        },
+        {
+          "label": "Supervision emails",
+          "date": null,
+          "text": "Sent to professors on 15 Dec 2026"
         }
       ],
       "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available. Thesis based; needs a supervisor before applying.",
@@ -790,6 +815,11 @@
           "label": "Funding enquiry email",
           "date": null,
           "text": "Sent 15 Dec 2026, waiting for a reply"
+        },
+        {
+          "label": "Supervision emails",
+          "date": null,
+          "text": "Sent to professors on 15 Dec 2026"
         }
       ],
       "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available. Rolling admission; needs a supervisor.",
@@ -1278,7 +1308,15 @@
         "Added 9 smaller English universities with computing master's degrees, picked mostly for accepting the Duolingo English Test.",
         "Drafted an enquiry email to each, asking about any scholarship, partial funding or opening and what's needed to apply.",
         "Known funding so far: Sunderland gives international students up to £4,500 off fees.",
-        "Sent all 9 English university enquiry emails."
+        "Sent all 9 English university enquiry emails.",
+        "Bishop's University: pre-application saved, not submitted. Still needs 2 references, English-medium proof, a funding choice and the official transcript.",
+        "Sent supervision emails with CV to 6 Bishop's computer science professors, and earlier to 4 professors at Lethbridge and UPEI.",
+        "Laurentian has teaching assistant jobs for master's students; professor emails are being drafted.",
+        "Lethbridge assesses every applicant for funding at admission.",
+        "Abilene Christian only offers an online M.S. in Information Technology; sent an email asking about it.",
+        "MIU stopped taking new M.S. in Computer Science students in May 2026; sent an email to confirm.",
+        "Weber State replied that it requires the GRE, so it moved down the list. Schools that require the GRE go lower from now on.",
+        "Next: ask Adama for the official transcript and an English-medium instruction letter; pick 2 references for Bishop's on 16 Dec."
       ]
     },
     {
