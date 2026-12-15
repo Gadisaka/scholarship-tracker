@@ -828,7 +828,7 @@
           "text": "Drafted 15 Dec 2026, not sent yet"
         }
       ],
-      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply.",
+      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply. Duolingo English Test not listed on its English page; to confirm.",
       "url": "https://sunderland.ac.uk/postgraduate/msc-computing"
     },
     {
@@ -846,30 +846,12 @@
           "text": "Drafted 15 Dec 2026, not sent yet"
         }
       ],
-      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply.",
+      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply. Lists the Duolingo English Test, but not for direct entry with a Student visa (pre-sessional route only).",
       "url": "https://greatermanchester.ac.uk/course/COM010-F-UOB-MX"
     },
     {
-      "id": "uk-teesside",
-      "rank": 62,
-      "picked": false,
-      "status": "tbc",
-      "name": "Teesside University MSc Computer Science and Artificial Intelligence",
-      "country": "England (Middlesbrough)",
-      "funding": "Not stated on the course page; international fee £17,000 (2026-27)",
-      "deadlines": [
-        {
-          "label": "Funding enquiry email",
-          "date": null,
-          "text": "Drafted 15 Dec 2026, not sent yet"
-        }
-      ],
-      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply.",
-      "url": "https://www.tees.ac.uk/postgraduate_courses/computing_&_cyber_security/msc_computer_science_and_artificial_intelligence.cfm"
-    },
-    {
       "id": "uk-wolverhampton",
-      "rank": 63,
+      "rank": 62,
       "picked": false,
       "status": "tbc",
       "name": "University of Wolverhampton MSc Computer Science",
@@ -882,12 +864,12 @@
           "text": "Drafted 15 Dec 2026, not sent yet"
         }
       ],
-      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply.",
+      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply. Accepts the Duolingo English Test (110).",
       "url": "https://wlv.ac.uk/courses/msc-computer-science"
     },
     {
       "id": "uk-leeds-trinity",
-      "rank": 64,
+      "rank": 63,
       "picked": false,
       "status": "tbc",
       "name": "Leeds Trinity University MSc Computer Science",
@@ -900,30 +882,12 @@
           "text": "Drafted 15 Dec 2026, not sent yet"
         }
       ],
-      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply.",
+      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply. Accepts the Duolingo English Test (105).",
       "url": "https://leedstrinity.ac.uk/courses/postgraduate/computer-science"
     },
     {
-      "id": "uk-northampton",
-      "rank": 65,
-      "picked": false,
-      "status": "tbc",
-      "name": "University of Northampton MSc Computing (Software Engineering)",
-      "country": "England (Northampton)",
-      "funding": "General scholarships page; international fee £19,500 (2027-28)",
-      "deadlines": [
-        {
-          "label": "Funding enquiry email",
-          "date": null,
-          "text": "Drafted 15 Dec 2026, not sent yet"
-        }
-      ],
-      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply.",
-      "url": "https://northampton.ac.uk/courses/computing-software-engineering"
-    },
-    {
       "id": "uk-worcester",
-      "rank": 66,
+      "rank": 64,
       "picked": false,
       "status": "tbc",
       "name": "University of Worcester MSc Computer Science",
@@ -936,30 +900,12 @@
           "text": "Drafted 15 Dec 2026, not sent yet"
         }
       ],
-      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply.",
+      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply. Duolingo English Test not listed; its page says to ask about other tests.",
       "url": "https://www.worc.ac.uk/courses/computing-msc"
     },
     {
-      "id": "uk-liverpool-hope",
-      "rank": 67,
-      "picked": false,
-      "status": "tbc",
-      "name": "Liverpool Hope University MSc Advanced Computer Science",
-      "country": "England (Liverpool)",
-      "funding": "International scholarships page exists; amounts to confirm",
-      "deadlines": [
-        {
-          "label": "Funding enquiry email",
-          "date": null,
-          "text": "Drafted 15 Dec 2026, not sent yet"
-        }
-      ],
-      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply.",
-      "url": "https://www.hope.ac.uk/postgraduate/postgraduatecourses/advancedcomputersciencemsc"
-    },
-    {
       "id": "uk-solent",
-      "rank": 68,
+      "rank": 65,
       "picked": false,
       "status": "tbc",
       "name": "Solent University MSc Software Engineering",
@@ -972,30 +918,12 @@
           "text": "Drafted 15 Dec 2026, not sent yet"
         }
       ],
-      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply.",
+      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply. Lists the Duolingo English Test.",
       "url": "https://www.solent.ac.uk/courses/postgraduate/software-engineering-msc"
     },
     {
-      "id": "uk-derby",
-      "rank": 69,
-      "picked": false,
-      "status": "tbc",
-      "name": "University of Derby MSc Information Technology",
-      "country": "England (Derby)",
-      "funding": "Says it has scholarships and discounts for international students that can be combined",
-      "deadlines": [
-        {
-          "label": "Funding enquiry email",
-          "date": null,
-          "text": "Drafted 15 Dec 2026, not sent yet"
-        }
-      ],
-      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply.",
-      "url": "https://www.derby.ac.uk/postgraduate/computing-courses/information-technology-msc/"
-    },
-    {
       "id": "uk-bedfordshire",
-      "rank": 70,
+      "rank": 66,
       "picked": false,
       "status": "tbc",
       "name": "University of Bedfordshire MSc Computer Science",
@@ -1008,8 +936,44 @@
           "text": "Drafted 15 Dec 2026, not sent yet"
         }
       ],
-      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply.",
+      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply. Accepts the Duolingo English Test (110).",
       "url": "https://www.beds.ac.uk/courses/computer-science-masters/"
+    },
+    {
+      "id": "uk-london-met",
+      "rank": 67,
+      "picked": false,
+      "status": "tbc",
+      "name": "London Metropolitan University MSc Artificial Intelligence",
+      "country": "England (London)",
+      "funding": "Not stated; accepts the Duolingo English Test (105) for Student visa applicants",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply.",
+      "url": "https://www.londonmet.ac.uk/courses/postgraduate/artificial-intelligence---msc/"
+    },
+    {
+      "id": "uk-plymouth",
+      "rank": 68,
+      "picked": false,
+      "status": "tbc",
+      "name": "University of Plymouth MSc Cyber Security",
+      "country": "England (Plymouth)",
+      "funding": "Not stated; accepts the Duolingo English Test (120) for postgraduate entry",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply.",
+      "url": "https://www.plymouth.ac.uk/courses/postgraduate/msc-cyber-security"
     }
   ],
   "applications": {
@@ -1311,9 +1275,9 @@
         "Added 14 smaller Canadian universities with computing master's degrees.",
         "Sent an enquiry email to each, asking about any scholarship, partial funding or opening and what's needed to apply.",
         "Known funding so far: StFX, Brock, Trent, Lethbridge and Laurentian offer assistantships or funding packages to most accepted students.",
-        "Added 11 smaller English universities with computing master's degrees.",
+        "Added 9 smaller English universities with computing master's degrees, picked mostly for accepting the Duolingo English Test.",
         "Drafted an enquiry email to each, asking about any scholarship, partial funding or opening and what's needed to apply.",
-        "Known funding so far: Sunderland gives international students up to £4,500 off fees; Derby says its scholarships and discounts can be combined."
+        "Known funding so far: Sunderland gives international students up to £4,500 off fees."
       ]
     },
     {
