@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "_howToUpdate": "Edit this file on the main branch. The page reads it live. Option status: open, upcoming, closed or tbc. Step status: todo, doing or done. Letter status: not-started, drafted, reviewed, final or sent. Add a log entry for each day's work at the top of 'log'. Never put personal details here: the repo is public.",
   "options": [
     {
@@ -344,6 +344,222 @@
       ],
       "note": "",
       "url": "https://www.sorbonne-universite.fr/en/news/france-excellence-eiffel-scholarship-programme-2027/2028-0"
+    },
+    {
+      "id": "us-rivier",
+      "rank": 20,
+      "picked": false,
+      "status": "tbc",
+      "name": "Rivier University MS Computer Science",
+      "country": "United States (Nashua, New Hampshire, Catholic)",
+      "funding": "Not stated on its site; the email asks",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, waiting for you to send"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://www.rivier.edu/admissions/international"
+    },
+    {
+      "id": "us-lewis",
+      "rank": 21,
+      "picked": false,
+      "status": "tbc",
+      "name": "Lewis University MS Computer Science",
+      "country": "United States (Romeoville, Illinois, Catholic)",
+      "funding": "Not stated on its site; the email asks",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, waiting for you to send"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://lewisu.smartcatalogiq.com/en/graduate-2023-2024/graduate-catalog/new-college-of-aviation-science-and-technology/department-of-engineering-computing-and-mathematical-sciences/computer-science-ms"
+    },
+    {
+      "id": "us-gannon",
+      "rank": 22,
+      "picked": false,
+      "status": "tbc",
+      "name": "Gannon University MS Computer and Information Science",
+      "country": "United States (Erie, Pennsylvania, Catholic)",
+      "funding": "Applicants are considered for any awards on applying; amounts not stated",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, waiting for you to send"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://ww4.gannon.edu/Admissions/International-Admissions/Frequently-Asked-Questions"
+    },
+    {
+      "id": "us-fairfield",
+      "rank": 23,
+      "picked": false,
+      "status": "tbc",
+      "name": "Fairfield University MS Software Engineering",
+      "country": "United States (Fairfield, Connecticut, Jesuit)",
+      "funding": "Not stated on its site; the email asks",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, waiting for you to send"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://www.fairfield.edu/admission-and-aid/apply/graduate-admission/engineering-and-computing-programs-admission/"
+    },
+    {
+      "id": "us-marist",
+      "rank": 24,
+      "picked": false,
+      "status": "tbc",
+      "name": "Marist University MS Computer Science",
+      "country": "United States (Poughkeepsie, New York, Catholic roots)",
+      "funding": "Merit tuition scholarship for admitted international students, $2,500 to $4,000 by GPA",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, waiting for you to send"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://www.marist.edu/admission/graduate/intl/scholarships-campus-employment"
+    },
+    {
+      "id": "us-stthomas",
+      "rank": 25,
+      "picked": false,
+      "status": "tbc",
+      "name": "University of St. Thomas MS Software Engineering",
+      "country": "United States (St. Paul, Minnesota, Catholic)",
+      "funding": "Not stated on its site; the email asks",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, waiting for you to send"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://software.stthomas.edu/admissions/international/"
+    },
+    {
+      "id": "us-dsu",
+      "rank": 26,
+      "picked": false,
+      "status": "tbc",
+      "name": "Dakota State University MS Computer Science",
+      "country": "United States (Madison, South Dakota)",
+      "funding": "Graduate assistantships with tuition benefit and monthly stipend; F-1 students can apply",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, waiting for you to send"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://dsu.edu/admissions/graduate/graduate-assistantships.html"
+    },
+    {
+      "id": "us-sdmines",
+      "rank": 27,
+      "picked": false,
+      "status": "tbc",
+      "name": "South Dakota Mines MS Computer Science and Engineering",
+      "country": "United States (Rapid City, South Dakota)",
+      "funding": "Not stated on its site; the email asks",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, waiting for you to send"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://sdsmt.edu/Academics/Departments/Electrical-Engineering-and-Computer-Science/Graduate-Education/Computer-Science-and-Engineering-MS/"
+    },
+    {
+      "id": "us-weber",
+      "rank": 28,
+      "picked": false,
+      "status": "tbc",
+      "name": "Weber State University MS Computer Science",
+      "country": "United States (Ogden, Utah)",
+      "funding": "Not stated on its site; the email asks",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, waiting for you to send"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://weber.edu/mscs"
+    },
+    {
+      "id": "us-suu",
+      "rank": 29,
+      "picked": false,
+      "status": "tbc",
+      "name": "Southern Utah University MS Cybersecurity and Information Assurance",
+      "country": "United States (Cedar City, Utah)",
+      "funding": "Not stated on its site; the email asks",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, waiting for you to send"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://suu.edu/csis/masters"
+    },
+    {
+      "id": "us-msutexas",
+      "rank": 30,
+      "picked": false,
+      "status": "tbc",
+      "name": "Midwestern State University MS Computer Science",
+      "country": "United States (Wichita Falls, Texas)",
+      "funding": "Not stated on its site; the email asks",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, waiting for you to send"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://msutexas.edu/academics/scienceandmath/computer-science/graduate.php"
+    },
+    {
+      "id": "us-semo",
+      "rank": 31,
+      "picked": false,
+      "status": "tbc",
+      "name": "Southeast Missouri State University MS Applied Computer Science",
+      "country": "United States (Cape Girardeau, Missouri)",
+      "funding": "Merit scholarships for international students, shown on the I-20",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 15 Dec 2026, waiting for you to send"
+        }
+      ],
+      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "url": "https://semo.edu/academics/programs/business-computing/graduate/ms-applied-cs"
     }
   ],
   "applications": {
@@ -636,6 +852,14 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-15",
+      "items": [
+        "Added 12 smaller US colleges (6 Catholic) with computing master's degrees.",
+        "Drafted an enquiry email to each, asking about any scholarship, partial funding or opening and what's needed to apply.",
+        "Known funding so far: Dakota State assistantships, Marist and Southeast Missouri merit scholarships."
+      ]
+    },
     {
       "date": "2026-12-14",
       "items": [
