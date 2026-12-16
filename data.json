@@ -1499,6 +1499,159 @@
         }
       ],
       "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-indianastateuniversity",
+      "rank": 140,
+      "picked": false,
+      "status": "tbc",
+      "name": "Indiana State University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "full graduate assistantships with tuition and a stipend are available, and that applicants who complete their application by March 15 are considered for Fall.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-westernillinoisuniversit",
+      "rank": 141,
+      "picked": false,
+      "status": "tbc",
+      "name": "Western Illinois University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "the School of Computer Sciences offers graduate teaching assistantships with a stipend and a tuition waiver.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-southernillinoisuniversi",
+      "rank": 142,
+      "picked": false,
+      "status": "tbc",
+      "name": "Southern Illinois University Carbondale M.S. in Computer Science",
+      "country": "USA",
+      "funding": "the School of Computing offers half-time teaching and research assistantships with tuition waived.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-southernillinoisuniversi",
+      "rank": 143,
+      "picked": false,
+      "status": "tbc",
+      "name": "Southern Illinois University Edwardsville M.S. in Computer Science",
+      "country": "USA",
+      "funding": "the department offers graduate assistantships with a tuition waiver and a stipend.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-purdueuniversitynorthwes",
+      "rank": 144,
+      "picked": false,
+      "status": "tbc",
+      "name": "Purdue University Northwest M.S. in Computer Science",
+      "country": "USA",
+      "funding": "the Clark Memorial Scholarship and the Thompson Endowed Scholarship are listed for this program.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-governorsstateuniversity",
+      "rank": 145,
+      "picked": false,
+      "status": "tbc",
+      "name": "Governors State University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "some graduate students may qualify for assistantships.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-centralmichiganuniversit",
+      "rank": 146,
+      "picked": false,
+      "status": "tbc",
+      "name": "Central Michigan University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-northeasternillinoisuniv",
+      "rank": 147,
+      "picked": false,
+      "status": "tbc",
+      "name": "Northeastern Illinois University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-northernillinoisuniversi",
+      "rank": 148,
+      "picked": false,
+      "status": "tbc",
+      "name": "Northern Illinois University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
     }
   ],
   "applications": {
@@ -1799,7 +1952,8 @@
         "Started covering every smaller public university in the US and Canada; first batch of 10 US funding emails drafted (Kent State, Illinois State, Western Michigan, Wichita State, Arkansas State, Tennessee Tech, Missouri State, Ball State, Bowling Green, Louisiana Tech).",
         "Second batch of 10 drafted: Texas public universities (Corpus Christi, Prairie View, Kingsville, Tarleton, UT Tyler, Lamar, Sam Houston, East Texas A&M, UTRGV, Angelo State).",
         "Sent funding emails to 20 smaller US public universities (10 Midwest and South, 10 Texas), each with the CV",
-        "Drafted funding emails to 9 smaller public universities in Georgia, Alabama, Louisiana and Mississippi"
+        "Drafted funding emails to 9 smaller public universities in Georgia, Alabama, Louisiana and Mississippi",
+        "Drafted 9 funding enquiry emails to Midwest public universities (Indiana State, Western Illinois, SIU Carbondale, SIU Edwardsville, Purdue Northwest, Governors State, Central Michigan, Northeastern Illinois, Northern Illinois)"
       ]
     },
     {
