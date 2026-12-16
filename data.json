@@ -1346,6 +1346,159 @@
         }
       ],
       "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-columbusstateuniversity",
+      "rank": 130,
+      "picked": false,
+      "status": "tbc",
+      "name": "Columbus State University M.S. in Applied Computer Science",
+      "country": "USA",
+      "funding": "the TSYS School of Computer Science offers a limited number of graduate assistantships and first-year graduate scholarships for this program, and I would like to request the scholarship application form.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-universityoflouisianaatl",
+      "rank": 131,
+      "picked": false,
+      "status": "tbc",
+      "name": "the University of Louisiana at Lafayette M.S. in Computer Science",
+      "country": "USA",
+      "funding": "assistantships and fellowships are available for graduate students, with a March 1 deadline for Fall consideration.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-kennesawstateuniversity",
+      "rank": 132,
+      "picked": false,
+      "status": "tbc",
+      "name": "Kennesaw State University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-universityofsouthalabama",
+      "rank": 133,
+      "picked": false,
+      "status": "tbc",
+      "name": "the University of South Alabama M.S. in Computer Science",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-georgiasouthernuniversit",
+      "rank": 134,
+      "picked": false,
+      "status": "tbc",
+      "name": "Georgia Southern University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-alabamaamuniversity",
+      "rank": 135,
+      "picked": false,
+      "status": "tbc",
+      "name": "Alabama A&M University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-jacksonstateuniversity",
+      "rank": 136,
+      "picked": false,
+      "status": "tbc",
+      "name": "Jackson State University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-troyuniversity",
+      "rank": 137,
+      "picked": false,
+      "status": "tbc",
+      "name": "Troy University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-jacksonvillestateunivers",
+      "rank": 138,
+      "picked": false,
+      "status": "tbc",
+      "name": "Jacksonville State University M.S. in Computer Science and Software Design",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
     }
   ],
   "applications": {
@@ -1645,7 +1798,8 @@
         "Read papers by 3 Southeast Missouri State computer science professors and sent a supervision and assistantship email to each, with CV.",
         "Started covering every smaller public university in the US and Canada; first batch of 10 US funding emails drafted (Kent State, Illinois State, Western Michigan, Wichita State, Arkansas State, Tennessee Tech, Missouri State, Ball State, Bowling Green, Louisiana Tech).",
         "Second batch of 10 drafted: Texas public universities (Corpus Christi, Prairie View, Kingsville, Tarleton, UT Tyler, Lamar, Sam Houston, East Texas A&M, UTRGV, Angelo State).",
-        "Sent funding emails to 20 smaller US public universities (10 Midwest and South, 10 Texas), each with the CV"
+        "Sent funding emails to 20 smaller US public universities (10 Midwest and South, 10 Texas), each with the CV",
+        "Drafted funding emails to 9 smaller public universities in Georgia, Alabama, Louisiana and Mississippi"
       ]
     },
     {
