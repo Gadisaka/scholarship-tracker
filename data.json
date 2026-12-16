@@ -93,6 +93,11 @@
         {
           "label": "Admission for Fall 2027",
           "date": "2027-06-15"
+        },
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
         }
       ],
       "note": "Duolingo 100 accepted. Apply for admission early so the assistantship form can go in by 31 Jan.",
@@ -1009,6 +1014,168 @@
       ],
       "note": "Smaller UK university outreach: asking whether any scholarship, partial funding or opening is available, and what is needed to apply.",
       "url": "https://www.plymouth.ac.uk/courses/postgraduate/msc-cyber-security"
+    },
+    {
+      "id": "us2-illinoisstate",
+      "rank": 100,
+      "picked": false,
+      "status": "tbc",
+      "name": "Illinois State University MS Computer Science",
+      "country": "USA",
+      "funding": "Graduate assistants get full tuition waiver plus monthly pay",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply.",
+      "url": "https://illinoisstate.edu/academics/computer-science-masters/"
+    },
+    {
+      "id": "us2-wmich",
+      "rank": 101,
+      "picked": false,
+      "status": "tbc",
+      "name": "Western Michigan University MS Computer Science",
+      "country": "USA",
+      "funding": "Admitted students can apply for teaching assistantships",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply.",
+      "url": "https://wmich.edu/cs/academics/graduate"
+    },
+    {
+      "id": "us2-wichita",
+      "rank": 102,
+      "picked": false,
+      "status": "tbc",
+      "name": "Wichita State University MS Computer Science",
+      "country": "USA",
+      "funding": "Not stated on program page",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply.",
+      "url": "https://www.wichita.edu/academics/engineering/SoC/masters/index.php"
+    },
+    {
+      "id": "us2-astate",
+      "rank": 103,
+      "picked": false,
+      "status": "tbc",
+      "name": "Arkansas State University MS Computer Science",
+      "country": "USA",
+      "funding": "Full GA: pay in-state tuition only, plus paid work",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply.",
+      "url": "https://www.astate.edu/academics/graduate-school/graduate-assistantships.html"
+    },
+    {
+      "id": "us2-tntech",
+      "rank": 104,
+      "picked": false,
+      "status": "tbc",
+      "name": "Tennessee Tech University MS Computer Science",
+      "country": "USA",
+      "funding": "College of Engineering graduate assistantships",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply.",
+      "url": "https://www.tntech.edu/engineering/graduate/funding.php"
+    },
+    {
+      "id": "us2-missouristate",
+      "rank": 105,
+      "picked": false,
+      "status": "tbc",
+      "name": "Missouri State University MS Computer Science",
+      "country": "USA",
+      "funding": "Not stated on program page",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply.",
+      "url": "https://computerscience.missouristate.edu/Graduate/contact.htm"
+    },
+    {
+      "id": "us2-ballstate",
+      "rank": 106,
+      "picked": false,
+      "status": "tbc",
+      "name": "Ball State University MS Computer Science",
+      "country": "USA",
+      "funding": "Not stated",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply.",
+      "url": "https://www.bsu.edu/admissions/graduate/contact-us"
+    },
+    {
+      "id": "us2-bgsu",
+      "rank": 107,
+      "picked": false,
+      "status": "tbc",
+      "name": "Bowling Green State University MS Computer Science",
+      "country": "USA",
+      "funding": "Graduate assistantships listed by Graduate College",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply.",
+      "url": "https://catalog.bgsu.edu/preview_degree_planner.php?catoid=19&poid=6573&print="
+    },
+    {
+      "id": "us2-latech",
+      "rank": 108,
+      "picked": false,
+      "status": "tbc",
+      "name": "Louisiana Tech University MS Computer Science",
+      "country": "USA",
+      "funding": "Not stated on program page",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply.",
+      "url": "https://www.latech.edu/academics/degrees-programs/engineering-science/computer-science-mscs.php"
     }
   ],
   "applications": {
@@ -1305,7 +1472,8 @@
       "date": "2026-12-16",
       "items": [
         "Southeast Missouri State: international office says merit scholarships are considered automatically at admission, assistantships are applied for separately, and the Fall 2027 deadline is 1 Jul 2027.",
-        "Read papers by 3 Southeast Missouri State computer science professors and sent a supervision and assistantship email to each, with CV."
+        "Read papers by 3 Southeast Missouri State computer science professors and sent a supervision and assistantship email to each, with CV.",
+        "Started covering every smaller public university in the US and Canada; first batch of 10 US funding emails drafted (Kent State, Illinois State, Western Michigan, Wichita State, Arkansas State, Tennessee Tech, Missouri State, Ball State, Bowling Green, Louisiana Tech)."
       ]
     },
     {
