@@ -2060,6 +2060,142 @@
         }
       ],
       "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-universityofwestflorida",
+      "rank": 180,
+      "picked": false,
+      "status": "tbc",
+      "name": "the University of West Florida M.S. in Computer Science",
+      "country": "USA",
+      "funding": "the department offers teaching and research assistantships that include out-of-state tuition waivers, as well as departmental scholarships.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-floridagulfcoastuniversi",
+      "rank": 181,
+      "picked": false,
+      "status": "tbc",
+      "name": "Florida Gulf Coast University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "the program offers a limited number of graduate assistantships for full-time students.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-boisestateuniversity",
+      "rank": 182,
+      "picked": false,
+      "status": "tbc",
+      "name": "Boise State University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-floridaatlanticuniversit",
+      "rank": 183,
+      "picked": false,
+      "status": "tbc",
+      "name": "Florida Atlantic University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-universityofnorthflorida",
+      "rank": 184,
+      "picked": false,
+      "status": "tbc",
+      "name": "the University of North Florida M.S. in Computer and Information Sciences",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-floridaamuniversity",
+      "rank": 185,
+      "picked": false,
+      "status": "tbc",
+      "name": "Florida A&M University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-universityofidaho",
+      "rank": 186,
+      "picked": false,
+      "status": "tbc",
+      "name": "the University of Idaho M.S. in Computer Science",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-idahostateuniversity",
+      "rank": 187,
+      "picked": false,
+      "status": "tbc",
+      "name": "Idaho State University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
     }
   ],
   "applications": {
@@ -2369,7 +2505,8 @@
         "Drafted 8 funding enquiry emails to public universities in the Carolinas, Virginia, Maryland and DC",
         "Sent 8 funding enquiry emails to public universities in the Carolinas, Virginia, Maryland and DC",
         "Drafted 8 funding enquiry emails to public universities in New York, New Jersey, Massachusetts, Pennsylvania and Connecticut",
-        "Sent 8 funding enquiry emails to public universities in New York, New Jersey, Massachusetts, Pennsylvania and Connecticut"
+        "Sent 8 funding enquiry emails to public universities in New York, New Jersey, Massachusetts, Pennsylvania and Connecticut",
+        "Drafted 8 funding enquiry emails to public universities in Florida and Idaho"
       ]
     },
     {
