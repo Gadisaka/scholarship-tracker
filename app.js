@@ -285,6 +285,30 @@
     return v;
   }
 
+  let cFilter = "replied";
+  function pageContacted() {
+    const list = data.contacted || [];
+    const v = pageHead("Contacted", "Every university we emailed, strongest leads first. Links marked \u201cfrom their reply\u201d came in the school's own email; \u201cofficial site\u201d is the school's own page.");
+    const replied = list.filter(c => c.reply === "real").length;
+    v.push(el("p", { class: "muted" }, list.length + " universities emailed \u00b7 " + replied + " real replies \u00b7 " + list.filter(c => c.reply === "auto").length + " automatic \u00b7 " + list.filter(c => c.reply === "none").length + " no reply yet \u00b7 " + list.filter(c => c.reply === "bounced").length + " bounced"));
+    const leadOrder = { strong: 0, possible: 1, unknown: 2, no: 3 };
+    const leadLabel = { strong: "Strong lead", possible: "Maybe", no: "Not a fit", unknown: "Waiting" };
+    const leadColor = { strong: "green", possible: "amber", no: "red", unknown: "" };
+    const replyLabel = { real: "Replied", auto: "Automatic reply", none: "No reply yet", bounced: "Email bounced" };
+    const tests = { replied: c => c.reply === "real", strong: c => c.lead === "strong", waiting: c => c.reply !== "real", all: () => true };
+    v.push(el("div", { class: "filters" }, [["replied", "Replied"], ["strong", "Strong leads"], ["waiting", "No reply yet"], ["all", "All"]].map(([k, l]) =>
+      el("button", { type: "button", class: cFilter === k ? "on" : "", onclick: () => { cFilter = k; render(); } }, l + " (" + list.filter(tests[k]).length + ")"))));
+    list.filter(tests[cFilter]).map((c, i) => [c, i]).sort((a, b) => (leadOrder[a[0].lead] - leadOrder[b[0].lead]) || (a[1] - b[1])).forEach(([c]) => {
+      v.push(el("div", { class: "card opt" },
+        el("div", { class: "title" }, c.name),
+        el("div", { class: "sub" }, c.country + " \u00b7 emailed " + c.sent + " \u00b7 " + c.contact),
+        el("div", { class: "dl" }, el("span", { class: "pill " + leadColor[c.lead] }, leadLabel[c.lead]), el("span", { class: "pill" }, replyLabel[c.reply])),
+        c.summary ? el("div", { class: "note" }, c.summary) : null,
+        c.url ? el("div", { class: "note muted" }, link(c.url, c.urlFrom === "reply" ? "Link from their reply" : "Official site")) : null));
+    });
+    return v;
+  }
+
   function pageDocuments() {
     const v = pageHead("Documents", "Papers you need for the applications. Tick each one when you have it ready.");
     const done = data.checklist.filter(c => state.ticks["c:" + c.id]).length;
@@ -359,7 +383,7 @@
   }
 
   // ---------- router ----------
-  const pages = { today: pageToday, applications: pageApplications, options: pageOptions, documents: pageDocuments, letters: pageLetters, log: pageLog, settings: pageSettings };
+  const pages = { today: pageToday, applications: pageApplications, options: pageOptions, contacted: pageContacted, documents: pageDocuments, letters: pageLetters, log: pageLog, settings: pageSettings };
   function route() {
     const h = location.hash.replace(/^#\/?/, "");
     const [p, arg] = h.split("/");
