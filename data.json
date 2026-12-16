@@ -2509,7 +2509,9 @@
         "Drafted 8 funding enquiry emails to public universities in Florida and Idaho",
         "Sent 8 funding enquiry emails to public universities in Florida and Idaho",
         "Added the Contacted page: 118 universities emailed, 40 real replies so far, strongest leads first.",
-        "Sent funding emails with the CV to 46 more public universities that take Duolingo and offer a computing master's with assistantships (Midwest, Plains, Texas, South, Northeast, Mountain West, Oregon). 164 universities contacted in all."
+        "Sent funding emails with the CV to 46 more public universities that take Duolingo and offer a computing master's with assistantships (Midwest, Plains, Texas, South, Northeast, Mountain West, Oregon). 164 universities contacted in all.",
+        "Tracker updated from today's inbox: new replies from Wichita State (possible, Global Select tuition discount), Saint Mary's (possible, paid internships) and Maharishi (ComPro closed for 2027).",
+        "Oklahoma State and UMSL emails were blocked and not delivered. Central Connecticut, Southern Miss and UNC Charlotte sent automatic replies only."
       ]
     },
     {
@@ -2620,7 +2622,7 @@
       "sent": "Dec 16",
       "reply": "real",
       "lead": "strong",
-      "summary": "Gem Scholarship waives non-resident tuition for international students with a 3.00 GPA or higher. CS department rarely funds MS students; contact faculty for research funding.",
+      "summary": "Gem Scholarship waives non-resident tuition for international students with a 3.00 GPA or higher. CS department rarely funds MS students; contact faculty for research funding. Your application account is created; Dr. Xinyi Zhou is away until Dec 21.",
       "url": "https://www.boisestate.edu/graduatecollege/funding/merit-based-gem-scholarship/",
       "urlFrom": "reply"
     },
@@ -2785,7 +2787,7 @@
       "sent": "Dec 16",
       "reply": "real",
       "lead": "possible",
-      "summary": "Asked you to reply to the email.",
+      "summary": "Asked you to reply to the email. You replied Dec 16; waiting on her answer.",
       "url": "https://wmich.edu/cs/academics/graduate",
       "urlFrom": "official"
     },
@@ -3188,13 +3190,13 @@
     {
       "name": "Saint Mary's University",
       "country": "Canada",
-      "contact": "Professors or admissions",
+      "contact": "M.Sc. in Computing and Data Analytics office",
       "sent": "Dec 15",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "No entrance scholarships, but nearly all students are paid through internships and industry-funded projects, and almost all find jobs after graduating.",
       "url": "https://www.smu.ca/academics/msc-in-computing-and-data-analytics.html",
-      "urlFrom": "official"
+      "urlFrom": "reply"
     },
     {
       "name": "Michigan Technological University",
@@ -3276,11 +3278,11 @@
     {
       "name": "Maharishi International University",
       "country": "US",
-      "contact": "Professors or admissions",
+      "contact": "International admissions",
       "sent": "Dec 15",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "no",
+      "summary": "The M.S. in Computer Science (ComPro) is closed for 2027, with no other computing master's and no funding.",
       "url": "",
       "urlFrom": ""
     },
@@ -3408,11 +3410,11 @@
     {
       "name": "Wichita State University",
       "country": "US",
-      "contact": "Graduate coordinator or admissions",
+      "contact": "School of Computing",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Assistantships are rare, very competitive and go to PhD students first. The Global Select program gives strong international applicants a big tuition discount; ask the Graduate School. Campus jobs come only after enrolling.",
       "url": "https://www.wichita.edu/academics/engineering/SoC/masters/index.php",
       "urlFrom": "official"
     },
@@ -4081,9 +4083,9 @@
       "country": "US",
       "contact": "Computer Science Graduate Committee, M.S. in Computer Science",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "bounced",
+      "lead": "no",
+      "summary": "Email was blocked; not delivered.",
       "url": "",
       "urlFrom": ""
     },
@@ -4103,9 +4105,9 @@
       "country": "US",
       "contact": "Computer Science Graduate Program team, M.S. in Computer Science",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "bounced",
+      "lead": "no",
+      "summary": "Email was blocked; not delivered.",
       "url": "",
       "urlFrom": ""
     },
@@ -4169,9 +4171,9 @@
       "country": "US",
       "contact": "International Graduate Admissions team, M.S. in Computer Science",
       "sent": "Dec 16",
-      "reply": "none",
+      "reply": "auto",
       "lead": "unknown",
-      "summary": "No reply yet.",
+      "summary": "Automatic reply: office closed Dec 23 to Jan 1.",
       "url": "",
       "urlFrom": ""
     },
@@ -4213,9 +4215,9 @@
       "country": "US",
       "contact": "Graduate Programs team, M.S. in Computer Science",
       "sent": "Dec 16",
-      "reply": "none",
+      "reply": "auto",
       "lead": "unknown",
-      "summary": "No reply yet.",
+      "summary": "Automatic reply only so far.",
       "url": "",
       "urlFrom": ""
     },
@@ -4246,9 +4248,9 @@
       "country": "US",
       "contact": "Dr. Kurkovsky, M.S. in Software Engineering",
       "sent": "Dec 16",
-      "reply": "none",
+      "reply": "auto",
       "lead": "unknown",
-      "summary": "No reply yet.",
+      "summary": "Automatic reply: Dr. Kurkovsky is away until after Dec 25.",
       "url": "",
       "urlFrom": ""
     },
