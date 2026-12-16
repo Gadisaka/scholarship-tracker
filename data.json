@@ -1788,6 +1788,142 @@
         }
       ],
       "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-bowiestateuniversity",
+      "rank": 160,
+      "picked": false,
+      "status": "tbc",
+      "name": "Bowie State University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "the department offers graduate assistantships with a monthly stipend and a tuition waiver.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-eastcarolinauniversity",
+      "rank": 161,
+      "picked": false,
+      "status": "tbc",
+      "name": "East Carolina University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-northcarolinaatstateuniv",
+      "rank": 162,
+      "picked": false,
+      "status": "tbc",
+      "name": "North Carolina A&T State University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-morganstateuniversity",
+      "rank": 163,
+      "picked": false,
+      "status": "tbc",
+      "name": "Morgan State University M.S. in Advanced Computing",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-towsonuniversity",
+      "rank": 164,
+      "picked": false,
+      "status": "tbc",
+      "name": "Towson University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-virginiastateuniversity",
+      "rank": 165,
+      "picked": false,
+      "status": "tbc",
+      "name": "Virginia State University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-universityofthedistricto",
+      "rank": 166,
+      "picked": false,
+      "status": "tbc",
+      "name": "the University of the District of Columbia M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-winstonsalemstateunivers",
+      "rank": 167,
+      "picked": false,
+      "status": "tbc",
+      "name": "Winston-Salem State University M.S. in Computer Science and Information Technology",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
     }
   ],
   "applications": {
@@ -2093,7 +2229,8 @@
         "Sent 9 funding enquiry emails to public universities in Georgia, Alabama, Louisiana and Mississippi",
         "Sent 9 funding enquiry emails to Midwest public universities",
         "Drafted 8 funding enquiry emails to public universities in Kentucky, Tennessee, West Virginia and North Carolina",
-        "Sent 8 funding enquiry emails to public universities in Kentucky, Tennessee, West Virginia and North Carolina"
+        "Sent 8 funding enquiry emails to public universities in Kentucky, Tennessee, West Virginia and North Carolina",
+        "Drafted 8 funding enquiry emails to public universities in the Carolinas, Virginia, Maryland and DC"
       ]
     },
     {
