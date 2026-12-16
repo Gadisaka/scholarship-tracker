@@ -1176,6 +1176,176 @@
       ],
       "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply.",
       "url": "https://www.latech.edu/academics/degrees-programs/engineering-science/computer-science-mscs.php"
+    },
+    {
+      "id": "us2-texasamuniversitycorpusc",
+      "rank": 110,
+      "picked": false,
+      "status": "tbc",
+      "name": "Texas A&M University-Corpus Christi M.S. in Computer Science",
+      "country": "USA",
+      "funding": "the program offers graduate, teaching and research assistantships that come with tuition help and a stipend.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-prairieviewamuniversity",
+      "rank": 111,
+      "picked": false,
+      "status": "tbc",
+      "name": "Prairie View A&M University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "the department offers a number of teaching and research assistant positions each semester.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-texasamuniversitykingsvi",
+      "rank": 112,
+      "picked": false,
+      "status": "tbc",
+      "name": "Texas A&M University-Kingsville M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-tarletonstateuniversity",
+      "rank": 113,
+      "picked": false,
+      "status": "tbc",
+      "name": "Tarleton State University M.S. in Artificial Intelligence and Machine Learning",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-uttyler",
+      "rank": 114,
+      "picked": false,
+      "status": "tbc",
+      "name": "The University of Texas at Tyler M.S. in Computer Science",
+      "country": "USA",
+      "funding": "the program page says scholarships and financial support are available.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-lamaruniversity",
+      "rank": 115,
+      "picked": false,
+      "status": "tbc",
+      "name": "Lamar University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-samhoustonstateuniversit",
+      "rank": 116,
+      "picked": false,
+      "status": "tbc",
+      "name": "Sam Houston State University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-easttexasamuniversity",
+      "rank": 117,
+      "picked": false,
+      "status": "tbc",
+      "name": "East Texas A&M University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-utriograndevalley",
+      "rank": 118,
+      "picked": false,
+      "status": "tbc",
+      "name": "The University of Texas Rio Grande Valley M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-angelostateuniversity",
+      "rank": 119,
+      "picked": false,
+      "status": "tbc",
+      "name": "Angelo State University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
     }
   ],
   "applications": {
@@ -1473,7 +1643,8 @@
       "items": [
         "Southeast Missouri State: international office says merit scholarships are considered automatically at admission, assistantships are applied for separately, and the Fall 2027 deadline is 1 Jul 2027.",
         "Read papers by 3 Southeast Missouri State computer science professors and sent a supervision and assistantship email to each, with CV.",
-        "Started covering every smaller public university in the US and Canada; first batch of 10 US funding emails drafted (Kent State, Illinois State, Western Michigan, Wichita State, Arkansas State, Tennessee Tech, Missouri State, Ball State, Bowling Green, Louisiana Tech)."
+        "Started covering every smaller public university in the US and Canada; first batch of 10 US funding emails drafted (Kent State, Illinois State, Western Michigan, Wichita State, Arkansas State, Tennessee Tech, Missouri State, Ball State, Bowling Green, Louisiana Tech).",
+        "Second batch of 10 drafted: Texas public universities (Corpus Christi, Prairie View, Kingsville, Tarleton, UT Tyler, Lamar, Sam Houston, East Texas A&M, UTRGV, Angelo State)."
       ]
     },
     {
