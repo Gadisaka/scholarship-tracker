@@ -565,10 +565,10 @@
         {
           "label": "Professor emails",
           "date": null,
-          "text": "Drafted 16 Dec 2026 for 3 professors, waiting for your Send"
+          "text": "Sent 16 Dec 2026 to 3 professors, waiting for replies"
         }
       ],
-      "note": "International office replied 15 Dec. Professor emails drafted for Dr. Juefei Yuan (computer vision, tiny machine learning on IoT devices), Dr. Junaid Shuja (edge computing, machine learning for caching) and Dr. Ziping Liu (secure full-stack web development, machine learning), asking about supervision and assistantship funding.",
+      "note": "International office replied 15 Dec. Professor emails sent for Dr. Juefei Yuan (computer vision, tiny machine learning on IoT devices), Dr. Junaid Shuja (edge computing, machine learning for caching) and Dr. Ziping Liu (secure full-stack web development, machine learning), asking about supervision and assistantship funding.",
       "url": "https://semo.edu/academics/programs/business-computing/graduate/ms-applied-cs"
     },
     {
@@ -1305,7 +1305,7 @@
       "date": "2026-12-16",
       "items": [
         "Southeast Missouri State: international office says merit scholarships are considered automatically at admission, assistantships are applied for separately, and the Fall 2027 deadline is 1 Jul 2027.",
-        "Read papers by 3 Southeast Missouri State computer science professors and drafted a supervision and assistantship email to each, with CV."
+        "Read papers by 3 Southeast Missouri State computer science professors and sent a supervision and assistantship email to each, with CV."
       ]
     },
     {
