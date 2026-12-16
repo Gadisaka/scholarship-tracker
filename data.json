@@ -1924,6 +1924,142 @@
         }
       ],
       "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-sunynewpaltz",
+      "rank": 170,
+      "picked": false,
+      "status": "tbc",
+      "name": "SUNY New Paltz M.S. in Computer Science",
+      "country": "USA",
+      "funding": "the program has scholarship and teaching assistantship opportunities.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-keanuniversity",
+      "rank": 171,
+      "picked": false,
+      "status": "tbc",
+      "name": "Kean University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "applicants who apply by the deadline get priority consideration for funding.",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-montclairstateuniversity",
+      "rank": 172,
+      "picked": false,
+      "status": "tbc",
+      "name": "Montclair State University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-umassdartmouth",
+      "rank": 173,
+      "picked": false,
+      "status": "tbc",
+      "name": "the University of Massachusetts Dartmouth M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-umassboston",
+      "rank": 174,
+      "picked": false,
+      "status": "tbc",
+      "name": "the University of Massachusetts Boston M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-sunypolytechnicinstitute",
+      "rank": 175,
+      "picked": false,
+      "status": "tbc",
+      "name": "SUNY Polytechnic Institute M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-westchesteruniversity",
+      "rank": 176,
+      "picked": false,
+      "status": "tbc",
+      "name": "West Chester University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
+    },
+    {
+      "id": "us2-southernconnecticutstate",
+      "rank": 177,
+      "picked": false,
+      "status": "tbc",
+      "name": "Southern Connecticut State University M.S. in Computer Science",
+      "country": "USA",
+      "funding": "Not stated; asked in the email",
+      "deadlines": [
+        {
+          "label": "Funding enquiry email",
+          "date": null,
+          "text": "Drafted 16 Dec 2026, not sent yet"
+        }
+      ],
+      "note": "Smaller public university outreach: asking about scholarships, partial funding or assistantships, and what is needed to apply."
     }
   ],
   "applications": {
@@ -2231,7 +2367,8 @@
         "Drafted 8 funding enquiry emails to public universities in Kentucky, Tennessee, West Virginia and North Carolina",
         "Sent 8 funding enquiry emails to public universities in Kentucky, Tennessee, West Virginia and North Carolina",
         "Drafted 8 funding enquiry emails to public universities in the Carolinas, Virginia, Maryland and DC",
-        "Sent 8 funding enquiry emails to public universities in the Carolinas, Virginia, Maryland and DC"
+        "Sent 8 funding enquiry emails to public universities in the Carolinas, Virginia, Maryland and DC",
+        "Drafted 8 funding enquiry emails to public universities in New York, New Jersey, Massachusetts, Pennsylvania and Connecticut"
       ]
     },
     {
