@@ -2497,7 +2497,8 @@
         "Checked English proof for 51 schools and the picked programmes on their own pages: which take Duolingo (with minimum) and which waive English with a medium-of-instruction letter.",
         "Take Duolingo, no MOI: most US schools (minimums 95 to 125). MOI waiver possible: Kean, Western Michigan, UW-La Crosse, Akron, Chicago State, Mississippi State, Governors State, Weber State, Saint Mary's, Padova, Debrecen.",
         "Drop for English: ETSU (no Duolingo for grad, asked admissions), Columbus State, Murray State MSIS, St. Cloud State, Brock, Acadia, Worcester, Concordia Edmonton (unclear).",
-        "Recorded 16 replies from Dec 16-17; UDC email bounced."
+        "Recorded 16 replies from Dec 16-17; UDC email bounced.",
+        "Six more CS departments replied: Georgia Southern and East Carolina consider admitted international students for assistantships; Florida Gulf Coast, Sam Houston State, Towson and Southern Connecticut have limited funding. All six take Duolingo (105 to 140); only Sam Houston may accept the Adama letter."
       ]
     },
     {
@@ -3730,11 +3731,17 @@
       "country": "US",
       "contact": "Graduate coordinator or admissions",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 17: A CS professor pointed to the college scholarships page and the department's teaching and research assistantship page. The program is the MS in Computing and Data Science.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 105,
+      "moi": "yes",
+      "englishNote": "Waiver considered for an English-taught degree with GPA 2.5 or higher; admissions decides.",
+      "englishUrl": "https://shsu.edu/beabearkat/international-journey/graduate-outside-applicants",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Angelo State University",
@@ -3791,11 +3798,17 @@
       "country": "US",
       "contact": "Graduate coordinator or admissions",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "strong",
+      "summary": "Replied Dec 17: International students can get a teaching, research or lab assistantship from the first semester (tuition waiver plus stipend, up to 20 h/week). Apply for it in the student portal after admission; priority deadline March 1. Not guaranteed.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 140,
+      "moi": "no",
+      "englishNote": "High Duolingo bar. Waiver only for degrees from English-speaking countries; Ethiopia not covered.",
+      "englishUrl": "https://georgiasouthern.edu/admissions-aid/international-students/admission-requirements-for-international-students",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Jackson State University",
@@ -3945,22 +3958,34 @@
       "country": "US",
       "contact": "Graduate coordinator or admissions",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "strong",
+      "summary": "Replied Dec 17: The department offers research and teaching assistantships, and every admitted student is considered automatically. No faculty advisor needed.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 115,
+      "moi": "no",
+      "englishNote": "Only waiver needs earlier US study.",
+      "englishUrl": "https://gradschool.ecu.edu/international-students/",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Towson University",
       "country": "US",
       "contact": "Graduate coordinator or admissions",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 17: Funding is the international financial aid page and fellowships. CS assistantships are few, 10 h/week, need at least a 3.5 GPA and open only after enrolling (fall posts in April).",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 115,
+      "moi": "no",
+      "englishNote": "Ethiopia not on the exempt list.",
+      "englishUrl": "https://towson.edu/admissions/international/english-proficiency.html",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Virginia State University",
@@ -4050,11 +4075,17 @@
       "country": "US",
       "contact": "Graduate coordinator or admissions",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 17: Funding for international students is limited; the main option is a competitive graduate fellowship run by the graduate school.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 105,
+      "moi": "no",
+      "englishNote": "Only a US degree waives the test. Score must be under 2 years old.",
+      "englishUrl": "https://www.southernct.edu/admissions/international",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of West Florida",
@@ -4072,11 +4103,17 @@
       "country": "US",
       "contact": "Graduate coordinator or admissions",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 17: International students can get assistantships, scholarships and partial tuition waivers. Assistantships are few and arranged by faculty; scholarships and waivers need separate applications.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 110,
+      "moi": "unclear",
+      "englishNote": "Waiver for an English-taught bachelor's if the school is recognised; not confirmed for Adama.",
+      "englishUrl": "https://fgcu.edu/admissionsandaid/graduateadmissions/prospectivegraduatestudents/internationalstudents",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Florida Atlantic University",
