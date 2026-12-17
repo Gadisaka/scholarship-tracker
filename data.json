@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "_howToUpdate": "Edit this file on the main branch. The page reads it live. Option status: open, upcoming, closed or tbc. Step status: todo, doing or done. Letter status: not-started, drafted, reviewed, final or sent. Add a log entry for each day's work at the top of 'log'. Never put personal details here: the repo is public.",
   "options": [
     {
@@ -2489,6 +2489,13 @@
   ],
   "log": [
     {
+      "date": "2026-12-17",
+      "items": [
+        "University of Rhode Island replied: research assistantships come from individual professors, and a complete application by Feb 15, 2027 is needed for teaching assistant consideration.",
+        "Sent research assistant emails with CV to 4 Rhode Island CS professors: Wallace, Brown, Mahmood and Barnett."
+      ]
+    },
+    {
       "date": "2026-12-16",
       "items": [
         "Southeast Missouri State: international office says merit scholarships are considered automatically at admission, assistantships are applied for separately, and the Fall 2027 deadline is 1 Jul 2027.",
@@ -4259,9 +4266,9 @@
       "country": "US",
       "contact": "Dr. Venkatasubramaniam, M.S. in Computer Science",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 17: research assistantships come from individual professors; teaching assistant consideration needs a complete application, references included, by Feb 15, 2027. Emailed 4 CS professors (Wallace, Brown, Mahmood, Barnett) about research assistant roles on Dec 17.",
       "url": "",
       "urlFrom": ""
     },
