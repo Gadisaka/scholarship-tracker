@@ -18,7 +18,8 @@
         }
       ],
       "note": "Your picks: ELTE (1st), Debrecen (2nd). Also goes through Ethiopia's nominating office, which may set an earlier date.",
-      "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
+      "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf",
+      "english": "Debrecen: Duolingo or an English-medium certificate. ELTE: B2, any certificate, plus interview."
     },
     {
       "id": "sweden",
@@ -40,7 +41,8 @@
         }
       ],
       "note": "Your picks: KTH Distributed Systems, Chalmers, Linnaeus, Blekinge. Check they're on SI's 2027 list. SI results 23 April 2027.",
-      "url": "https://kau.se/en/si-scholarship-global-professionals"
+      "url": "https://kau.se/en/si-scholarship-global-professionals",
+      "english": "No Duolingo. An English-taught bachelor's from Ethiopia meets English 6 (universityadmissions.se)."
     },
     {
       "id": "padova",
@@ -57,7 +59,8 @@
         }
       ],
       "note": "The Veneto regional grant has its own later call.",
-      "url": "https://www.unipd.it/en/study-english-how-apply"
+      "url": "https://www.unipd.it/en/study-english-how-apply",
+      "english": "No Duolingo. An English-taught degree counts if the transcript or an official university letter states it."
     },
     {
       "id": "iyt",
@@ -101,7 +104,8 @@
         }
       ],
       "note": "Duolingo 100 accepted. Apply for admission early so the assistantship form can go in by 31 Jan.",
-      "url": "https://www.kent.edu/cs/financial-aid-support-and-graduate-assistantships"
+      "url": "https://www.kent.edu/cs/financial-aid-support-and-graduate-assistantships",
+      "english": "Duolingo 100 for the CS MS. MOI letters not accepted."
     },
     {
       "id": "cybersure",
@@ -153,7 +157,8 @@
         }
       ],
       "note": "",
-      "url": "https://turkiyeburslari.gov.tr/duyurular/akademik-basariniza-turkiye-burslari-destegi-126"
+      "url": "https://turkiyeburslari.gov.tr/duyurular/akademik-basariniza-turkiye-burslari-destegi-126",
+      "english": "English test only if the chosen university requires it; Duolingo and MOI not mentioned."
     },
     {
       "id": "regina",
@@ -2467,10 +2472,6 @@
       "text": "Which Hungarian host universities accept an English-taught degree, and the Ethiopian nominating office's own deadline"
     },
     {
-      "id": "c-pd",
-      "text": "Whether Padova accepts an MOI letter or Duolingo"
-    },
-    {
       "id": "c-tr",
       "text": "Türkiye Bursları 2027 dates and requirements for master's"
     },
@@ -2492,7 +2493,11 @@
       "date": "2026-12-17",
       "items": [
         "University of Rhode Island replied: research assistantships come from individual professors, and a complete application by Feb 15, 2027 is needed for teaching assistant consideration.",
-        "Sent research assistant emails with CV to 4 Rhode Island CS professors: Wallace, Brown, Mahmood and Barnett."
+        "Sent research assistant emails with CV to 4 Rhode Island CS professors: Wallace, Brown, Mahmood and Barnett.",
+        "Checked English proof for 51 schools and the picked programmes on their own pages: which take Duolingo (with minimum) and which waive English with a medium-of-instruction letter.",
+        "Take Duolingo, no MOI: most US schools (minimums 95 to 125). MOI waiver possible: Kean, Western Michigan, UW-La Crosse, Akron, Chicago State, Mississippi State, Governors State, Weber State, Saint Mary's, Padova, Debrecen.",
+        "Drop for English: ETSU (no Duolingo for grad, asked admissions), Columbus State, Murray State MSIS, St. Cloud State, Brock, Acadia, Worcester, Concordia Edmonton (unclear).",
+        "Recorded 16 replies from Dec 16-17; UDC email bounced."
       ]
     },
     {
@@ -2609,7 +2614,13 @@
       "lead": "strong",
       "summary": "Says funding is available for everyone.",
       "url": "https://www.kean.edu/academics/programs/computer-science-ms",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "yes",
+      "detMin": 105,
+      "moi": "yes",
+      "englishNote": "Waived with official proof that the bachelor's was taught in English.",
+      "englishUrl": "https://www.kean.edu/international-graduate-applicants",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "East Tennessee State University",
@@ -2620,7 +2631,13 @@
       "lead": "strong",
       "summary": "14 assistantships a year (tuition waiver plus about $11,800 stipend) and a $5,000 international merit scholarship. Apply by Mar 1, 2027 for funding; final deadline May 1. Needs an English test score (Duolingo question goes to graduate admissions); no GRE.",
       "url": "https://www.etsu.edu/gradschool/application-instructions.php",
-      "urlFrom": "reply"
+      "urlFrom": "reply",
+      "det": "no",
+      "detMin": null,
+      "moi": "no",
+      "englishNote": "Graduate English list has TOEFL, IELTS and PTE only; Duolingo is undergraduate only. Asked international admissions Dec 17, waiting.",
+      "englishUrl": "https://www.etsu.edu/international/english_proficiency/",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Boise State University",
@@ -2631,7 +2648,13 @@
       "lead": "strong",
       "summary": "Gem Scholarship waives non-resident tuition for international students with a 3.00 GPA or higher. CS department rarely funds MS students; contact faculty for research funding. Your application account is created; Dr. Xinyi Zhou is away until Dec 21.",
       "url": "https://www.boisestate.edu/graduatecollege/funding/merit-based-gem-scholarship/",
-      "urlFrom": "reply"
+      "urlFrom": "reply",
+      "det": "yes",
+      "detMin": 115,
+      "moi": "no",
+      "englishNote": "Waiver only for English-taught degrees from listed countries; Ethiopia not listed.",
+      "englishUrl": "https://www.boisestate.edu/global-international/apply/ia-international-graduate-admission/",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of Texas Rio Grande Valley",
@@ -2642,7 +2665,13 @@
       "lead": "strong",
       "summary": "International students can get scholarships and GA, GTA or GRA posts, some with a non-resident tuition waiver. Competitive. Most programs have no application fee.",
       "url": "https://www.utrgv.edu/admissions/graduate/how-to-apply/international/index.htm",
-      "urlFrom": "reply"
+      "urlFrom": "reply",
+      "det": "yes",
+      "detMin": 105,
+      "moi": "no",
+      "englishNote": "Country table: Ethiopia needs an English test. May add a short video interview.",
+      "englishUrl": "https://www.utrgv.edu/admissions/graduate/how-to-apply/international/index.htm",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Illinois State University",
@@ -2653,7 +2682,13 @@
       "lead": "strong",
       "summary": "School of IT has GA positions and scholarships. GA jobs are posted on ISU JOBS.",
       "url": "https://grad.illinoisstate.edu/funding/",
-      "urlFrom": "reply"
+      "urlFrom": "reply",
+      "det": "yes",
+      "detMin": 110,
+      "moi": "no",
+      "englishNote": "Degree waiver only for US or listed English-speaking countries. Some programs set higher.",
+      "englishUrl": "https://illinoisstate.edu/downloads/admissions/english-waiver-guidelines.pdf",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Southeast Missouri State University",
@@ -2664,7 +2699,13 @@
       "lead": "strong",
       "summary": "Merit scholarships are automatic (deadline Jul 1). Dr. Shuja says the research fit is good and encourages applying; assistantships not confirmed yet.",
       "url": "https://semo.edu/academics/programs/business-computing/graduate/ms-applied-cs",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "yes",
+      "detMin": 110,
+      "moi": "no",
+      "englishNote": "Waiver by country list only; Ethiopia not on it.",
+      "englishUrl": "https://semo.edu/international/admissions/policies",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of Lethbridge",
@@ -2675,7 +2716,13 @@
       "lead": "strong",
       "summary": "Every applicant is assessed for a graduate assistantship and Graduate Research Award at admission.",
       "url": "https://www.ulethbridge.ca/future-student/graduate-studies/master-science/computer-science",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "yes",
+      "detMin": 120,
+      "moi": "unclear",
+      "englishNote": "Subscores 110+. Exempt list names three Ethiopian universities, not Adama; others reviewed case by case.",
+      "englishUrl": "https://ulethbridge.ca/node/23719",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Bishop's University",
@@ -2686,7 +2733,13 @@
       "lead": "strong",
       "summary": "Professor is happy to supervise. Pre-application saved, not submitted.",
       "url": "https://www.ubishops.ca/academics/faculties-and-schools/faculty-of-natural-sciences-and-mathematics/computer-science/masters-degree-program/",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "yes",
+      "detMin": 115,
+      "moi": "unclear",
+      "englishNote": "No subscore under 90. CS page waives after 1+ year at an English-language institution; Ethiopia not addressed.",
+      "englishUrl": "https://www.ubishops.ca/MRRqG",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Laurentian University",
@@ -2697,7 +2750,13 @@
       "lead": "strong",
       "summary": "No fully funded spots, but GTA funding; professor welcomes an application under his supervision.",
       "url": "https://laurentian.ca/academics/program/computational-sciences-msc",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "yes",
+      "detMin": 120,
+      "moi": "no",
+      "englishNote": "Subscores 110+. Waiver only after 3 years of study in an English-dominant country.",
+      "englishUrl": "https://laurentian.ca/academics/admissions/language-requirements",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of Wolverhampton",
@@ -2708,7 +2767,13 @@
       "lead": "strong",
       "summary": "International Postgraduate Scholarship is open to Ethiopian applicants.",
       "url": "https://wlv.ac.uk/courses/msc-computer-science",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "yes",
+      "detMin": 110,
+      "moi": "unclear",
+      "englishNote": "Components 100+. Ethiopia page asks for IELTS 6.0 or equivalent; MOI not mentioned.",
+      "englishUrl": "https://www.wlv.ac.uk/international/your-country/ethiopia",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Columbus State University",
@@ -2719,7 +2784,13 @@
       "lead": "possible",
       "summary": "PAL lab posts pay $6,000 a semester plus tuition waiver, but only after admission and arrival in the US. Department scholarship ended.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "no",
+      "detMin": null,
+      "moi": "no",
+      "englishNote": "Graduate sheet says Duolingo is no longer accepted. Waives US degrees only.",
+      "englishUrl": "https://www.columbusstate.edu/admissions/international/graduate.pdf",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Jacksonville State University",
@@ -2730,7 +2801,13 @@
       "lead": "possible",
       "summary": "Assistantships only after admission, often with an in-person interview. GRE required.",
       "url": "https://catalog.jsu.edu/graduate/admission/international-student-applicants/",
-      "urlFrom": "reply"
+      "urlFrom": "reply",
+      "det": "yes",
+      "detMin": 100,
+      "moi": "no",
+      "englishNote": "Waiver for listed English-official countries or US degree only.",
+      "englishUrl": "https://catalog.jsu.edu/graduate/admission/international-student-applicants/",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Alabama A&M University",
@@ -2741,7 +2818,13 @@
       "lead": "possible",
       "summary": "No funding promised up front; she is forwarding the CV to other professors with grants and asks whether you have applied.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 105,
+      "moi": "unclear",
+      "englishNote": "Test needed if the country is not English-official or teaching was not in English; Ethiopia likely needs the test.",
+      "englishUrl": "https://www.aamu.edu/admissions-aid/graduate-admissions/international-students.html",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "East Texas A&M University",
@@ -2752,7 +2835,12 @@
       "lead": "possible",
       "summary": "Apply for assistantships after full admission; requirements listed in the reply.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 105,
+      "moi": "no",
+      "englishNote": "From the Graduate School's Dec 16 email. Scores under 2 years old.",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Middle Tennessee State University",
@@ -2763,7 +2851,13 @@
       "lead": "possible",
       "summary": "Pointed to the graduate funding page.",
       "url": "https://www.mtsu.edu/graduate/funding/",
-      "urlFrom": "reply"
+      "urlFrom": "reply",
+      "det": "yes",
+      "detMin": 95,
+      "moi": "no",
+      "englishNote": "Waives only by English-official citizenship country or US study.",
+      "englishUrl": "https://intered.mtsu.edu/grad_students/",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "West Chester University",
@@ -2774,7 +2868,13 @@
       "lead": "possible",
       "summary": "Pointed to the graduate program FAQ.",
       "url": "https://www.wcupa.edu/sciences-mathematics/computerScience/graduate.aspx",
-      "urlFrom": "reply"
+      "urlFrom": "reply",
+      "det": "yes",
+      "detMin": 105,
+      "moi": "unclear",
+      "englishNote": "Catalog lists no English-instruction waiver.",
+      "englishUrl": "https://catalog.wcupa.edu/general-information/admissions-enrollment/graduate-admissions/international-admissions/",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Indiana State University",
@@ -2785,7 +2885,13 @@
       "lead": "possible",
       "summary": "Forwarded to the program coordinator, Dr. Arash Rafiey.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 100,
+      "moi": "no",
+      "englishNote": "Waiver by exempt-country list only; Ethiopia not listed.",
+      "englishUrl": "https://indianastate.edu/admissions/international/meeting-english-language-requirement-scores",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Western Michigan University",
@@ -2796,7 +2902,13 @@
       "lead": "possible",
       "summary": "Asked you to reply to the email. You replied Dec 16; waiting on her answer.",
       "url": "https://wmich.edu/cs/academics/graduate",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "yes",
+      "detMin": 105,
+      "moi": "yes",
+      "englishNote": "Ethiopia is on the waiver country list: a year or more of full-time university study there counts.",
+      "englishUrl": "https://wmich.edu/internationaladmissions/proficiency",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Prairie View A&M University",
@@ -2807,7 +2919,13 @@
       "lead": "possible",
       "summary": "No scholarship; TA posts very limited; ask the department about RA posts.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": null,
+      "moi": "no",
+      "englishNote": "Graduate FAQ accepts Duolingo but gives no minimum.",
+      "englishUrl": "https://www.pvamu.edu/graduateschool/about-the-graduate-school/faq/",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Morgan State University",
@@ -2818,7 +2936,13 @@
       "lead": "possible",
       "summary": "Limited TA and RA posts, priority to continuing students.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 115,
+      "moi": "unclear",
+      "englishNote": "Department decides if the score is enough. Ethiopia not named on the waiver list.",
+      "englishUrl": "https://www.morgan.edu/school-of-graduate-studies/admissions/international-application-process",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Governors State University",
@@ -2829,7 +2953,13 @@
       "lead": "possible",
       "summary": "Very limited scholarships; check the GSU Foundation after admission.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "unclear",
+      "detMin": null,
+      "moi": "yes",
+      "englishNote": "Policy: the English test applies only if the earlier university did not teach in English. Duolingo not listed.",
+      "englishUrl": "https://www.govst.edu/policies/english-language-proficiency-policy",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of Memphis",
@@ -2840,7 +2970,13 @@
       "lead": "possible",
       "summary": "Sent program information.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 110,
+      "moi": "no",
+      "englishNote": "Waiver by country list only; Ethiopia not listed.",
+      "englishUrl": "https://www.memphis.edu/graduateadmissions/future/admission-requirements.php",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of Worcester",
@@ -2851,7 +2987,12 @@
       "lead": "possible",
       "summary": "Scholarship available, but Duolingo is not accepted.",
       "url": "https://www.worc.ac.uk/courses/computing-msc",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "no",
+      "detMin": null,
+      "moi": "unclear",
+      "englishNote": "Their Dec 15 email: Duolingo not accepted.",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Stipendium Hungaricum",
@@ -2862,7 +3003,13 @@
       "lead": "possible",
       "summary": "Sent full programme information.",
       "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "yes",
+      "detMin": null,
+      "moi": "yes",
+      "englishNote": "Debrecen CS lists Duolingo and an English-medium certificate for B2. ELTE: B2, any certificate accepted, plus interview.",
+      "englishUrl": "https://apply.stipendiumhungaricum.hu/courses/course/1017",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Dakota State University",
@@ -2873,7 +3020,13 @@
       "lead": "possible",
       "summary": "Graduate assistantships are competitive.",
       "url": "https://dsu.edu/admissions/graduate/graduate-assistantships.html",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "yes",
+      "detMin": 110,
+      "moi": "no",
+      "englishNote": "Integrated subscores 105+.",
+      "englishUrl": "https://dsu.edu/admissions/international/graduate/index.html",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Concordia University of Edmonton",
@@ -2884,7 +3037,13 @@
       "lead": "possible",
       "summary": "Next intake is Fall 2027.",
       "url": "https://concordia.ab.ca/graduate-studies/contacts/",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "no",
+      "detMin": null,
+      "moi": "unclear",
+      "englishNote": "Calendar lists no Duolingo; an English-taught bachelor's 'may' be exempt.",
+      "englishUrl": "https://concordia.ab.ca/student-services/registrar/academic-calendar/2023-2024/13-0-graduate-admission-programs/13-1-graduate-regulations/",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Brock University",
@@ -2895,7 +3054,12 @@
       "lead": "possible",
       "summary": "Does not accept Duolingo.",
       "url": "https://brocku.ca/mathematics-science/computer-science/programs/msc-program/msc-financial/",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "no",
+      "detMin": null,
+      "moi": "unclear",
+      "englishNote": "Their Dec 15 email: Duolingo not accepted.",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Acadia University",
@@ -2906,7 +3070,13 @@
       "lead": "possible",
       "summary": "Sent admission requirements.",
       "url": "https://www2.acadiau.ca/academics/graduate/computer-science.html",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "no",
+      "detMin": null,
+      "moi": "unclear",
+      "englishNote": "Graduate application page says Duolingo is not accepted; no English-medium waiver named.",
+      "englishUrl": "https://www2.acadiau.ca/admissions/graduate-application.html",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of Prince Edward Island",
@@ -2917,7 +3087,13 @@
       "lead": "possible",
       "summary": "Asked you to contact the registrar.",
       "url": "https://www.upei.ca/programs/master-science-mathematical-and-computational-sciences",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "yes",
+      "detMin": 120,
+      "moi": "unclear",
+      "englishNote": "Subscores 115. Waiver for an English-taught degree from a recognized institution (list not checked).",
+      "englishUrl": "https://www.upei.ca/admission-requirements/english-language-proficiency-requirements/graduate-programs",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Marist University",
@@ -2928,7 +3104,13 @@
       "lead": "possible",
       "summary": "Forwarded program information.",
       "url": "https://www.marist.edu/admission/graduate/intl/scholarships-campus-employment",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "yes",
+      "detMin": 115,
+      "moi": "unclear",
+      "englishNote": "Exempt only for African countries where English is the first language.",
+      "englishUrl": "https://marist.edu/admission/graduate/intl/english-language-proficiency",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Rivier University",
@@ -2939,7 +3121,13 @@
       "lead": "possible",
       "summary": "Sent information on the Applied AI MS.",
       "url": "https://www.rivier.edu/admissions/international",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "yes",
+      "detMin": 95,
+      "moi": "no",
+      "englishNote": "Waivers for US study or Anglophone citizenship only.",
+      "englishUrl": "https://www.rivier.edu/admissions/international/",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Weber State University",
@@ -2950,7 +3138,13 @@
       "lead": "possible",
       "summary": "Pointed to the website.",
       "url": "https://weber.edu/mscs",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "unclear",
+      "detMin": null,
+      "moi": "yes",
+      "englishNote": "Catalog: a degree taught in English may waive the test; graduate score table not readable.",
+      "englishUrl": "https://catalog.weber.edu/preview_program.php?catoid=24&poid=12404",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of Massachusetts Boston",
@@ -3203,7 +3397,13 @@
       "lead": "possible",
       "summary": "No entrance scholarships, but nearly all students are paid through internships and industry-funded projects, and almost all find jobs after graduating.",
       "url": "https://www.smu.ca/academics/msc-in-computing-and-data-analytics.html",
-      "urlFrom": "reply"
+      "urlFrom": "reply",
+      "det": "yes",
+      "detMin": 125,
+      "moi": "yes",
+      "englishNote": "No subscore under 105. Waiver after 3+ years of English-only teaching with a certified registrar letter.",
+      "englishUrl": "https://www.smu.ca/gradstudies/graduate-studies-language-requirements.html",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Michigan Technological University",
@@ -3309,11 +3509,17 @@
       "country": "US",
       "contact": "Professors or admissions",
       "sent": "Dec 15",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 16-17: Sent application instructions.",
       "url": "https://sdsmt.edu/Academics/Departments/Electrical-Engineering-and-Computer-Science/Graduate-Education/Computer-Science-and-Engineering-MS/",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "yes",
+      "detMin": 105,
+      "moi": "unclear",
+      "englishNote": "Waiver by an exempt-country list (not readable).",
+      "englishUrl": "https://www.sdsmt.edu/admissions-aid/graduateadmissions/graduate-application.html",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Gannon University",
@@ -3423,7 +3629,13 @@
       "lead": "possible",
       "summary": "Assistantships are rare, very competitive and go to PhD students first. The Global Select program gives strong international applicants a big tuition discount; ask the Graduate School. Campus jobs come only after enrolling.",
       "url": "https://www.wichita.edu/academics/engineering/SoC/masters/index.php",
-      "urlFrom": "official"
+      "urlFrom": "official",
+      "det": "yes",
+      "detMin": 115,
+      "moi": "no",
+      "englishNote": "No English-medium waiver. Duolingo can't be used for teaching assistantships.",
+      "englishUrl": "https://www.wichita.edu/academics/gradschool/ApplicationandAdmission/GradEnglishProficiency.php",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Arkansas State University",
@@ -3562,11 +3774,17 @@
       "country": "US",
       "contact": "Graduate coordinator or admissions",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 16-17: Sent program admission information.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 100,
+      "moi": "no",
+      "englishNote": "Other exemptions at the department's discretion.",
+      "englishUrl": "https://www.southalabama.edu/colleges/soc/graduate-programs/admissions.html",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Georgia Southern University",
@@ -3760,9 +3978,9 @@
       "country": "US",
       "contact": "Graduate coordinator or admissions",
       "sent": "Dec 16",
-      "reply": "none",
+      "reply": "bounced",
       "lead": "unknown",
-      "summary": "No reply yet.",
+      "summary": "Email to the professor bounced on Dec 17.",
       "url": "",
       "urlFrom": ""
     },
@@ -3793,11 +4011,17 @@
       "country": "US",
       "contact": "Graduate coordinator or admissions",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 16-17: Funding decided after a complete application; contact faculty directly.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 105,
+      "moi": "no",
+      "englishNote": "Page says an MOI letter alone is not enough.",
+      "englishUrl": "https://www.montclair.edu/graduate/how-to-apply/international-applicants/",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "UMass Dartmouth",
@@ -3903,11 +4127,17 @@
       "country": "US",
       "contact": "Ms. Wain-Weiss, M.S. in Computer Science",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 16-17: No application fee or GRE; transcript evaluation by a NACES agency.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 115,
+      "moi": "yes",
+      "englishNote": "Waived with a signed, sealed letter certifying English teaching. Duolingo not usable for TA posts.",
+      "englishUrl": "https://bulletin.uakron.edu/graduate/international-students/",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of Toledo",
@@ -3925,11 +4155,17 @@
       "country": "US",
       "contact": "Dr. Lazar, M.S. in Computer Information Systems",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "no",
+      "summary": "Replied Dec 16-17: No funding or assistantships available.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 105,
+      "moi": "no",
+      "englishNote": "Ethiopia not on the waiver list.",
+      "englishUrl": "https://ysu.edu/international-programs-office/apply-now/quick-menu/more-information/english-proficiency-requirements",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Wayne State University",
@@ -3969,11 +4205,17 @@
       "country": "US",
       "contact": "Dr. Salam, M.S. in Computer Science",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 16-17: Follow the application links in their email.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 95,
+      "moi": "yes",
+      "englishNote": "Waiver form: degree taught only in English, verified by the university.",
+      "englishUrl": "https://www.csu.edu/graduateschool/graduateadmissions/applications/MS_computer_sciences.htm",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of Wisconsin-Milwaukee",
@@ -3991,11 +4233,17 @@
       "country": "US",
       "contact": "Dr. Zheng, Master of Software Engineering",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 16-17: Background welcome; pointed to application instructions.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 110,
+      "moi": "yes",
+      "englishNote": "Waiver for a bachelor's taught only in English, earned within 2 years of starting.",
+      "englishUrl": "https://catalog.uwlax.edu/graduate/admissions/",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Saginaw Valley State University",
@@ -4024,11 +4272,17 @@
       "country": "US",
       "contact": "Dr. Khalil, M.S. in Computer Science",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 16-17: Pointed to graduate admissions.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "no",
+      "detMin": null,
+      "moi": "no",
+      "englishNote": "Duolingo and MOI letters are listed as not accepted.",
+      "englishUrl": "https://www.stcloudstate.edu/gradadmissions/application/english-proficiency.aspx",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "North Dakota State University",
@@ -4123,11 +4377,17 @@
       "country": "US",
       "contact": "Dr. Zong, M.S. in Computer Science",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "strong",
+      "summary": "Replied Dec 16-17: Assistantships are open to international students but competitive; submit a strong application by Feb 1, 2027.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 110,
+      "moi": "no",
+      "englishNote": "CS program page also says 110. Ethiopia not on the waiver list.",
+      "englishUrl": "https://www.gradcollege.txst.edu/international/language.html",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of Texas Permian Basin",
@@ -4145,11 +4405,17 @@
       "country": "US",
       "contact": "Dr. Lee, M.S. in Computer Science",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "strong",
+      "summary": "Replied Dec 16-17: Apply as soon as possible; they will review you for scholarships and assistantships.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 100,
+      "moi": "no",
+      "englishNote": "Waiver only for approved English-speaking countries.",
+      "englishUrl": "https://www.tamusa.edu/International-Affairs/Master-Degree-Requirements.html",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of Houston-Clear Lake",
@@ -4178,44 +4444,68 @@
       "country": "US",
       "contact": "International Graduate Admissions team, M.S. in Computer Science",
       "sent": "Dec 16",
-      "reply": "auto",
-      "lead": "unknown",
-      "summary": "Automatic reply: office closed Dec 23 to Jan 1.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 16-17: Fall deadline May 1, $60 fee. Assistantships limited and competitive: answer Yes on the application.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 110,
+      "moi": "no",
+      "englishNote": "Page says MOI letters are not accepted.",
+      "englishUrl": "https://www.usm.edu/graduate-admissions/international-admissions/index.php",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Mississippi State University",
       "country": "US",
       "contact": "Computer Science and Engineering Graduate team, M.S. in Computer Science",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "no",
+      "summary": "Replied Dec 16-17: No scholarships.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 105,
+      "moi": "yes",
+      "englishNote": "100 is Fall-only with no assistantship; 105 for any term. English-medium degree waived with an official university statement.",
+      "englishUrl": "https://www.grad.msstate.edu/students/admissions/test-scores",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of Alabama in Huntsville",
       "country": "US",
       "contact": "Graduate Admissions team, M.S. in Computer Science",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 16-17: Pointed to the international admissions page.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 110,
+      "moi": "no",
+      "englishNote": "No subscore below 105.",
+      "englishUrl": "https://www.uah.edu/admissions/graduate/apply-for-admission/international-students",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Murray State University",
       "country": "US",
       "contact": "Dr. Krotov, M.S. in Information Systems",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 16-17: MSIS usually has several graduate assistantships in the department and other units.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "no",
+      "detMin": null,
+      "moi": "no",
+      "englishNote": "MSIS lists TOEFL 71 or IELTS 6.0 only, plus GRE or GMAT.",
+      "englishUrl": "https://www.murraystate.edu/academics/CollegesDepartments/CollegeOfBusiness/Programs/CSIS/CSISprograms/MSIS/MSISAdmission.aspx",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of North Carolina at Charlotte",
@@ -4244,11 +4534,17 @@
       "country": "US",
       "contact": "Dr. Azemi, M.S. in Applied Computer Science",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 16-17: Apply first; funding considered after.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": null,
+      "moi": "no",
+      "englishNote": "Duolingo accepted; no minimum given (TOEFL 90 / IELTS 6.5).",
+      "englishUrl": "https://www.umes.edu/grad/english-proficiency/",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Central Connecticut State University",
@@ -4270,7 +4566,13 @@
       "lead": "possible",
       "summary": "Replied Dec 17: research assistantships come from individual professors; teaching assistant consideration needs a complete application, references included, by Feb 15, 2027. Emailed 4 CS professors (Wallace, Brown, Mahmood, Barnett) about research assistant roles on Dec 17.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 115,
+      "moi": "unclear",
+      "englishNote": "120 for a teaching assistantship. Waiver for Anglophone African countries; Ethiopia not named.",
+      "englishUrl": "https://web.uri.edu/graduate-school/admission/international/",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of Massachusetts Lowell",
@@ -4321,11 +4623,17 @@
       "country": "US",
       "contact": "Graduate Admissions team, M.S. in Computer Science",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 16-17: Pointed to cost and admission pages.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 110,
+      "moi": "no",
+      "englishNote": "Ethiopia not on the waiver list.",
+      "englishUrl": "https://www.kutztown.edu/admissions/apply/international-admissions/english-proficiency.html",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "Montana State University",
@@ -4365,11 +4673,17 @@
       "country": "US",
       "contact": "Center for Graduate Studies team, M.S. in Computer Science",
       "sent": "Dec 16",
-      "reply": "none",
-      "lead": "unknown",
-      "summary": "No reply yet.",
+      "reply": "real",
+      "lead": "possible",
+      "summary": "Replied Dec 16-17: Assistantships depend on the department; contact the department.",
       "url": "",
-      "urlFrom": ""
+      "urlFrom": "",
+      "det": "yes",
+      "detMin": 110,
+      "moi": "no",
+      "englishNote": "Waiver for US degrees or listed countries only.",
+      "englishUrl": "https://www.nmt.edu/gradstudies/EnglishReqs.php",
+      "englishChecked": "2026-12-17"
     },
     {
       "name": "University of Nevada, Las Vegas",
@@ -4405,5 +4719,5 @@
       "urlFrom": ""
     }
   ],
-  "_contactedNote": "Every university emailed Dec 15-16, 2026. reply: real, auto, none, bounced. lead: strong, possible, no, unknown. urlFrom: reply (link given in their email) or official (school's own site)."
+  "_contactedNote": "Every university emailed Dec 15-16, 2026. reply: real, auto, none, bounced. lead: strong, possible, no, unknown. urlFrom: reply (link given in their email) or official (school's own site). English fields (checked Dec 17, official pages): det yes/no/unclear, detMin, moi yes/no/unclear (waiver with an English-medium letter), englishNote, englishUrl."
 }

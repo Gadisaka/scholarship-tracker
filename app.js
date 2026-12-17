@@ -295,8 +295,8 @@
     const leadLabel = { strong: "Strong lead", possible: "Maybe", no: "Not a fit", unknown: "Waiting" };
     const leadColor = { strong: "green", possible: "amber", no: "red", unknown: "" };
     const replyLabel = { real: "Replied", auto: "Automatic reply", none: "No reply yet", bounced: "Email bounced" };
-    const tests = { replied: c => c.reply === "real", strong: c => c.lead === "strong", waiting: c => c.reply !== "real", all: () => true };
-    v.push(el("div", { class: "filters" }, [["replied", "Replied"], ["strong", "Strong leads"], ["waiting", "No reply yet"], ["all", "All"]].map(([k, l]) =>
+    const tests = { replied: c => c.reply === "real", strong: c => c.lead === "strong", english: c => c.det === "yes" || c.moi === "yes", waiting: c => c.reply !== "real", all: () => true };
+    v.push(el("div", { class: "filters" }, [["replied", "Replied"], ["strong", "Strong leads"], ["english", "English OK"], ["waiting", "No reply yet"], ["all", "All"]].map(([k, l]) =>
       el("button", { type: "button", class: cFilter === k ? "on" : "", onclick: () => { cFilter = k; render(); } }, l + " (" + list.filter(tests[k]).length + ")"))));
     list.filter(tests[cFilter]).map((c, i) => [c, i]).sort((a, b) => (leadOrder[a[0].lead] - leadOrder[b[0].lead]) || (a[1] - b[1])).forEach(([c]) => {
       v.push(el("div", { class: "card opt" },
@@ -304,6 +304,8 @@
         el("div", { class: "sub" }, c.country + " \u00b7 emailed " + c.sent + " \u00b7 " + c.contact),
         el("div", { class: "dl" }, el("span", { class: "pill " + leadColor[c.lead] }, leadLabel[c.lead]), el("span", { class: "pill" }, replyLabel[c.reply])),
         c.summary ? el("div", { class: "note" }, c.summary) : null,
+        c.det ? el("div", { class: "note" }, "English: Duolingo " + (c.det === "yes" ? "accepted" + (c.detMin ? " (min " + c.detMin + ")" : "") : c.det === "no" ? "not accepted" : "unclear") + " \u00b7 MOI letter waiver " + c.moi + (c.englishNote ? ". " + c.englishNote : "")) : null,
+        c.englishUrl ? el("div", { class: "note muted" }, link(c.englishUrl, "English rules page")) : null,
         c.url ? el("div", { class: "note muted" }, link(c.url, c.urlFrom === "reply" ? "Link from their reply" : "Official site")) : null));
     });
     return v;
