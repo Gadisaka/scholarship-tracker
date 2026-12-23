@@ -2237,6 +2237,40 @@
    ],
    "note": "Open to bachelor's graduates from 2021 or later, any country. Watch for the 2028 cycle in mid-2027.",
    "url": "https://www.mccallmacbainscholars.org/apply"
+  },
+  {
+   "id": "ca-western",
+   "rank": 15,
+   "picked": false,
+   "status": "open",
+   "name": "Western University MSc Computer Science (thesis)",
+   "country": "Canada (London, Ontario)",
+   "funding": "Guaranteed for 5 terms: about $33,450 a year for international students; you still pay part of international tuition",
+   "deadlines": [
+    {
+     "label": "International application",
+     "date": "2027-02-15"
+    }
+   ],
+   "note": "Minimum 75% (3.00/4.00). Western's graduate school takes Duolingo 115, but the CS department page lists only TOEFL and IELTS: confirm before applying.",
+   "url": "https://www.csd.uwo.ca/graduate/future/finances.html"
+  },
+  {
+   "id": "ca-queens",
+   "rank": 97,
+   "picked": false,
+   "status": "open",
+   "name": "Queen's University MSc Computing (research)",
+   "country": "Canada (Kingston, Ontario)",
+   "funding": "Guaranteed: $30,000 in year 1 and $10,000 in term 4",
+   "deadlines": [
+    {
+     "label": "Application for funding consideration",
+     "date": "2027-01-15"
+    }
+   ],
+   "note": "International applicants need first-class (A) standing, so a long shot.",
+   "url": "https://www.cs.queensu.ca/graduate/finances/"
   }
  ],
  "applications": {
@@ -2532,7 +2566,9 @@
     "Mastercard Foundation (UBC, McGill, U of T) and McCall MacBain are closed for 2027; next cycles open in 2027 for 2028 entry.",
     "Study in Canada Scholarships: Ethiopia is listed, but you must be enrolled at an Ethiopian institution and your institution there applies, so not open to graduates.",
     "Added Vector Scholarship in AI (partial, nomination by 17 Mar 2027) and McCall MacBain (closed for 2027).",
-    "Algoma University Master of Computer Science is one year and takes Duolingo 115, but has no real funding (about $8,986 per term, 3 terms)."
+    "Algoma University Master of Computer Science is one year and takes Duolingo 115, but has no real funding (about $8,986 per term, 3 terms).",
+    "Added Western MSc CS (guaranteed funding, deadline 15 Feb 2027) and Queen's MSc Computing (guaranteed funding, needs A standing, 15 Jan 2027).",
+    "Checked and dropped: Concordia's International Tuition Award (doctoral only); OPEC Fund scholarship (not taking applications)."
    ]
   },
   {
