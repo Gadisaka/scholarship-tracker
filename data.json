@@ -2303,6 +2303,60 @@
    ],
    "note": "Needs 3.0 GPA in last two years. Supervisor needed but not before applying. Duolingo 125 (no sub-score below 105), or an English-medium degree waiver at the program's discretion. Same funding guarantee applies to other thesis programs in any field (deadlines vary). Students' association surveys (May 2026): 74% call low stipends a concern; housing is the top local problem. Professors who fit: Ginde (SE and applied AI; recruiting master's with 2+ years IT experience), Drew (distributed systems, federated learning, edge), De Carli (software and AI security), Far (SE, ML for fraud detection), Krishnamurthy (cloud performance).",
    "url": "https://grad.ucalgary.ca/awards-and-funding/funding-TB-students"
+  },
+  {
+   "id": "ca-route-gts",
+   "rank": 17,
+   "picked": false,
+   "status": "tbc",
+   "name": "Work permit via a Canadian tech job offer (Global Talent Stream)",
+   "country": "Canada",
+   "funding": "Paid job; employer applies",
+   "deadlines": [
+    {
+     "label": "Needs a job offer first",
+     "date": null,
+     "text": "Employer's labour approval about 10 business days, then work permit about 2 weeks"
+    }
+   ],
+   "note": "Only works if a Canadian employer hires you and applies. Never pay anyone for a job offer or labour approval.",
+   "url": "https://www.canada.ca/en/employment-social-development/services/foreign-workers/global-talent.html"
+  },
+  {
+   "id": "ca-route-ee",
+   "rank": 18,
+   "picked": false,
+   "status": "tbc",
+   "name": "Express Entry (Federal Skilled Worker)",
+   "country": "Canada",
+   "funding": "Self-funded; proof of funds $15,263 for one person",
+   "deadlines": [
+    {
+     "label": "Latest STEM draw (26 Nov 2026)",
+     "date": null,
+     "text": "CRS cut-off 547"
+    }
+   ],
+   "note": "Needs IELTS General, CELPIP or PTE Core (Duolingo not accepted), at least CLB 7, and a credential assessment. Without Canadian study, work or French, scores usually fall short of recent cut-offs.",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/federal-skilled-workers.html"
+  },
+  {
+   "id": "ca-route-suv",
+   "rank": 98,
+   "picked": false,
+   "status": "closed",
+   "name": "Start-up Visa",
+   "country": "Canada",
+   "funding": "n/a",
+   "deadlines": [
+    {
+     "label": "Closed",
+     "date": null,
+     "text": "Stopped taking new applications 31 Dec 2025; new entrepreneur pilot promised for 2026"
+    }
+   ],
+   "note": "",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/immigration-measures-entrepreneurs.html"
   }
  ],
  "applications": {
@@ -2600,7 +2654,8 @@
     "Emailed 4 StFX CS professors with CV: Lin, Darwish, Gondra, Hughes (with two scholarship ideas).",
     "Widened to any field: added University of Calgary (guaranteed thesis funding, ECE MSc due 31 Jan 2027).",
     "Checked and dropped: Joint Japan/World Bank (needs 3 years of development work after degree), IDRC Research Awards (need a master's first), Waterloo Environment ($22,500 total, not per year).",
-    "Emailed 5 Calgary engineering professors with CV: Ginde, Drew, De Carli, Far, Krishnamurthy (AR/VR project)."
+    "Emailed 5 Calgary engineering professors with CV: Ginde, Drew, De Carli, Far, Krishnamurthy (AR/VR project).",
+    "Checked routes other than a master's: Global Talent Stream (needs job offer), Express Entry (Duolingo not accepted; STEM cut-off 547 on 26 Nov 2026), Start-up Visa (closed)."
    ]
   },
   {
