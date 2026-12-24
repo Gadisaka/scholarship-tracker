@@ -2262,7 +2262,7 @@
           "text": "Sent with CV to 5 CS professors on 24 Dec 2026, waiting for replies"
         }
       ],
-      "note": "No supervisor needed before applying. Fee $185; 2 references (workplace manager OK); TA application form. Duolingo 115 accepted. Minimum 75%, but the department says below 78% is unrealistic and recent admits had over 82%: a reach. Decisions by 30 April. Questions emailed 24 Dec. Professors who fit: Lutfiyya (distributed systems), Narayan (applied AI), Milani (data quality), Madhavji (cloud software engineering), Elsayed (software security).",
+      "note": "No supervisor needed before applying. Fee $185; 2 references (workplace manager OK); TA application form. Duolingo 115 accepted. Minimum 75%, but the department says below 78% is unrealistic and recent admits had over 82%: a reach. Decisions by 30 April. Questions emailed 24 Dec. Professors who fit: Lutfiyya (distributed systems), Narayan (applied AI), Milani (data quality), Madhavji (cloud software engineering), Elsayed (software security). Deep look 24 Dec: package $33,453.06/yr (incl. TA pay) vs about $23,918/yr tuition and fees (Fall 2026 draft schedule: $6,986.67 tuition/term, $8,441.09 with fees), leaving about $9,535/yr to live on; London 1-bed median rent $1,610/month (Nov 2026). Dept says admission below 78% is unrealistic; most admitted MSc over 82%. Duolingo 115; English-medium waiver only for countries where English is the main language. Decisions by Apr 30. Poor fit on money.",
       "url": "https://www.csd.uwo.ca/graduate/future/finances.html"
     },
     {
@@ -2301,7 +2301,7 @@
           "text": "Sent with CV to Ginde, Drew, De Carli, Far and Krishnamurthy on 24 Dec 2026, waiting for replies"
         }
       ],
-      "note": "Needs 3.0 GPA in last two years. Supervisor needed but not before applying. Duolingo 125 (no sub-score below 105), or an English-medium degree waiver at the program's discretion. Same funding guarantee applies to other thesis programs in any field (deadlines vary). Students' association surveys (May 2026): 74% call low stipends a concern; housing is the top local problem. Professors who fit: Ginde (SE and applied AI; recruiting master's with 2+ years IT experience), Drew (distributed systems, federated learning, edge), De Carli (software and AI security), Far (SE, ML for fraud detection), Krishnamurthy (cloud performance).",
+      "note": "Needs 3.0 GPA in last two years. Supervisor needed but not before applying. Duolingo 125 (no sub-score below 105), or an English-medium degree waiver at the program's discretion. Same funding guarantee applies to other thesis programs in any field (deadlines vary). Students' association surveys (May 2026): 74% call low stipends a concern; housing is the top local problem. Professors who fit: Ginde (SE and applied AI; recruiting master's with 2+ years IT experience), Drew (distributed systems, federated learning, edge), De Carli (software and AI security), Far (SE, ML for fraud detection), Krishnamurthy (cloud performance). Deep look 24 Dec: $25,455.65/yr minimum for 2 years (= $20,000 + tuition $8,575.65 - $3,120 tuition assistance); TA pay comes on top. General fees about $2,180/yr, so about $17,800/yr left to live on; Calgary 1-bed median rent $1,570/month (Nov 2026). GPA rule 3.0 on last two years. Duolingo 125 (105 each) or program may waive for English-taught degree. 2 references invited after submitting; unofficial transcripts at application; $145 fee. Application system down noon Dec 24 to noon Dec 30. Better fit than Western.",
       "url": "https://grad.ucalgary.ca/awards-and-funding/funding-TB-students"
     },
     {
@@ -2737,6 +2737,10 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-24",
+      "text": "Deep look at Western CS and Calgary ECE thesis MSc: Calgary leaves about $17,800/yr after tuition and fees, Western about $9,535/yr. Calgary is the better fit."
+    },
     {
       "date": "2026-12-24",
       "text": "SFU: added application checklist from SFU Graduate Studies pages. The Computing Science admissions page redirects to an unrelated site, so the exact reference count and statement rules come from the portal."
