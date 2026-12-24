@@ -2371,9 +2371,14 @@
         {
           "label": "Application (Fall 2027)",
           "date": "2027-01-19"
+        },
+        {
+          "label": "Professor emails",
+          "date": null,
+          "text": "5 professors found 24 Dec 2026; not emailed yet"
         }
       ],
-      "note": "Needs a CS or related degree and SFU's minimum CGPA 3.0/4.33 (B) or 3.33 over the last 60 units; admission is competitive and no statistics are published. Supervisor not needed before applying; chosen by mutual consent, committee by end of year 1. Duolingo 125 (105 per section) or IELTS 6.5; Ethiopia not on the exempt list. Six terms (2 years). Living: SFU's 2026/27 estimate for a grad residence room is $4,720 a term plus food. SFU raised its PhD minimum to $28,000 in 2024; master's minimum is set by the school. No recent student posts found.",
+      "note": "Needs a CS or related degree and SFU's minimum CGPA 3.0/4.33 (B) or 3.33 over the last 60 units; admission is competitive and no statistics are published. Supervisor not needed before applying; chosen by mutual consent, committee by end of year 1. Duolingo 125 (105 per section) or IELTS 6.5; Ethiopia not on the exempt list. Six terms (2 years). Living: SFU's 2026/27 estimate for a grad residence room is $4,720 a term plus food. SFU raised its PhD minimum to $28,000 in 2024; master's minimum is set by the school. No recent student posts found. Professors who fit (Dec 24): Alimadadi (SE for JavaScript, TypeScript, Python; says she is always looking for grad students), Linyi Li (trustworthy AI and LLM evaluation; says Master's positions open), Ko (mobile systems reliability and security; says looking for Master's students), Vora (distributed and data-intensive systems), Chau (network and protocol security).",
       "url": "https://www.sfu.ca/fas/study/future-graduates/programs/master-science-thesis.html"
     },
     {
