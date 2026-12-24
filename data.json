@@ -2402,6 +2402,75 @@
       ],
       "note": "Needs a CS or Computer Engineering degree with a 75% overall average; GRE strongly encouraged for international applicants; contacting a supervisor strongly encouraged. Two years. Memorial's 2025-26 estimate for an international master's student is $27,003 a year including tuition (rent about $1,050 a month). English test rules not confirmed.",
       "url": "https://mun.ca/computerscience/graduate-students/master-of-science-msc/msc-computer-science-thesis/fees-and-expenses"
+    },
+    {
+      "id": "ca-ubco-cs",
+      "name": "UBC Okanagan MSc Computer Science (thesis)",
+      "country": "Canada (Kelowna, BC)",
+      "funding": "Minimum $24,000 a year for 2 years; international tuition $9,500.19 a year, so about $14,500 left before fees.",
+      "deadlines": [
+        {
+          "label": "Application (September intake)",
+          "date": "2027-01-10"
+        }
+      ],
+      "url": "https://cs.ok.ubc.ca/graduate/computer-science/",
+      "note": "B+ (76%) in 3rd and 4th year courses, or 12+ upper-year credits at A, or significant training and relevant professional experience. Contact a supervisor before applying. 3 references. Duolingo 125 (115 each section); applicants from universities where English is not the main language of instruction must show proof.",
+      "rank": 190,
+      "picked": false,
+      "status": "open"
+    },
+    {
+      "id": "ca-ualberta-mss",
+      "name": "University of Alberta MSc Mathematical and Statistical Sciences (thesis)",
+      "country": "Canada (Edmonton, AB)",
+      "funding": "Guaranteed at least $28,366 a year for 2 years, plus about $4,500 a year for international students; international thesis tuition $10,518.72 a year (2026-27, set to drop 5.5% in Fall 2027), so about $22,350 left.",
+      "deadlines": [
+        {
+          "label": "Application (Fall 2027, to confirm; Fall 2026 was Jan 15)",
+          "date": "2027-01-15"
+        }
+      ],
+      "url": "https://www.ualberta.ca/en/mathematical-and-statistical-sciences/graduate-studies/funding.html",
+      "note": "No supervisor needed before applying. University minimum GPA 3.0 on last two years. Needs a strong maths or statistics background. Duolingo accepted only where test centres are closed (per U of A Computing Science page).",
+      "rank": 191,
+      "picked": false,
+      "status": "open"
+    },
+    {
+      "id": "ca-mcmaster-eng",
+      "name": "McMaster Engineering research master's (e.g. Computing and Software MASc/MSc)",
+      "country": "Canada (Hamilton, ON)",
+      "funding": "Minimum $19,500 plus tuition for all incoming full-time domestic and international research master's students.",
+      "deadlines": [
+        {
+          "label": "International application",
+          "date": "2027-02-28"
+        }
+      ],
+      "url": "https://www.eng.mcmaster.ca/future-students/future-graduate-students/funding-awards/",
+      "note": "Expected admission range B+ (77-79%). Name 3 potential supervisors; admission needs a supervisor to accept. 2 academic references. English: TOEFL/IELTS listed; Duolingo not mentioned.",
+      "rank": 192,
+      "picked": false,
+      "status": "open"
+    },
+    {
+      "id": "ca-umanitoba-cs",
+      "name": "University of Manitoba MSc Computer Science (thesis)",
+      "country": "Canada (Winnipeg, MB)",
+      "funding": "Minimum $20,000 a year for the first 2 years (international not stated explicitly); international tuition not checked.",
+      "deadlines": [
+        {
+          "label": "Application",
+          "date": null,
+          "text": "Deadline not confirmed"
+        }
+      ],
+      "url": "https://umanitoba.ca/science/student-experience/financial-aid-awards/computer-science",
+      "note": "Must have supervisor support before applying. 2 references. English test list not checked.",
+      "rank": 193,
+      "picked": false,
+      "status": "open"
     }
   ],
   "applications": {
@@ -2737,6 +2806,10 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-24",
+      "text": "Any-field funded search: added UBC Okanagan MSc CS (Jan 10), U of Alberta Math and Stats MSc, McMaster Engineering research master's (Feb 28), U of Manitoba MSc CS. Ruled out U of A Computing Science thesis (closed Dec 15), U of A ECE (no guarantee), TMU (no international figures), African Leaders of Tomorrow scholarship (ended 2022)."
+    },
     {
       "date": "2026-12-24",
       "text": "Deep look at Western CS and Calgary ECE thesis MSc: Calgary leaves about $17,800/yr after tuition and fees, Western about $9,535/yr. Calgary is the better fit."
