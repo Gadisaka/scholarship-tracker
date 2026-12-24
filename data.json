@@ -2579,6 +2579,53 @@
         "text": "Application submitted",
         "status": "todo"
       }
+    ],
+    "ca-sfu": [
+      {
+        "id": "requirements",
+        "text": "Requirements checked (24 Dec): GPA 3.0/4.33 minimum; bachelor's in computing or related field",
+        "status": "done"
+      },
+      {
+        "id": "cv",
+        "text": "CV uploaded (corrected CV ready)",
+        "status": "todo"
+      },
+      {
+        "id": "transcript",
+        "text": "Transcript: upload temporary graduation certificate now, official transcript when it arrives",
+        "status": "todo"
+      },
+      {
+        "id": "duolingo",
+        "text": "Duolingo: 125 overall, 105 each section; self-reported score is enough to apply, then share certified score with 'Simon Fraser University Graduate Studies' (about 4 weeks to process)",
+        "status": "todo"
+      },
+      {
+        "id": "statement",
+        "text": "Statement and any other program documents shown in the portal checklist",
+        "status": "todo"
+      },
+      {
+        "id": "fee",
+        "text": "Application fee: $160 (international transcripts), pay 5 to 7 days before Jan 19",
+        "status": "todo"
+      },
+      {
+        "id": "references",
+        "text": "Invite referees in the portal after paying; letters due by Jan 19",
+        "status": "todo"
+      },
+      {
+        "id": "supervisors",
+        "text": "Name professors of interest (Alimadadi, Li, Ko, Vora, Chau; Hefeeda says name him instead of emailing)",
+        "status": "todo"
+      },
+      {
+        "id": "submit",
+        "text": "Application submitted by Jan 19, 2027",
+        "status": "todo"
+      }
     ]
   },
   "defaultSteps": [
@@ -2690,6 +2737,10 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-24",
+      "text": "SFU: added application checklist from SFU Graduate Studies pages. The Computing Science admissions page redirects to an unrelated site, so the exact reference count and statement rules come from the portal."
+    },
     {
       "date": "2026-12-24",
       "items": [
