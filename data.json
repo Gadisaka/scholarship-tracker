@@ -2281,6 +2281,23 @@
    ],
    "note": "International applicants need first-class (A) standing, so a long shot.",
    "url": "https://www.cs.queensu.ca/graduate/finances/"
+  },
+  {
+   "id": "ca-calgary",
+   "rank": 16,
+   "picked": false,
+   "status": "open",
+   "name": "University of Calgary MSc Electrical and Computer Engineering (thesis)",
+   "country": "Canada (Calgary, Alberta)",
+   "funding": "Guaranteed minimum $25,455 a year for 2 years for international thesis MA/MSc students (any field)",
+   "deadlines": [
+    {
+     "label": "International application (September start)",
+     "date": "2027-01-31"
+    }
+   ],
+   "note": "Needs 3.0 GPA in last two years. Supervisor needed but not before applying. Duolingo 125 (no sub-score below 105), or an English-medium degree waiver at the program's discretion. Same funding guarantee applies to other thesis programs in any field (deadlines vary).",
+   "url": "https://grad.ucalgary.ca/awards-and-funding/funding-TB-students"
   }
  ],
  "applications": {
@@ -2575,7 +2592,9 @@
     "Western: Duolingo 115 confirmed; emailed grad office about supervisor and tuition.",
     "Read Western, Trent and StFX pages in full; updated their notes (Trent takes no Duolingo but accepts a language-of-instruction letter; Western realistic average 78%+).",
     "Emailed 5 Western CS professors with CV: Lutfiyya, Narayan, Milani, Madhavji, Elsayed.",
-    "Emailed 4 StFX CS professors with CV: Lin, Darwish, Gondra, Hughes (with two scholarship ideas)."
+    "Emailed 4 StFX CS professors with CV: Lin, Darwish, Gondra, Hughes (with two scholarship ideas).",
+    "Widened to any field: added University of Calgary (guaranteed thesis funding, ECE MSc due 31 Jan 2027).",
+    "Checked and dropped: Joint Japan/World Bank (needs 3 years of development work after degree), IDRC Research Awards (need a master's first), Waterloo Environment ($22,500 total, not per year)."
    ]
   },
   {
