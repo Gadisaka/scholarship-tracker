@@ -2629,6 +2629,24 @@
       "note": "Needs academic score at least 25.5/30 (26 with 18 CS credits); below 25.5 is inadequate. English B2 certificate (IELTS, TOEFL etc.); Duolingo and English-teaching letters not accepted. Unlikely fit.",
       "rank": 201,
       "picked": false
+    },
+    {
+      "id": "ca-tmu",
+      "rank": 202,
+      "picked": false,
+      "status": "open",
+      "name": "Toronto Metropolitan University MSc Computer Science",
+      "country": "Canada (Toronto, ON)",
+      "funding": "No guaranteed funding for international students. TMU's CS page says internal funding (TA, research stipends) is typically not enough to cover international tuition, let alone living costs. ECE MASc international fee listed as $31,206.15 (period not stated).",
+      "deadlines": [
+        {
+          "label": "Fall 2027 deadline",
+          "date": null,
+          "text": "Not listed on the CS admissions page"
+        }
+      ],
+      "url": "https://www.torontomu.ca/cs/graduate/admissions-applying/",
+      "note": "Minimum 3.00/4.33 (B) in last two years. International applicants are considered only with a full external scholarship for the whole program, or if a professor agrees in writing to supervise and cover at least international tuition. Ranked below Calgary and SFU."
     }
   ],
   "applications": {
@@ -2964,6 +2982,10 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-24",
+      "text": "Checked Toronto Metropolitan University: no guaranteed funding for international master's; CS admits internationals only with full external funding or a professor covering tuition. Ranked below Calgary and SFU."
+    },
     {
       "date": "2026-12-24",
       "text": "Bologna programmes for the ER.GO grant: Cesena Computer Science and Engineering (Intelligent Embedded Systems) and Digital Transformation Management fit best (free Unibo English test, no published minimum grade); AI master's needs a 25.5/30 academic score and an English certificate."
