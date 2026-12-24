@@ -2358,6 +2358,41 @@
       ],
       "note": "",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/immigration-measures-entrepreneurs.html"
+    },
+    {
+      "id": "ca-sfu",
+      "rank": 188,
+      "picked": false,
+      "status": "open",
+      "name": "Simon Fraser University MSc Computing Science (thesis)",
+      "country": "Canada (Burnaby, BC)",
+      "funding": "Guaranteed minimum $24,000 a year for 2 years for every master's student. SFU charges international graduate students about the same tuition as domestic (about $2,150 a term in 2025), so most of the funding is left for living.",
+      "deadlines": [
+        {
+          "label": "Application (Fall 2027)",
+          "date": "2027-01-19"
+        }
+      ],
+      "note": "SFU minimum CGPA is 3.0/4.33 (B), or 3.33 over the last 60 units; admission is competitive. Duolingo accepted: 125 overall, 105 per section. Ethiopia is not on the English-exempt list. Some SFU computing pages redirected to another site when checked on 24 Dec 2026, so confirm details on sfu.ca/gradstudies.",
+      "url": "https://www.sfu.ca/fas/study/future-graduates/programs/master-science-thesis.html"
+    },
+    {
+      "id": "ca-memorial",
+      "rank": 189,
+      "picked": false,
+      "status": "open",
+      "name": "Memorial University of Newfoundland MSc Computer Science (thesis)",
+      "country": "Canada (St. John's, NL)",
+      "funding": "No funding guarantee found; funding comes from supervisors. International tuition is very low: $1,611 a term ($9,666 for six terms).",
+      "deadlines": [
+        {
+          "label": "Application",
+          "date": null,
+          "text": "Deadline not checked yet"
+        }
+      ],
+      "note": "Low-cost backup; needs a supervisor willing to fund.",
+      "url": "https://mun.ca/computerscience/graduate-students/master-of-science-msc/msc-computer-science-thesis/fees-and-expenses"
     }
   ],
   "applications": {
@@ -2764,6 +2799,10 @@
     {
       "date": "2026-12-24",
       "text": "Applied to Clio's Software Developer job in Toronto (Clio can issue LMIA-exempt work permits through the Global Hypergrowth Project); application submitted."
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Searched for more Calgary-style funded master's: SFU (guaranteed $24k/yr, low tuition, Jan 19) added; Memorial added as a low-tuition backup. York (Dec 1), USask and UVic (Dec 15) deadlines passed; Carleton, Dalhousie and Regina guarantee nothing."
     }
   ],
   "letters": [
