@@ -2407,7 +2407,7 @@
       "id": "ca-ubco-cs",
       "name": "UBC Okanagan MSc Computer Science (thesis)",
       "country": "Canada (Kelowna, BC)",
-      "funding": "Minimum $24,000 a year for 2 years; international tuition $9,500.19 a year, so about $14,500 left before fees.",
+      "funding": "Minimum $24,000 a year for 2 years (department figure). International tuition $10,081.65 a year (calendar: 3 x $3,360.55, fixed until completion). After fees and the BC health fee ($75 a month), about $12,200 a year is left.",
       "deadlines": [
         {
           "label": "Application (September intake)",
@@ -2415,7 +2415,7 @@
         }
       ],
       "url": "https://cs.ok.ubc.ca/graduate/computer-science/",
-      "note": "B+ (76%) in 3rd and 4th year courses, or 12+ upper-year credits at A, or significant training and relevant professional experience. Contact a supervisor before applying. 3 references. Duolingo 125 (115 each section); applicants from universities where English is not the main language of instruction must show proof.",
+      "note": "B+ (76%) in 3rd and 4th year courses, or 12+ upper-year credits at A, or significant training and relevant professional experience. Contact a supervisor before applying. 3 references. Duolingo 125 (115 each section); applicants from universities where English is not the main language of instruction must show proof. Deep look 24 Dec: Kelowna 1-bed median rent $1,760/month (Nov 2026). No automatic award for international master's in CS. $168.25 application fee; unofficial transcripts OK; statement of intent, CV, 3 references (institutional email). Study permit: about $9,500 extra to show. Possible supervisors: Fard (AI4SE), Rodriguez-Perez (empirical SE), Roy Ka-Wei Lee (responsible AI, NLP; open to Master's students), Shehata (intelligent cameras), Shan Du (computer vision), Lawrence (embedded databases for IoT). Backup to Calgary.",
       "rank": 190,
       "picked": false,
       "status": "open"
@@ -2806,6 +2806,10 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-24",
+      "text": "Deep look at UBC Okanagan MSc Computer Science: about $12,200/yr left after tuition and fees; realistic only with a supervisor's support; 6 possible supervisors listed."
+    },
     {
       "date": "2026-12-24",
       "text": "Any-field funded search: added UBC Okanagan MSc CS (Jan 10), U of Alberta Math and Stats MSc, McMaster Engineering research master's (Feb 28), U of Manitoba MSc CS. Ruled out U of A Computing Science thesis (closed Dec 15), U of A ECE (no guarantee), TMU (no international figures), African Leaders of Tomorrow scholarship (ended 2022)."
