@@ -2476,6 +2476,96 @@
       "rank": 193,
       "picked": false,
       "status": "open"
+    },
+    {
+      "id": "it-bologna-ergo",
+      "name": "University of Bologna master's + ER.GO regional grant (Emilia-Romagna)",
+      "country": "Italy",
+      "status": "open",
+      "funding": "Need-based regional grant: EUR 7,171.11 a year for off-site students in the lowest income band (2026/27 amounts), more for the very lowest band if funds remain. Ethiopia is on Italy's 'particularly poor countries' list (MUR decree 176 of 24 Feb 2026), which simplifies the income documents.",
+      "deadlines": [
+        {
+          "label": "ER.GO grant (2026/27 call closed 24 Aug 2026; 2027/28 call expected next summer)",
+          "date": null
+        },
+        {
+          "label": "Bologna master's admission",
+          "date": null,
+          "text": "Check each programme's deadline"
+        }
+      ],
+      "url": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/importi-pagamenti-e-revoche/importi",
+      "note": "Grant is by income, not grades, so a 3.03 GPA is not a barrier. Tuition exemption and English rules to confirm per programme.",
+      "rank": 194,
+      "picked": false
+    },
+    {
+      "id": "fr-paris-saclay",
+      "name": "Universite Paris-Saclay International Master's Scholarship",
+      "country": "France",
+      "status": "upcoming",
+      "funding": "EUR 10,000 a year paid monthly Sept to June, plus up to EUR 900 a year for travel and visa. Tuition coverage not stated.",
+      "deadlines": [
+        {
+          "label": "2026 cycle: scholarship application by 31 Mar 2026 (2027 dates not published)",
+          "date": null
+        }
+      ],
+      "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+      "note": "All fields. Must be admitted to an eligible Paris-Saclay master's first, be under 30, and be enrolling in France for the first time. Course coordinators nominate candidates. Cannot be combined with Eiffel or Erasmus Mundus.",
+      "rank": 195,
+      "picked": false
+    },
+    {
+      "id": "em-emai",
+      "name": "EMAI Erasmus Mundus Joint Master in Artificial Intelligence",
+      "country": "Spain, Italy, Netherlands, Slovenia",
+      "status": "open",
+      "funding": "Erasmus Mundus scholarship: no tuition plus EUR 1,400 a month.",
+      "deadlines": [
+        {
+          "label": "Scholarship (tuition waiver) application",
+          "date": "2027-02-02"
+        }
+      ],
+      "url": "https://www.upf.edu/web/emai",
+      "note": "Needs IELTS 6.5 (6.5 each) or TOEFL 90; Duolingo and medium-of-instruction letters not accepted (per a third-party summary; official page did not load). 12 ECTS each in maths, programming and CS.",
+      "rank": 196,
+      "picked": false
+    },
+    {
+      "id": "it-polimi-merit",
+      "name": "Politecnico di Milano merit scholarships",
+      "country": "Italy",
+      "status": "closed",
+      "funding": "EUR 2,500 to 10,000 plus tuition waiver.",
+      "deadlines": [
+        {
+          "label": "Closed 15 Dec 2026",
+          "date": "2026-12-15"
+        }
+      ],
+      "url": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
+      "note": "Closed for 2027-28.",
+      "rank": 197,
+      "picked": false
+    },
+    {
+      "id": "uk-chevening",
+      "name": "Chevening Scholarship (UK)",
+      "country": "UK",
+      "status": "closed",
+      "funding": "Full tuition, living allowance and flights.",
+      "deadlines": [
+        {
+          "label": "2027/28 applications closed October 2026",
+          "date": null
+        }
+      ],
+      "url": "https://www.chevening.org/scholarships/application-timeline/",
+      "note": "Next cycle opens August 2027. Commonwealth scholarships are not open to Ethiopia (not a Commonwealth country).",
+      "rank": 198,
+      "picked": false
     }
   ],
   "applications": {
@@ -2811,6 +2901,10 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-24",
+      "text": "Europe search (Germany, Italy, France, UK, Erasmus Mundus): added Bologna + ER.GO grant, Paris-Saclay international master's scholarship, EMAI Erasmus Mundus (Feb 2, needs IELTS); Politecnico di Milano merit (closed Dec 15) and Chevening (closed Oct) marked closed. DAAD EPOS needs 2 years' work after the degree and its deadlines are mostly Aug to Oct."
+    },
     {
       "date": "2026-12-24",
       "text": "UBC Okanagan: emailed 6 Computer Science professors (Fard, Rodriguez-Perez, Lee, Shehata, Du, Lawrence) with CV."
