@@ -2366,14 +2366,14 @@
       "status": "open",
       "name": "Simon Fraser University MSc Computing Science (thesis)",
       "country": "Canada (Burnaby, BC)",
-      "funding": "Guaranteed minimum $24,000 a year for 2 years for every master's student. SFU charges international graduate students about the same tuition as domestic (about $2,150 a term in 2025), so most of the funding is left for living.",
+      "funding": "Guaranteed minimum $24,000 a year for 2 years for thesis MSc students (Computing Science funding page), paid as TA, supervisor RA and awards, if progress is satisfactory. Tuition is the same for international students: $2,192.57 a term in Fall 2026 (about $6,580 a year), so about $17,400 a year is left for living.",
       "deadlines": [
         {
           "label": "Application (Fall 2027)",
           "date": "2027-01-19"
         }
       ],
-      "note": "SFU minimum CGPA is 3.0/4.33 (B), or 3.33 over the last 60 units; admission is competitive. Duolingo accepted: 125 overall, 105 per section. Ethiopia is not on the English-exempt list. Some SFU computing pages redirected to another site when checked on 24 Dec 2026, so confirm details on sfu.ca/gradstudies.",
+      "note": "Needs a CS or related degree and SFU's minimum CGPA 3.0/4.33 (B) or 3.33 over the last 60 units; admission is competitive and no statistics are published. Supervisor not needed before applying; chosen by mutual consent, committee by end of year 1. Duolingo 125 (105 per section) or IELTS 6.5; Ethiopia not on the exempt list. Six terms (2 years). Living: SFU's 2026/27 estimate for a grad residence room is $4,720 a term plus food. SFU raised its PhD minimum to $28,000 in 2024; master's minimum is set by the school. No recent student posts found.",
       "url": "https://www.sfu.ca/fas/study/future-graduates/programs/master-science-thesis.html"
     },
     {
@@ -2383,15 +2383,19 @@
       "status": "open",
       "name": "Memorial University of Newfoundland MSc Computer Science (thesis)",
       "country": "Canada (St. John's, NL)",
-      "funding": "No funding guarantee found; funding comes from supervisors. International tuition is very low: $1,611 a term ($9,666 for six terms).",
+      "funding": "Program page lists $20,000 funding for the thesis MSc, but Memorial's funding page says packages are competitive, not guaranteed (SGS fellowship $4,000 to $12,000, TA $3,000 to $6,000, supervisor $3,000 to $15,000 a year). International tuition $1,611 a term ($9,666 for six terms).",
       "deadlines": [
         {
-          "label": "Application",
-          "date": null,
-          "text": "Deadline not checked yet"
+          "label": "Fall 2027 application",
+          "date": "2026-12-01",
+          "text": "Passed; late applications considered with a supervisor's support"
+        },
+        {
+          "label": "Winter 2028 application",
+          "date": "2027-04-01"
         }
       ],
-      "note": "Low-cost backup; needs a supervisor willing to fund.",
+      "note": "Needs a CS or Computer Engineering degree with a 75% overall average; GRE strongly encouraged for international applicants; contacting a supervisor strongly encouraged. Two years. Memorial's 2025-26 estimate for an international master's student is $27,003 a year including tuition (rent about $1,050 a month). English test rules not confirmed.",
       "url": "https://mun.ca/computerscience/graduate-students/master-of-science-msc/msc-computer-science-thesis/fees-and-expenses"
     }
   ],
@@ -2803,6 +2807,10 @@
     {
       "date": "2026-12-24",
       "text": "Searched for more Calgary-style funded master's: SFU (guaranteed $24k/yr, low tuition, Jan 19) added; Memorial added as a low-tuition backup. York (Dec 1), USask and UVic (Dec 15) deadlines passed; Carleton, Dalhousie and Regina guarantee nothing."
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Detailed check of SFU and Memorial: SFU tuition $2,192.57 a term for all students, $24k/yr guarantee; Memorial Fall deadline passed (Dec 1), late or Winter (Apr 1) possible with a supervisor."
     }
   ],
   "letters": [
