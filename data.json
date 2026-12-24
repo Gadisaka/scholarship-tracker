@@ -2250,6 +2250,11 @@
     {
      "label": "International application",
      "date": "2027-02-15"
+    },
+    {
+     "label": "Professor emails",
+     "date": null,
+     "text": "Sent with CV to 5 CS professors on 24 Dec 2026, waiting for replies"
     }
    ],
    "note": "No supervisor needed before applying. Fee $185; 2 references (workplace manager OK); TA application form. Duolingo 115 accepted. Minimum 75%, but the department says below 78% is unrealistic and recent admits had over 82%: a reach. Decisions by 30 April. Questions emailed 24 Dec. Professors who fit: Lutfiyya (distributed systems), Narayan (applied AI), Milani (data quality), Madhavji (cloud software engineering), Elsayed (software security).",
@@ -2563,7 +2568,8 @@
    "date": "2026-12-24",
    "items": [
     "Western: Duolingo 115 confirmed; emailed grad office about supervisor and tuition.",
-    "Read Western, Trent and StFX pages in full; updated their notes (Trent takes no Duolingo but accepts a language-of-instruction letter; Western realistic average 78%+)."
+    "Read Western, Trent and StFX pages in full; updated their notes (Trent takes no Duolingo but accepts a language-of-instruction letter; Western realistic average 78%+).",
+    "Emailed 5 Western CS professors with CV: Lutfiyya, Narayan, Milani, Madhavji, Elsayed."
    ]
   },
   {
