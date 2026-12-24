@@ -2412,6 +2412,11 @@
         {
           "label": "Application (September intake)",
           "date": "2027-01-10"
+        },
+        {
+          "label": "Professor emails",
+          "date": null,
+          "text": "Emailed 6 professors with CV on 24 Dec 2026; waiting for replies"
         }
       ],
       "url": "https://cs.ok.ubc.ca/graduate/computer-science/",
@@ -2806,6 +2811,10 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-24",
+      "text": "UBC Okanagan: emailed 6 Computer Science professors (Fard, Rodriguez-Perez, Lee, Shehata, Du, Lawrence) with CV."
+    },
     {
       "date": "2026-12-24",
       "text": "Deep look at UBC Okanagan MSc Computer Science: about $12,200/yr left after tuition and fees; realistic only with a supervisor's support; 6 possible supervisors listed."
