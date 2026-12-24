@@ -640,6 +640,11 @@
      "label": "Funding enquiry email",
      "date": null,
      "text": "Sent 15 Dec 2026, waiting for a reply"
+    },
+    {
+     "label": "Professor emails",
+     "date": null,
+     "text": "Sent with CV to Lin, Darwish, Gondra and Hughes on 24 Dec 2026, waiting for replies"
     }
    ],
    "note": "Needs a supervisor from the CS department; the graduate committee helps match. 70% average (or 3.3/4); 2 references; GRE optional. Department page says funding is limited; programme page says admits get a package covering tuition. Duolingo not confirmed (IELTS 6.5 preferred). Apply by 15 Feb for scholarships. Professors who fit: Darwish (networks, edge, blockchain; grad coordinator), Gondra (ML and AI; says he is looking for MSc students), Lin (ML for system optimization), Hughes (applied ML; wants NSGS ideas in first email). Most emails hidden on StFX pages; Lin's is listed.",
@@ -2569,7 +2574,8 @@
    "items": [
     "Western: Duolingo 115 confirmed; emailed grad office about supervisor and tuition.",
     "Read Western, Trent and StFX pages in full; updated their notes (Trent takes no Duolingo but accepts a language-of-instruction letter; Western realistic average 78%+).",
-    "Emailed 5 Western CS professors with CV: Lutfiyya, Narayan, Milani, Madhavji, Elsayed."
+    "Emailed 5 Western CS professors with CV: Lutfiyya, Narayan, Milani, Madhavji, Elsayed.",
+    "Emailed 4 StFX CS professors with CV: Lin, Darwish, Gondra, Hughes (with two scholarship ideas)."
    ]
   },
   {
