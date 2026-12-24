@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "_howToUpdate": "Edit this file on the main branch. The page reads it live. Option status: open, upcoming, closed or tbc. Step status: todo, doing or done. Letter status: not-started, drafted, reviewed, final or sent. Add a log entry for each day's work at the top of 'log'. Never put personal details here: the repo is public.",
  "options": [
   {
@@ -2252,7 +2252,7 @@
      "date": "2027-02-15"
     }
    ],
-   "note": "Minimum 75% (3.00/4.00). Western's graduate school takes Duolingo 115, but the CS department page lists only TOEFL and IELTS: confirm before applying.",
+   "note": "Minimum 75% (3.00/4.00). CS department takes Duolingo 115 (confirmed on its admission page 24 Dec). Questions on supervisor and remaining tuition drafted to cs-gradoffice@uwo.ca.",
    "url": "https://www.csd.uwo.ca/graduate/future/finances.html"
   },
   {
