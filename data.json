@@ -2495,7 +2495,7 @@
         }
       ],
       "url": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/importi-pagamenti-e-revoche/importi",
-      "note": "Grant is by income, not grades, so a 3.03 GPA is not a barrier. Tuition exemption and English rules to confirm per programme.",
+      "note": "Grant is by income, not grades, so a 3.03 GPA is not a barrier. Tuition exemption and English rules to confirm per programme. ER.GO 2026/27 window 23 Jun to 24 Aug 2026; applying also requests full tuition exemption; Ethiopia needs a certificate from the Italian Embassy that the family is not high-income/high social level; other documents translated and legalised or apostilled; 20 credits by 30 Nov to keep the grant.",
       "rank": 194,
       "picked": false
     },
@@ -2565,6 +2565,69 @@
       "url": "https://www.chevening.org/scholarships/application-timeline/",
       "note": "Next cycle opens August 2027. Commonwealth scholarships are not open to Ethiopia (not a Commonwealth country).",
       "rank": 198,
+      "picked": false
+    },
+    {
+      "id": "it-unibo-cse-ies",
+      "name": "Bologna (Cesena) MSc Computer Science and Engineering, Intelligent Embedded Systems track",
+      "country": "Italy",
+      "status": "upcoming",
+      "funding": "Pair with ER.GO regional grant (EUR 7,171.11/yr off-site, lowest band, 2026/27) plus full tuition exemption.",
+      "deadlines": [
+        {
+          "label": "2027/28 admission (not posted; 2026/27 was 21 Apr and 2 Sep)",
+          "date": null
+        },
+        {
+          "label": "ER.GO grant (2026/27 window 23 Jun to 24 Aug)",
+          "date": null
+        }
+      ],
+      "url": "https://corsi.unibo.it/2cycle/ComputerScienceEngineering/how-to-enrol",
+      "note": "English track. Needs 42 ECTS in listed subjects incl. 18 in CS/computer engineering. No published minimum grade; committee review and online interview. English B2: certificate, English-taught degree, or Unibo online test (OOPT) for this track.",
+      "rank": 199,
+      "picked": false
+    },
+    {
+      "id": "it-unibo-dtm",
+      "name": "Bologna (Cesena/Forli) MSc Digital Transformation Management",
+      "country": "Italy",
+      "status": "upcoming",
+      "funding": "Pair with ER.GO regional grant plus full tuition exemption.",
+      "deadlines": [
+        {
+          "label": "2027/28 admission (not posted)",
+          "date": null
+        }
+      ],
+      "url": "https://corsi.unibo.it/2cycle/DigitalTransformationManagement/how-to-enrol",
+      "note": "Taught in English. 70 places, 25 for non-EU citizens abroad. Selection: grade average, then CV, references, interview. English B2 or free Unibo online test (OOPT).",
+      "rank": 200,
+      "picked": false
+    },
+    {
+      "id": "it-unibo-ai",
+      "name": "Bologna MSc Artificial Intelligence",
+      "country": "Italy",
+      "status": "open",
+      "funding": "Pair with ER.GO regional grant plus full tuition exemption.",
+      "deadlines": [
+        {
+          "label": "Non-EU intake 1",
+          "date": "2027-01-12"
+        },
+        {
+          "label": "Intake 2",
+          "date": "2027-03-09"
+        },
+        {
+          "label": "Intake 3 (last for non-EU)",
+          "date": "2027-04-08"
+        }
+      ],
+      "url": "https://corsi.unibo.it/2cycle/artificial-intelligence/how-to-enrol",
+      "note": "Needs academic score at least 25.5/30 (26 with 18 CS credits); below 25.5 is inadequate. English B2 certificate (IELTS, TOEFL etc.); Duolingo and English-teaching letters not accepted. Unlikely fit.",
+      "rank": 201,
       "picked": false
     }
   ],
@@ -2901,6 +2964,10 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-24",
+      "text": "Bologna programmes for the ER.GO grant: Cesena Computer Science and Engineering (Intelligent Embedded Systems) and Digital Transformation Management fit best (free Unibo English test, no published minimum grade); AI master's needs a 25.5/30 academic score and an English certificate."
+    },
     {
       "date": "2026-12-24",
       "text": "Europe search (Germany, Italy, France, UK, Erasmus Mundus): added Bologna + ER.GO grant, Paris-Saclay international master's scholarship, EMAI Erasmus Mundus (Feb 2, needs IELTS); Politecnico di Milano merit (closed Dec 15) and Chevening (closed Oct) marked closed. DAAD EPOS needs 2 years' work after the degree and its deadlines are mostly Aug to Oct."
