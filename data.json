@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "_howToUpdate": "Edit this file on the main branch. The page reads it live. Option status: open, upcoming, closed or tbc. Step status: todo, doing or done. Letter status: not-started, drafted, reviewed, final or sent. Add a log entry for each day's work at the top of 'log'. Never put personal details here: the repo is public.",
   "options": [
     {
@@ -153,7 +153,7 @@
         {
           "label": "2027 call",
           "date": null,
-          "text": "Not published yet (expected Jan to Feb 2027)"
+          "text": "Not published yet. The 2026 call ran 10 Jan to 20 Feb 2026, so expect a similar window."
         }
       ],
       "note": "",
@@ -267,21 +267,26 @@
     },
     {
       "id": "deai",
-      "rank": 91,
+      "rank": 1.7,
       "picked": false,
-      "status": "closed",
+      "status": "open",
       "name": "DEAI Erasmus Mundus (data engineering and AI)",
       "country": "EU (several countries)",
-      "funding": "Tuition plus €1,400 a month",
+      "funding": "Erasmus Mundus scholarship: up to EUR 24,000 a year covering tuition, insurance, a travel and installation contribution and a monthly allowance",
       "deadlines": [
         {
-          "label": "Closed",
-          "date": null,
-          "text": "Pre-enrolment shows as closed"
+          "label": "Scholarship (grant) round",
+          "date": "2027-01-18T11:00:00Z",
+          "text": "18 Jan 2027, 11:00 UTC (strict)"
+        },
+        {
+          "label": "Reference letters",
+          "date": "2027-01-25"
         }
       ],
-      "note": "",
-      "url": ""
+      "note": "Corrected 25 Dec 2026: the grant round is open (earlier entry said closed). Prefers a Computer Science major. At most 10% of selected students can share one nationality.",
+      "url": "https://deai.ulb.be/home/students/admission/",
+      "english": "Duolingo not accepted. A university certificate that the bachelor's was taught in English is accepted (ASTU MOI letter should work; confirm wording with the programme)."
     },
     {
       "id": "memorial",
@@ -2647,6 +2652,43 @@
       ],
       "url": "https://www.torontomu.ca/cs/graduate/admissions-applying/",
       "note": "Minimum 3.00/4.33 (B) in last two years. International applicants are considered only with a full external scholarship for the whole program, or if a professor agrees in writing to supervise and cover at least international tuition. Ranked below Calgary and SFU."
+    },
+    {
+      "id": "cmu-africa",
+      "rank": 1.5,
+      "picked": false,
+      "status": "open",
+      "name": "CMU-Africa (Kigali) + Mastercard Foundation Scholars Program",
+      "country": "Rwanda",
+      "funding": "Mastercard Foundation scholarship: full tuition and fees, health insurance, travel and basic living costs (for admitted African students facing financial barriers)",
+      "deadlines": [
+        {
+          "label": "Final application deadline (no fee)",
+          "date": "2027-01-15"
+        }
+      ],
+      "note": "Programmes: MS Information Technology, MS Engineering Artificial Intelligence, MS ECE. No GPA cut-off. Scholarship is considered after admission plus a separate financial aid form. After the 15 Dec early deadline, the application must include a valid Duolingo, IELTS or TOEFL score, so take the Duolingo test early enough for the result to arrive before 15 Jan.",
+      "url": "https://africa.engineering.cmu.edu/impact/mastercard-foundation-scholars.html",
+      "english": "Duolingo accepted (120 recommended). No MOI waiver listed."
+    },
+    {
+      "id": "cn-csc-nwpu",
+      "rank": 8.5,
+      "picked": false,
+      "status": "open",
+      "name": "Chinese Government Scholarship (Type B, university route), e.g. Northwestern Polytechnical University",
+      "country": "China",
+      "funding": "Full: tuition, dorm or housing subsidy, CNY 3,000 a month, medical insurance (flights not covered)",
+      "deadlines": [
+        {
+          "label": "NWPU second batch",
+          "date": "2027-02-28",
+          "text": "1 Jan to 28 Feb 2027"
+        }
+      ],
+      "note": "Each Chinese university runs its own Type B deadline (most between January and April). English rule is per programme; check the master's page of the chosen university.",
+      "url": "https://studyat.nwpu.edu.cn/info/1009/10571.htm",
+      "english": "Set by each university; not stated on the NWPU scholarship page."
     }
   ],
   "applications": {
@@ -2979,9 +3021,17 @@
     {
       "id": "c-si2",
       "text": "Check KTH Distributed Systems, Chalmers, Linnaeus and Blekinge are on SI's 2027 eligible list (before 15 Jan)"
+    },
+    {
+      "id": "c-deai-moi",
+      "text": "Ask DEAI (deai_admissions@cs.ulb.ac.be) whether the ASTU medium-of-instruction letter counts as their English-taught studies certificate"
     }
   ],
   "log": [
+    {
+      "date": "2026-12-25",
+      "text": "Fully funded search outside Canada. Added CMU-Africa + Mastercard Foundation (deadline 15 Jan, Duolingo accepted) and Chinese Government Scholarship Type B (NWPU, by 28 Feb). Reopened DEAI Erasmus Mundus: grant round closes 18 Jan and accepts an English-taught bachelor's certificate. Ruled out for now: KAUST (3 Jan, needs IELTS 7, no Duolingo or MOI), MBZUAI (closed 15 Dec), Australia Awards (needs 5 years' work and other fields), MEXT via the Japan embassy (2027 round closed; next usually opens around April), DAAD EPOS (no CS courses)."
+    },
     {
       "date": "2026-12-24",
       "text": "Checked Toronto Metropolitan University: no guaranteed funding for international master's; CS admits internationals only with full external funding or a professor covering tuition. Ranked below Calgary and SFU."
