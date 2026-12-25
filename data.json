@@ -358,12 +358,12 @@
       "funding": "About full living support",
       "deadlines": [
         {
-          "label": "Closed for 2027",
+          "label": "Closed for 2027 in practice",
           "date": null,
-          "text": "School deadlines passed (e.g. Sorbonne 23 Nov 2026)"
+          "text": "French schools must send nominations to Campus France by 6 Jan 2027, and their own internal deadlines have mostly passed (e.g. Sorbonne 23 Nov 2026)"
         }
       ],
-      "note": "",
+      "note": "You can't apply to Eiffel directly; a French university nominates you after you apply to its master's. Age limit 29 for master's.",
       "url": "https://www.sorbonne-universite.fr/en/news/france-excellence-eiffel-scholarship-programme-2027/2028-0"
     },
     {
@@ -3047,6 +3047,10 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-25",
+      "text": "Checked Germany, France and the Netherlands. DAAD master's study scholarship pays a monthly grant (German public universities charge no tuition) but lists only IELTS, TOEFL and similar tests, no Duolingo or MOI; DAAD EPOS has no CS courses. Eiffel: schools nominate to Campus France by 6 Jan 2027, internal deadlines mostly passed. Netherlands: no realistic full ride at a 3.0 GPA. Amsterdam Merit (15 Jan) wants top 10% and you still pay tuition; TU Delft closed 1 Dec; TU/e Lundqvist (1 Feb) needs a GPA above 80% of the scale; Twente UTS (1 Apr) is partial only."
+    },
     {
       "date": "2026-12-25",
       "text": "Erasmus Mundus and Europe dig. Removed CMU-Africa (you don't want Rwanda). DEAI deadline confirmed as 18 Jan 2027 11:00 UTC on the official page. Added MAIA Erasmus Mundus (19 Feb, takes an English-medium letter) and Ireland GOI-IES (2027 call not out). No 2027 scholarships: CyberMACS, SE4GD, LCT. Needs IELTS: CYBERSURE (4 Jan), EMAI. Closed: Czech government scholarship (30 Sep 2026), Poland Lukasiewicz (no call), Eiffel. VLIR-UOS Belgium (28 Feb) funds development-field master's; no CS programme confirmed."
