@@ -612,7 +612,7 @@
       "status": "open",
       "name": "Bishop's University MSc Computer Science",
       "country": "Canada (Sherbrooke, Quebec)",
-      "funding": "Not stated on the program page; the email asks",
+      "funding": "No guaranteed funding: thesis support is competitive and won't cover international tuition (coordinator, 15 Dec); supervisor has no grant",
       "deadlines": [
         {
           "label": "International application, Fall 2027",
@@ -629,17 +629,17 @@
           "text": "Saved 15 Dec 2026, not submitted yet"
         },
         {
-          "label": "Supervision emails",
+          "label": "Supervisor",
           "date": null,
-          "text": "Sent with CV to 6 computer science professors on 15 Dec 2026"
+          "text": "Dr. Mhamdi agreed 15 Dec 2026, subject to admission"
         },
         {
-          "label": "Funding enquiry email",
+          "label": "Questions to the coordinator",
           "date": null,
-          "text": "Sent 15 Dec 2026, waiting for a reply"
+          "text": "Drafted 27 Dec 2026 (grade bar for thesis stream, English proof, references), not sent yet"
         }
       ],
-      "note": "Pre-application saved. Still needed before submitting: 2 references, proof of English-medium instruction, a funding choice and the official transcript. Thesis option needs a supervisor.",
+      "note": "Verified 27 Dec 2026 on official pages. Open: the thesis stream asks for a 'high upper-second class standing' with no number, so the grade bar needs a written answer. English: waiver after 30+ credits taught in English, or Duolingo 115 (no part under 90) / IELTS 6.5. Fee CAD 75. Quebec CAQ needed (CAD 139 from Jan 2027; living costs CAD 24,617/yr plus tuition and flight). Thesis tuition CAD 711.62 per credit.",
       "url": "https://www.ubishops.ca/academics/faculties-and-schools/faculty-of-natural-sciences-and-mathematics/computer-science/masters-degree-program/"
     },
     {
@@ -687,10 +687,10 @@
       "id": "ca-laurentian",
       "rank": 44,
       "picked": false,
-      "status": "tbc",
+      "status": "open",
       "name": "Laurentian University MSc Computational Sciences",
       "country": "Canada (Sudbury, Ontario)",
-      "funding": "Teaching assistant jobs for master's students; entrance scholarships $1,500 to $3,000",
+      "funding": "GTA CAD 10,034/yr (2026-27) is automatic only at a 75% (B+) WES average; entrance scholarships need 80%+",
       "deadlines": [
         {
           "label": "International application, September intake",
@@ -698,17 +698,17 @@
           "text": "University-wide graduate deadline (no program-specific date); thesis stream needs a supervisor first"
         },
         {
-          "label": "Funding enquiry email",
+          "label": "Supervisor",
           "date": null,
-          "text": "Sent 15 Dec 2026, waiting for a reply"
+          "text": "Prof. Passi agreed (15 and 18 Dec 2026), GTA funding only"
         },
         {
-          "label": "Professor emails",
+          "label": "Questions to admissions",
           "date": null,
-          "text": "Being drafted (15 Dec 2026)"
+          "text": "Drafted 27 Dec 2026 (GTA average from WES, English waiver, references, fee waiver), not sent yet"
         }
       ],
-      "note": "Small college outreach: asking whether any scholarship, partial funding or opening is available.",
+      "note": "Verified 27 Dec 2026 on official pages. Software Engineering accepted; minimum 70% (B). Needs 3 references, WES course-by-course evaluation, official transcripts. English: Duolingo 120 (no part under 110) or IELTS 6.5; waiver wording differs between pages. Fee CAD 113; deposit CAD 2,000. No PAL needed for master's at a public university. Tuition CAD 8,158.63 per trimester.",
       "url": "https://laurentian.ca/academics/program/computational-sciences-msc"
     },
     {
@@ -3115,6 +3115,10 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-27",
+      "text": "Bishop's and Laurentian: checked every requirement on official pages. Open questions drafted for both (grade bar at Bishop's, GTA average and English waiver at Laurentian). Laurentian needs a third reference and a WES evaluation."
+    },
     {
       "date": "2026-12-27",
       "text": "Calgary ECE: emailed Karimipour, Qiang Ye and Huaqing Wu with CV, and asked the program about the Ethiopia GPA line and the English waiver."
