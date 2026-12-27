@@ -2342,7 +2342,12 @@
         {
           "label": "Professor emails",
           "date": null,
-          "text": "Sent with CV to Ginde, Drew, De Carli, Far and Krishnamurthy on 24 Dec 2026; no replies yet (27 Dec). Follow up once after 4 Jan."
+          "text": "Sent with CV to Ginde, Drew, De Carli, Far and Krishnamurthy on 24 Dec 2026, and to Karimipour, Qiang Ye and Huaqing Wu on 27 Dec 2026; waiting for replies. Follow up once after 4 Jan."
+        },
+        {
+          "label": "Question to the program",
+          "date": null,
+          "text": "Asked ecegapp on 27 Dec 2026 about the 3/4, 80% Ethiopia line, the Software Engineering specialization minimum and the English waiver; waiting for a reply"
         }
       ],
       "note": "Checked official pages 27 Dec 2026. Degree: four-year bachelor's in electrical, computer or software engineering (software engineering accepted by name). GPA: 3.0/4 on the second half of the degree, generally the last two years (Faculty of Graduate Studies). Ethiopia country line: 'Bachelor's degree (4 years) - 3/4, 80%'; how the 80% applies to letter grades is not stated, so ask the program (ecegapp@ucalgary.ca). English: Duolingo 125 with no sub-score below 105 (or TOEFL 86, IELTS 6.5), sent by the test agency; waiver possible for an English-taught degree at a WHED-listed English-language school, at the program director's discretion. Software Engineering specialization (run jointly with Computer Science) adds 1 year of software development experience plus object-oriented design and HCI knowledge; unclear whether it uses CS's higher GPA bar, so ask. Supervisor required but not before applying; admission is not guaranteed by meeting minimums. 2 references invited after submitting; unofficial transcript plus degree certificate in one PDF; official transcripts only after an offer; $145 fee. Professors marked Seeking Students who fit: Karimipour (AI for cyber-physical and IoT security), Qiang (John) Ye (edge intelligence, AI networking, VR/AR; says admitted MSc students get full support), Huaqing Wu (edge computing, AI for networking). Plan: Duolingo booked this week, references lined up, 2 to 3 new professor emails, submit about 20 Jan. Students' association surveys (May 2026): 74% call low stipends a concern; Calgary 1-bed median rent $1,570/month (Nov 2026).",
@@ -3110,6 +3115,10 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-27",
+      "text": "Calgary ECE: emailed Karimipour, Qiang Ye and Huaqing Wu with CV, and asked the program about the Ethiopia GPA line and the English waiver."
+    },
     {
       "date": "2026-12-27",
       "text": "Calgary ECE: checked official pages. Software engineering degrees accepted; 3.0/4 on the second half of the degree; Ethiopia line reads 3/4, 80% (80% part to confirm with the program); Duolingo 125/105 or English-medium waiver at discretion; supervisor not needed before applying; system back 30 Dec, offices reopen 4 Jan. Plan: submit by about 20 Jan."
