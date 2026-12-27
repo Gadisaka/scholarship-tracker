@@ -2412,7 +2412,7 @@
           "text": "Emailed 5 professors with CV on 24 Dec 2026; waiting for replies"
         }
       ],
-      "note": "Needs a CS or related degree and SFU's minimum CGPA 3.0/4.33 (B) or 3.33 over the last 60 units; admission is competitive and no statistics are published. Supervisor not needed before applying; chosen by mutual consent, committee by end of year 1. Duolingo 125 (105 per section) or IELTS 6.5; Ethiopia not on the exempt list. Six terms (2 years). Living: SFU's 2026/27 estimate for a grad residence room is $4,720 a term plus food. SFU raised its PhD minimum to $28,000 in 2024; master's minimum is set by the school. No recent student posts found. Professors who fit (Dec 24): Alimadadi (SE for JavaScript, TypeScript, Python; says she is always looking for grad students), Linyi Li (trustworthy AI and LLM evaluation; says Master's positions open), Ko (mobile systems reliability and security; says looking for Master's students), Vora (distributed and data-intensive systems), Chau (network and protocol security).",
+      "note": "Needs a CS or related degree and SFU's minimum CGPA 3.0/4.33 (B) or 3.33 over the last 60 units; admission is competitive and no statistics are published. SFU's Ethiopia admission guide lists 3.5 on a 4-point scale as the master's minimum (checked 27 Dec 2026). Supervisor not needed to apply, but a faculty member must agree to supervise before admission (FAS FAQ). Application fee $160 CAD (international transcripts), credit card only, pay 5 to 7 days before the deadline; 3 references invited from the portal after paying; no GRE. Thesis applicants are judged mainly on research potential; industry experience is a factor. Duolingo 125 (105 per section) or IELTS 6.5; Ethiopia not on the exempt list. Six terms (2 years). Living: SFU's 2026/27 estimate for a grad residence room is $4,720 a term plus food. SFU raised its PhD minimum to $28,000 in 2024; master's minimum is set by the school. No recent student posts found. Professors who fit (Dec 24): Alimadadi (SE for JavaScript, TypeScript, Python; says she is always looking for grad students), Linyi Li (trustworthy AI and LLM evaluation; says Master's positions open), Ko (mobile systems reliability and security; says looking for Master's students), Vora (distributed and data-intensive systems), Chau (network and protocol security).",
       "url": "https://www.sfu.ca/fas/study/future-graduates/programs/master-science-thesis.html"
     },
     {
@@ -3100,6 +3100,10 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-27",
+      "text": "SFU: checked official pages. Ethiopia guide sets 3.5/4 as the master's minimum; a supervisor must agree before admission; $160 fee; 3 portal references. Plan: submit by 12 Jan, follow up with professors 5 Jan."
+    },
     {
       "date": "2026-12-27",
       "text": "Checked Canada deadlines on each school's own page. Matched: UBC Okanagan 10 Jan, Queen's 15 Jan (funding), SFU 19 Jan, Calgary 31 Jan, Western 15 Feb, Regina 15 Feb, McMaster 28 Feb. Confirmed Alberta Math and Stats 15 Jan 2027. Added Winnipeg 1 Feb, UNB 28 Feb, Bishop's 31 Mar (documents 15 Apr), Laurentian 15 Jun. Manitoba CS probably 15 Jan for international applicants (awards 1 Feb), still to confirm."
