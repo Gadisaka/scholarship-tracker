@@ -2756,6 +2756,138 @@
       ],
       "note": "You need an offer (conditional is fine) from an eligible Irish university before applying. About 60 awards. English rule is set by the university.",
       "url": "https://hea.ie/goi-ies/"
+    },
+    {
+      "id": "ca-usask-cs",
+      "rank": 17,
+      "picked": false,
+      "status": "closed",
+      "name": "University of Saskatchewan MSc Computer Science / MSc Applied Computing (thesis)",
+      "country": "Canada (Saskatoon, SK)",
+      "funding": "Normally funded for 20 months: tuition + $18,000 in year one, then tuition + $12,000.",
+      "deadlines": [
+        {
+          "label": "Fall 2027 application",
+          "date": "2026-12-15",
+          "text": "15 Dec 2026 (passed); no January intake"
+        }
+      ],
+      "url": "https://grad.usask.ca/programs/computer-science.php",
+      "note": "Fully funded and the grade bar fits (70% on last two years via USask's Ethiopia conversion). Deadline passed: Fall 2028, or ask whether a late file is possible.",
+      "english": "Duolingo 120 (no section below 115)."
+    },
+    {
+      "id": "ca-uoft-ece",
+      "rank": 18,
+      "picked": false,
+      "status": "open",
+      "name": "University of Toronto MASc Electrical & Computer Engineering",
+      "country": "Canada (Toronto, ON)",
+      "funding": "Guaranteed about $55,400 a year for international MASc students (tuition + about $20,500 to live on, 2025-26 table).",
+      "deadlines": [
+        {
+          "label": "Application",
+          "date": "2027-01-07",
+          "text": "7 Jan 2027"
+        }
+      ],
+      "url": "https://www.ece.utoronto.ca/grad-financial-package",
+      "note": "Needs B+ in the final year (borderline). Duolingo not accepted; check whether an English-medium letter replaces the test.",
+      "english": "No Duolingo; English-medium waiver to confirm."
+    },
+    {
+      "id": "ca-calgary-cs",
+      "rank": 19,
+      "picked": false,
+      "status": "open",
+      "name": "University of Calgary MSc Computer Science (thesis)",
+      "country": "Canada (Calgary, AB)",
+      "funding": "Same guarantee as ECE: at least $25,455 a year for 2 years for international thesis students.",
+      "deadlines": [
+        {
+          "label": "Early deadline",
+          "date": "2027-01-15"
+        },
+        {
+          "label": "Final deadline",
+          "date": "2027-03-01"
+        }
+      ],
+      "url": "https://grad.ucalgary.ca/future-students/explore-programs/computer-science-msc-thesis",
+      "note": "Needs 3.30 on last 60 units and 3.30 in four upper-year area courses (just at the bar). Applicants from outside Canada are expected to send a GRE.",
+      "english": "Duolingo 135 (125 per section)."
+    },
+    {
+      "id": "us-unr",
+      "rank": 20,
+      "picked": false,
+      "status": "open",
+      "name": "University of Nevada, Reno MS Computer Science & Engineering (thesis)",
+      "country": "US (Reno, NV)",
+      "funding": "Competitive TA/RA: tuition up to 9 credits, out-of-state waiver, health insurance and stipend. PhD students come first.",
+      "deadlines": [
+        {
+          "label": "Preferred deadline",
+          "date": "2027-01-15"
+        }
+      ],
+      "url": "https://www.unr.edu/grad/funding/assistantships",
+      "note": "3.0 GPA, no GRE. Every applicant is considered for an assistantship.",
+      "english": "Duolingo 115."
+    },
+    {
+      "id": "us-hawaii",
+      "rank": 21,
+      "picked": false,
+      "status": "open",
+      "name": "University of Hawaii at Manoa MS Computer Science",
+      "country": "US (Honolulu, HI)",
+      "funding": "Competitive TA/RA offers made with admission (tuition + stipend).",
+      "deadlines": [
+        {
+          "label": "Full consideration",
+          "date": "2027-01-15"
+        }
+      ],
+      "url": "https://www.ics.hawaii.edu/academics/graduate-programs/ms/prospective-ms-students/",
+      "note": "3.0 GPA, GRE suggested not required.",
+      "english": "Duolingo 90; 135 for a TA post."
+    },
+    {
+      "id": "us-miami-oh",
+      "rank": 22,
+      "picked": false,
+      "status": "open",
+      "name": "Miami University (Ohio) MS Computer Science (thesis)",
+      "country": "US (Oxford, OH)",
+      "funding": "Competitive full graduate assistantship: full tuition waiver + stipend.",
+      "deadlines": [
+        {
+          "label": "Priority and assistantship",
+          "date": "2027-02-01"
+        }
+      ],
+      "url": "https://miamioh.edu/cec/graduate-programs/cse-grad-handbook/cse-grad-introduction.html",
+      "note": "3.0 GPA, GRE optional.",
+      "english": "On the Duolingo graduate list; handbook mentions TOEFL only, so confirm."
+    },
+    {
+      "id": "us-uri",
+      "rank": 23,
+      "picked": false,
+      "status": "open",
+      "name": "University of Rhode Island MS Computer Science",
+      "country": "US (Kingston, RI)",
+      "funding": "Competitive TA/RA: stipend + tuition, fees and insurance.",
+      "deadlines": [
+        {
+          "label": "TA/RA consideration",
+          "date": "2027-02-15"
+        }
+      ],
+      "url": "https://web.uri.edu/cs/academics/master-of-science-in-computer-science/",
+      "note": "3.0 GPA, no GRE. Professors already replied by email.",
+      "english": "Duolingo 115 (120 for a TA)."
     }
   ],
   "applications": {
@@ -3115,6 +3247,10 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-27",
+      "text": "Full Canada + US sweep: 679 school rows (all Canadian universities; every US school with an on-campus computing master's that we could list), official pages read for 365. Only Calgary MSc ECE is fully funded with the grade bar met; Saskatchewan fits too but its deadline passed. Added Saskatchewan, U of T MASc ECE, Calgary MSc CS, Nevada Reno, Hawaii, Miami (Ohio) and Rhode Island. 314 rows still need a page check."
+    },
     {
       "date": "2026-12-27",
       "text": "Bishop's and Laurentian: checked every requirement on official pages. Open questions drafted for both (grade bar at Bishop's, GTA average and English waiver at Laurentian). Laurentian needs a third reference and a WES evaluation."
