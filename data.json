@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "_howToUpdate": "Edit this file on the main branch. The page reads it live. Option status: open, upcoming, closed or tbc. Step status: todo, doing or done. Letter status: not-started, drafted, reviewed, final or sent. Add a log entry for each day's work at the top of 'log'. Never put personal details here: the repo is public.",
   "options": [
     {
@@ -615,6 +615,15 @@
       "funding": "Not stated on the program page; the email asks",
       "deadlines": [
         {
+          "label": "International application, Fall 2027",
+          "date": "2027-03-31",
+          "text": "University-wide graduate deadline; no program-specific date found"
+        },
+        {
+          "label": "Supporting documents",
+          "date": "2027-04-15"
+        },
+        {
           "label": "Pre-application",
           "date": null,
           "text": "Saved 15 Dec 2026, not submitted yet"
@@ -684,6 +693,11 @@
       "funding": "Teaching assistant jobs for master's students; entrance scholarships $1,500 to $3,000",
       "deadlines": [
         {
+          "label": "International application, September intake",
+          "date": "2027-06-15",
+          "text": "University-wide graduate deadline (no program-specific date); thesis stream needs a supervisor first"
+        },
+        {
           "label": "Funding enquiry email",
           "date": null,
           "text": "Sent 15 Dec 2026, waiting for a reply"
@@ -724,6 +738,10 @@
       "country": "Canada (Winnipeg, Manitoba)",
       "funding": "Not stated on the program page; the email asks",
       "deadlines": [
+        {
+          "label": "Application for September 2027 (also for funding)",
+          "date": "2027-02-01"
+        },
         {
           "label": "Funding enquiry email",
           "date": null,
@@ -778,6 +796,16 @@
       "country": "Canada (Fredericton, New Brunswick)",
       "funding": "Not stated on the program page; the email asks",
       "deadlines": [
+        {
+          "label": "Early review for Fall (thesis MCS)",
+          "date": "2026-12-15",
+          "text": "Passed; regular deadline still open"
+        },
+        {
+          "label": "Fall 2027 application",
+          "date": "2027-02-28",
+          "text": "Jan 15 deadline extended to Feb 28; apply early if asking for funding"
+        },
         {
           "label": "Funding enquiry email",
           "date": null,
@@ -2438,8 +2466,9 @@
       "funding": "Guaranteed at least $28,366 a year for 2 years, plus about $4,500 a year for international students; international thesis tuition $10,518.72 a year (2026-27, set to drop 5.5% in Fall 2027), so about $22,350 left.",
       "deadlines": [
         {
-          "label": "Application (Fall 2027, to confirm; Fall 2026 was Jan 15)",
-          "date": "2027-01-15"
+          "label": "Application, references included (Fall 2027)",
+          "date": "2027-01-15",
+          "text": "15 Jan 2027, confirmed 27 Dec on the department's How to apply page"
         }
       ],
       "url": "https://www.ualberta.ca/en/mathematical-and-statistical-sciences/graduate-studies/funding.html",
@@ -2472,9 +2501,13 @@
       "funding": "Minimum $20,000 a year for the first 2 years (international not stated explicitly); international tuition not checked.",
       "deadlines": [
         {
-          "label": "Application",
-          "date": null,
-          "text": "Deadline not confirmed"
+          "label": "International application, Fall 2027 (likely)",
+          "date": "2027-01-15",
+          "text": "Probably 15 Jan; the program page's deadline tables aren't clearly labelled, so confirm with the department"
+        },
+        {
+          "label": "To be considered for awards",
+          "date": "2027-02-01"
         }
       ],
       "url": "https://umanitoba.ca/science/student-experience/financial-aid-awards/computer-science",
@@ -3067,6 +3100,10 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-27",
+      "text": "Checked Canada deadlines on each school's own page. Matched: UBC Okanagan 10 Jan, Queen's 15 Jan (funding), SFU 19 Jan, Calgary 31 Jan, Western 15 Feb, Regina 15 Feb, McMaster 28 Feb. Confirmed Alberta Math and Stats 15 Jan 2027. Added Winnipeg 1 Feb, UNB 28 Feb, Bishop's 31 Mar (documents 15 Apr), Laurentian 15 Jun. Manitoba CS probably 15 Jan for international applicants (awards 1 Feb), still to confirm."
+    },
     {
       "date": "2026-12-25",
       "text": "Listed what DEAI and Stipendium Hungaricum need. Neither charges an application fee (DEAI: only possible postage if paper copies are asked for; SH call says no additional costs). Added DEAI cover letter, self-evaluation spreadsheet, photo, work proof and the SH nomination step to the checklist."
