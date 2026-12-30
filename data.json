@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "_howToUpdate": "Edit this file on the main branch. The page reads it live. Option status: open, upcoming, closed or tbc. Step status: todo, doing or done. Letter status: not-started, drafted, reviewed, final or sent. Add a log entry for each day's work at the top of 'log'. Never put personal details here: the repo is public.",
  "options": [
   {
@@ -13,8 +13,8 @@
    "deadlines": [
     {
      "label": "Application (up to 2 programmes)",
-     "date": "2027-01-15T14:00:00+01:00",
-     "text": "15 Jan 2027, 2 p.m. CET"
+     "date": "2027-02-01T14:00:00+01:00",
+     "text": "1 Feb 2027 (extended from 15 Jan; checked 30 Dec). Ethiopian sending-partner nomination also needed; partners send lists by 28 Feb."
     }
    ],
    "note": "Your picks: ELTE (1st), Debrecen (2nd). Also goes through Ethiopia's nominating office, which may set an earlier date.",
@@ -154,10 +154,10 @@
     {
      "label": "2027 call",
      "date": null,
-     "text": "Not published yet. The 2026 call ran 10 Jan to 20 Feb 2026, so expect a similar window."
+     "text": "Not published yet (checked 30 Dec). The official calendar shows the usual window as 10 Jan to 20 Feb."
     }
    ],
-   "note": "",
+   "note": "Master's rules: under 30, at least 75% grades.",
    "url": "https://turkiyeburslari.gov.tr/duyurular/akademik-basariniza-turkiye-burslari-destegi-126",
    "english": "English test only if the chosen university requires it; Duolingo and MOI not mentioned."
   },
@@ -3102,6 +3102,101 @@
    "note": "Needs GPA 3.2, so a near-miss.",
    "url": "https://www.unibs.it/",
    "english": "B2 certificate (IELTS/TOEFL)."
+  },
+  {
+   "id": "kr-gks",
+   "rank": 20.1,
+   "picked": false,
+   "status": "upcoming",
+   "name": "Global Korea Scholarship (GKS), graduate, embassy and university tracks",
+   "country": "South Korea",
+   "funding": "Flight, tuition, 1 year of Korean language, monthly allowance, insurance",
+   "deadlines": [
+    {
+     "label": "2027 embassy track",
+     "date": null,
+     "text": "Not published yet (checked 30 Dec). The 2026 embassy track ran 12 to 25 Feb 2026; university tracks set their own dates."
+    }
+   ],
+   "note": "Ethiopia had 10 embassy-track and 13 university-track places in 2026. Under 40, CGPA 2.64/4 or more. English test optional (bonus points). Some certificates need Ethiopian Ministry of Foreign Affairs confirmation first, so start that early.",
+   "url": "https://www.studyinkorea.go.kr/",
+   "english": "Optional (TOEFL/IELTS earn extra points)."
+  },
+  {
+   "id": "jp-mext-uni",
+   "rank": 20.2,
+   "picked": false,
+   "status": "tbc",
+   "name": "MEXT scholarship, university recommendation (October 2027)",
+   "country": "Japan",
+   "funding": "JPY 144,000/month, tuition, flight",
+   "deadlines": [
+    {
+     "label": "Universities nominate to MEXT",
+     "date": "2027-03-04",
+     "text": "Universities send nominations 19 Feb to 4 Mar 2027; each university sets an earlier deadline for applicants, and many have closed."
+    }
+   ],
+   "note": "Born on or after 2 Apr 1992. GPA 2.30 on MEXT's own scale. Need a Japanese university and lab that still takes applicants.",
+   "url": "https://www.mext.go.jp/",
+   "english": "CEFR B2 test, or an English-taught degree."
+  },
+  {
+   "id": "jp-mext-embassy",
+   "rank": 20.3,
+   "picked": false,
+   "status": "closed",
+   "name": "MEXT scholarship, embassy recommendation (Ethiopia)",
+   "country": "Japan",
+   "funding": "JPY 144,000/month, tuition, flight",
+   "deadlines": [
+    {
+     "label": "2027 round",
+     "date": "2026-05-29",
+     "text": "Closed 29 May 2026. The 2028 round should open around April 2027."
+    }
+   ],
+   "note": "Watch the Embassy of Japan in Ethiopia site in April 2027.",
+   "url": "https://www.et.emb-japan.go.jp/",
+   "english": ""
+  },
+  {
+   "id": "tw-icdf",
+   "rank": 20.4,
+   "picked": false,
+   "status": "open",
+   "name": "TaiwanICDF International Higher Education Scholarship",
+   "country": "Taiwan",
+   "funding": "Tuition, monthly stipend, housing, insurance, flight",
+   "deadlines": [
+    {
+     "label": "Online application",
+     "date": "2027-03-15",
+     "text": "1 Dec 2026 to 15 Mar 2027 (official ICDF page)"
+    }
+   ],
+   "note": "A news report of the 2027 list names Ethiopia among eligible countries; confirm in the 2027 guidebook. Only programmes on the ICDF list qualify.",
+   "url": "https://www.icdf.org.tw/wSite/ct?xItem=69338&ctNode=31566&mp=2",
+   "english": "See 2027 guidebook."
+  },
+  {
+   "id": "cn-csc-embassy",
+   "rank": 20.5,
+   "picked": false,
+   "status": "tbc",
+   "name": "Chinese Government Scholarship, embassy route (Ethiopia)",
+   "country": "China",
+   "funding": "Tuition, housing, monthly allowance, insurance (no flights)",
+   "deadlines": [
+    {
+     "label": "2027 embassy call",
+     "date": null,
+     "text": "No Ethiopia notice found (30 Dec). Other embassies close 5 to 14 Feb 2027."
+    }
+   ],
+   "note": "Under 35. Pre-admission letter often needed. The university route (Type B) is open separately.",
+   "url": "https://www.campuschina.org/",
+   "english": "IELTS/TOEFL depending on university; some accept an English-taught degree."
   }
  ],
  "applications": {
@@ -3461,6 +3556,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-30",
+   "text": "Government scholarships outside Africa checked. Open or opening: DEAI (18 Jan), EMLDS (29 Jan), Hungary (now 1 Feb), Türkiye (call expected 10 Jan to 20 Feb), GKS Korea (expected February), MAIA (19 Feb), MATHS-DISC (26 Feb), Sweden SI (25 Feb), CSC university route, MEXT university route (4 Mar), TaiwanICDF (15 Mar). Closed: MEXT embassy 2027. Added GKS, MEXT, TaiwanICDF and CSC embassy options."
+  },
   {
    "date": "2026-12-28",
    "text": "Europe sweep: 545 rows across Germany, Netherlands, Belgium, Luxembourg, Sweden, Norway, Denmark, Finland, Iceland, Switzerland, Austria, Ireland, France, Italy, plus Erasmus Mundus and national schemes. Best full-funding routes: Swedish Institute (no English test needed), Erasmus Mundus EMLDS, MAIA and MATHS-DISC, Italian DSU grants (Pisa, Unimore, Trento, Genova), UCD + Government of Ireland scholarship. Added 11 options. About 110 pages couldn't be read and need a recheck."
