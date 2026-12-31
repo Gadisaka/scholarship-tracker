@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "_howToUpdate": "Edit this file on the main branch. The page reads it live. Option status: open, upcoming, closed or tbc. Step status: todo, doing or done. Letter status: not-started, drafted, reviewed, final or sent. Add a log entry for each day's work at the top of 'log'. Never put personal details here: the repo is public.",
  "options": [
   {
@@ -2934,22 +2934,17 @@
    "status": "upcoming",
    "name": "Pisa MSc Computer Science / AI / Computer Engineering + Tuscany DSU grant",
    "country": "Italy",
-   "funding": "DSU (need-based, ranked): free tuition, housing, meals and a yearly cash grant",
+   "funding": "DSU Toscana grant (need-based) + IYT + MAECI",
    "deadlines": [
     {
-     "label": "Admission (2027/28 call not out)",
-     "date": null,
-     "text": "Expected early Feb 2027"
-    },
-    {
-     "label": "DSU Toscana grant",
-     "date": null,
-     "text": "About early Sep 2027"
+     "label": "Admission (2027/28 call open)",
+     "date": "2027-02-01",
+     "text": "1 Feb 2027, 23:59"
     }
    ],
-   "note": "No GPA bar. Ethiopia is on Italy's list of particularly poor countries, so income is certified by the Italian embassy. Grant results come after the visa.",
+   "note": "Correction 31 Dec: the 2027/28 calls ask visa applicants for a B2 certificate (IELTS-type). The MOI route is no longer named, so this needs IELTS.",
    "url": "https://www.unipi.it/en/?p=29984",
-   "english": "B2 needed; English-taught degree route to confirm. No Duolingo."
+   "english": "B2 certificate needed (MOI not named in 2027 calls); no Duolingo."
   },
   {
    "id": "it-unimore-ai",
@@ -2958,7 +2953,7 @@
    "status": "upcoming",
    "name": "Unimore MSc AI Engineering + Emilia-Romagna DSU grant",
    "country": "Italy",
-   "funding": "ER.GO grant: fee waiver, housing, meals and cash (need-based)",
+   "funding": "ER.GO DSU grant (fee waiver, cash, room, meals; need-based) + IYT",
    "deadlines": [
     {
      "label": "Admission (2027/28 call not out)",
@@ -2966,9 +2961,9 @@
      "text": "Expected about 31 Mar 2027"
     }
    ],
-   "note": "Grade bar over 3/4 of the maximum, which 3.03 just clears.",
+   "note": "Grade bar: above 3/4 of max, just cleared.",
    "url": "https://www.unimore.it/",
-   "english": "Unimore offers its own free remote B2 test."
+   "english": "Unimore free remote B2 test after applying (MOI and Duolingo not listed)."
   },
   {
    "id": "it-trento",
@@ -2977,7 +2972,7 @@
    "status": "upcoming",
    "name": "Trento MSc Computer Science / AI Systems",
    "country": "Italy",
-   "funding": "Top admission scores get a fee waiver plus a grant; DSU too",
+   "funding": "Tuition waiver + mobility contribution if admission score is 70+; Opera Universitaria DSU; IYT",
    "deadlines": [
     {
      "label": "Admission (2027/28 call not out)",
@@ -2985,28 +2980,28 @@
      "text": "Expected early Mar 2027"
     }
    ],
-   "note": "",
+   "note": "No grade bar. Below a score of 70, tuition is EUR 1,000 to 6,500.",
    "url": "https://corsi.unitn.it/en/computer-sciences/enrollment/admission-and-enrollment",
-   "english": "B2 needed; MOI route to confirm."
+   "english": "MOI accepted."
   },
   {
    "id": "it-genova",
    "rank": 4.5,
    "picked": false,
    "status": "upcoming",
-   "name": "Genova MSc Computer Science (English)",
+   "name": "Genova MSc Computer Science / Computer Engineering / Robotics (English)",
    "country": "Italy",
-   "funding": "ALiSEO DSU grant: fee waiver, housing, meals (need-based)",
+   "funding": "ALiSEO DSU grant (fee waiver, cash, housing, meals; need-based) + IYT + MAECI",
    "deadlines": [
     {
-     "label": "Pre-evaluation on UniGeApply",
+     "label": "Visa applicant selection, fall session",
      "date": null,
-     "text": "Dates for 2027/28 not out"
+     "text": "Probably open now; 2026/27 ran to 20 Mar, some courses close early"
     }
    ],
-   "note": "75% grade bar, just cleared.",
+   "note": "Grade bar 75% for CS/CE (just cleared), 70% for Robotics.",
    "url": "https://unige.it/en/internazionale/procedura-prevalutazione-lauree-magistrali-inglese-solo-studenti-non-eu-residenti-all",
-   "english": "B2 needed; MOI route to confirm."
+   "english": "MOI certificate accepted (confirmed 30 Dec)."
   },
   {
    "id": "ie-ucd-cs",
@@ -3197,6 +3192,139 @@
    "note": "Under 35. Pre-admission letter often needed. The university route (Type B) is open separately.",
    "url": "https://www.campuschina.org/",
    "english": "IELTS/TOEFL depending on university; some accept an English-taught degree."
+  },
+  {
+   "id": "it-unical",
+   "rank": 2.5,
+   "picked": false,
+   "status": "upcoming",
+   "name": "UniCal (Calabria) MSc AI and Computer Science + UnicalAdmission scholarship",
+   "country": "Italy",
+   "funding": "Tuition + free room and meals + about EUR 3,600 cash (9 funded places per programme in 2026/27)",
+   "deadlines": [
+    {
+     "label": "UnicalAdmission 2027/28 call",
+     "date": null,
+     "text": "Expected Jan 2027; 2026/27 closed 30 Mar"
+    }
+   ],
+   "note": "Best Italian match: no grade minimum, English checked in the online interview. Confirm a software engineering degree counts.",
+   "url": "https://unical.it/internazionale/intenational-students/unical-admission",
+   "english": "Online interview (no certificate named in the 2026/27 call)."
+  },
+  {
+   "id": "it-unisa",
+   "rank": 4.1,
+   "picked": false,
+   "status": "upcoming",
+   "name": "Salerno (UNISA) MSc Computer Science, IoT track + UNISA scholarship",
+   "country": "Italy",
+   "funding": "EUR 6,200 room and board + EUR 1,800 cash (48 awards); tuition income-based",
+   "deadlines": [
+    {
+     "label": "Scholarship (Universitaly by)",
+     "date": null,
+     "text": "About early May 2027 (2026/27: 8 May)"
+    }
+   ],
+   "note": "No grade bar. Remote programming quiz and interview.",
+   "url": "https://corsi.unisa.it/informatica-magistrale/en/enrollment",
+   "english": "English-taught degree: no further certificate."
+  },
+  {
+   "id": "it-laquila",
+   "rank": 4.6,
+   "picked": false,
+   "status": "open",
+   "name": "L'Aquila MSc Computer Science / Computing Systems Engineering",
+   "country": "Italy",
+   "funding": "UnivAQ international grants (number set Feb 2027) + ADSU DSU grant + MAECI",
+   "deadlines": [
+    {
+     "label": "Application (PICA)",
+     "date": "2027-02-17",
+     "text": "17 Feb 2027, 13:00 Italian time"
+    }
+   ],
+   "note": "CS grade bar 75%, just cleared.",
+   "url": "https://www.univaq.it/en/section.php?id=2062",
+   "english": "Self-certification of English-medium study accepted."
+  },
+  {
+   "id": "it-catania",
+   "rank": 4.7,
+   "picked": false,
+   "status": "upcoming",
+   "name": "Catania MSc Data Science + ERSU DSU grant",
+   "country": "Italy",
+   "funding": "ERSU Catania DSU grant (need-based) + MAECI",
+   "deadlines": [
+    {
+     "label": "Non-EU call",
+     "date": null,
+     "text": "Expected Feb to Mar 2027 (2026/27: 10 Feb to 17 Mar)"
+    }
+   ],
+   "note": "No grade bar; maths and statistics marks are checked.",
+   "url": "https://www.unict.it/it/corsi-numero-programmato/2026-2027/public-selection-admission-non-eu-students-living-abroad-english",
+   "english": "MOI exemption."
+  },
+  {
+   "id": "it-cagliari",
+   "rank": 4.8,
+   "picked": false,
+   "status": "upcoming",
+   "name": "Cagliari MSc Computer Engineering, Cybersecurity and AI + ERSU DSU grant",
+   "country": "Italy",
+   "funding": "ERSU Cagliari DSU grant (need-based) + MAECI",
+   "deadlines": [
+    {
+     "label": "Admission",
+     "date": null,
+     "text": "Expected early Jun 2027 (2026/27: 5 Jun)"
+    }
+   ],
+   "note": "30 seats for foreign students; past admits started at 3.0/4.",
+   "url": "https://web.unica.it/unica/en/crs_70_90_futuri_studenti.page",
+   "english": "MOI accepted."
+  },
+  {
+   "id": "it-bari",
+   "rank": 5.2,
+   "picked": false,
+   "status": "upcoming",
+   "name": "Bari MSc Computer Science + UniBa scholarship",
+   "country": "Italy",
+   "funding": "EUR 5,000 a year for 2 years (40 awards) or ADISU Puglia DSU grant (not both)",
+   "deadlines": [
+    {
+     "label": "Scholarship form",
+     "date": null,
+     "text": "About Jul 2027 (2026/27: 31 Jul)"
+    }
+   ],
+   "note": "No grade minimum; English and maths tested by the department.",
+   "url": "https://www.uniba.it/en/courses/computer-science-ing/enrolment/international-students",
+   "english": "Department test."
+  },
+  {
+   "id": "it-maeci",
+   "rank": 4.05,
+   "picked": false,
+   "status": "upcoming",
+   "name": "Italian Government (MAECI) scholarship",
+   "country": "Italy",
+   "funding": "EUR 10,800 for 9 months + health insurance; tuition waived where the university does so",
+   "deadlines": [
+    {
+     "label": "2027/28 call",
+     "date": null,
+     "text": "Expected about Mar 2027 (2026/27: 26 Mar)"
+    }
+   ],
+   "note": "Ethiopia eligible; age 28 max. Cannot be combined with IYT.",
+   "url": "https://studyinitaly.esteri.it/",
+   "english": "B2 certificate or document (MOI may count; confirm)."
   }
  ],
  "applications": {
@@ -3556,6 +3684,10 @@
   }
  ],
  "log": [
+  {
+   "date": "2026-12-31",
+   "text": "Italy checked end to end (about 90 universities, every regional grant agency, MAECI, IYT, Erasmus Mundus). Best fits: UniCal (free room, meals, tuition and cash), DEAI (18 Jan), EMLDS (29 Jan), Salerno, Genova, L'Aquila (17 Feb), Unimore, Catania, Cagliari, Trento. Pisa now needs IELTS. 'Fully funded Italy' posts mix up real schemes. Added 7 options."
+  },
   {
    "date": "2026-12-30",
    "text": "Government scholarships outside Africa checked. Open or opening: DEAI (18 Jan), EMLDS (29 Jan), Hungary (now 1 Feb), Türkiye (call expected 10 Jan to 20 Feb), GKS Korea (expected February), MAIA (19 Feb), MATHS-DISC (26 Feb), Sweden SI (25 Feb), CSC university route, MEXT university route (4 Mar), TaiwanICDF (15 Mar). Closed: MEXT embassy 2027. Added GKS, MEXT, TaiwanICDF and CSC embassy options."
